@@ -1,8 +1,19 @@
 modules:
-  - api-draft
   - build-plugins/abi-check
   - build-plugins/dokka
+  - build-plugins/kar-publish
+  - kiteimage
+  - kiteimage-codecs
+  - kiteimage-compose
+  - kiteimage-compose-resources
+  - kiteimage-core
+  - kiteimage-heic
+  - kiteimage-ktor
+  - kiteimage-test
+  - sample
 
+# build-plugins/kar-publish is an exact copy of that folder in https://github.com/yuroyami/kar-publish (v0.1.0).
 plugins:
   - //build-plugins/abi-check
   - //build-plugins/dokka
+  - //build-plugins/kar-publish

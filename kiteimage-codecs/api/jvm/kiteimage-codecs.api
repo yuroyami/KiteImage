@@ -1,0 +1,14 @@
+public final class io/github/yuroyami/kiteimage/codecs/CodecsModule : io/github/yuroyami/kiteimage/KiteImageModule {
+	public fun <init> ()V
+	public fun install (Lio/github/yuroyami/kiteimage/ImageLoaderBuilder;)V
+}
+
+public final class io/github/yuroyami/kiteimage/codecs/ImageKodecEngine : io/github/yuroyami/kiteimage/ImageEngine {
+	public static final field INSTANCE Lio/github/yuroyami/kiteimage/codecs/ImageKodecEngine;
+	public fun decode (Lio/github/yuroyami/kiteimage/ByteSource;Lio/github/yuroyami/kiteimage/ImageInfo;Lio/github/yuroyami/kiteimage/DecodeSpec;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun getName ()Ljava/lang/String;
+	public fun isMemorySafe ()Z
+	public fun probe ([BLio/github/yuroyami/kiteimage/ImageFormat;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun support (Lio/github/yuroyami/kiteimage/ImageInfo;)Lio/github/yuroyami/kiteimage/Support;
+}
+

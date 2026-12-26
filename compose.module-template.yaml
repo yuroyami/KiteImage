@@ -1,0 +1,11 @@
+# The Compose compiler for the Compose modules, without `compose: enabled`. That setting adds
+# components-resources to the POM. The modules declare their Compose libraries in libs.versions.toml.
+# These are the plugin and the options that `compose: enabled` passes. Keep the version at the Kotlin version.
+settings:
+  kotlin:
+    compilerPlugins:
+      - id: androidx.compose.compiler.plugins.kotlin
+        dependency: org.jetbrains.kotlin:kotlin-compose-compiler-plugin-embeddable:2.5.0
+        options:
+          generateFunctionKeyMetaAnnotations: "true"
+          sourceInformation: "true"

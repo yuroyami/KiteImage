@@ -1,7 +1,7 @@
 # KiteImage
 
-An image loader for Kotlin Multiplatform. It is planned to be as easy as [Coil](https://github.com/coil-kt/coil), to
-work the same on every platform, and to read more formats.
+An image loader for Compose Multiplatform. One call shows a picture from the network, a file or a resource. It works the
+same on Android, iOS, macOS, the desktop and the web.
 
 <sub>AI tools write much of the code, tests and documentation in this project, under the
 direction and review of its author.</sub>
@@ -9,32 +9,90 @@ direction and review of its author.</sub>
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.5.0-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 
+![The sample app with a grid of photos](docs/images/sample.webp)
+
+```kotlin
+KiteImage("https://example.com/cat.jpg", contentDescription = "My cat")
+```
+
+That is all. There is no setup, no HTTP library to add and no context to pass.
+
 ## State
 
-KiteImage is in design. There is no working code yet, and this library is not published to Maven Central.
+The library works, but it is not published to Maven Central yet. You can try it from source, see
+[CONTRIBUTING.md](CONTRIBUTING.md).
 
-[Issue 1](https://github.com/yuroyami/KiteImage/issues/1) holds the plan: what KiteImage promises, how it works inside,
-and the order of work.
+It is tested on the JVM and on macOS. The Android, iOS and web parts compile, but nobody has measured them on a device yet.
 
 The artifact `io.github.yuroyami:kiteimage` 0.1.0 on Maven Central is not this library. It is an old version of the image
 codec that is now called [ImageKodec](https://github.com/yuroyami/ImageKodec). The first version of this library will be
 0.2.0.
 
-## Planned
+## What it does
 
-- One call shows a picture from an address, a file or a resource: `KiteImage(user.avatarUrl, contentDescription = user.name)`.
-- A picture is decoded at the size that you show, on every platform.
-- HEIC, AVIF, JPEG XL and TIFF work everywhere. ImageKodec reads them where the platform cannot.
-- Animations play on every platform, with pause, seek and speed.
-- A stored picture appears at once. A newer one from the server follows.
-- Each result says where the picture came from, and why.
+- **It decodes at the size that you show.** A photo of 12 megapixels in a small avatar takes the memory of a small avatar.
+- **It reads more formats.** JPEG, PNG, WebP, GIF, BMP, TIFF, JPEG 2000 and AVIF work on every platform. HEIC needs one more module.
+- **Animations play everywhere.** GIF, WebP and PNG animations can stop, seek, repeat and change their speed.
+- **Pictures appear at once.** A picture in memory is there in the first frame. A stored picture is shown while the loader asks the server for a newer one.
+- **It follows the HTTP rules.** `Cache-Control`, `ETag` and `Vary` work without extra setup. Two views that need one address share one download.
+- **It says why.** Each result has a trace: where the picture came from, which decoder read it, and why it was not in memory.
+- **You can test it.** `FakeImageLoader` gives fixed pictures to your UI tests.
 
-## What is in this repository
+## Examples
 
-| Folder | Contents |
+Placeholders, shapes and an alternative picture:
+
+```kotlin
+KiteImage(
+    user.avatarUrl,
+    contentDescription = user.name,
+    modifier = Modifier.size(48.dp),
+    contentScale = ContentScale.Crop,
+    placeholder = Placeholder.ThumbHash(user.avatarHash),
+    alternative = Res.drawable.nobody, // needs kiteimage-compose-resources
+    look = Look { shape = CircleShape },
+)
+```
+
+Your own content for each phase:
+
+```kotlin
+KiteImage(url, contentDescription = null) { phase ->
+    if (phase is ImagePhase.Failed) Button(phase.retry) { Text("Try again") }
+}
+```
+
+Without any UI:
+
+```kotlin
+val result = ImageLoader.default.execute(ImageRequest(url) { size(256, 256) })
+println(result.trace) // origin, steps and times
+```
+
+## Modules
+
+| Module | Contents |
 |---|---|
-| [`api-draft`](api-draft) | The planned public API as Kotlin declarations without bodies, and examples that use it |
-| [`research`](research) | Six studies of Coil, its rivals and ImageKodec, and the programs behind their measurements |
+| `kiteimage` | What most apps need: the three modules below |
+| `kiteimage-core` | The loader, its caches and the decoders of the platform. It needs no Compose |
+| `kiteimage-codecs` | The formats and animations that a platform cannot read, through [ImageKodec](https://github.com/yuroyami/ImageKodec) |
+| `kiteimage-compose` | `KiteImage` and everything else for Compose |
+| `kiteimage-compose-resources` | Loads `Res.drawable.photo` |
+| `kiteimage-heic` | HEIC on systems that cannot read it |
+| `kiteimage-ktor` | Loads through your own Ktor client |
+| `kiteimage-test` | `FakeImageLoader` for tests |
+
+Every module except `kiteimage-core` and `kiteimage` connects itself. Add it, and it works. Only `kiteimage-ktor` needs a
+line of code, because it needs your client.
+
+## Documentation
+
+- [Compose](docs/guide/compose.md): sizes, placeholders, animations, lists
+- [Caching](docs/guide/caching.md): memory, disk, freshness and signed addresses
+- [Loader](docs/guide/loader.md): settings, your own types, headers, errors, servers
+- [Testing](docs/guide/testing.md): fixed pictures in UI tests
+
+The desktop app in [`sample`](sample) shows most of it: `./kotlin run -m sample`.
 
 ## License
 

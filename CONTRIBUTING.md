@@ -1,6 +1,6 @@
 # Contributing to KiteImage
 
-KiteImage is an image loader for Kotlin Multiplatform. This file holds the rules for a change and the commands to run before a commit.
+KiteImage is an image loader for Kotlin Multiplatform. This file has the rules for a change and the commands to run before a commit.
 
 ## The gate
 
@@ -18,6 +18,12 @@ A Kotlin/Native build starts one compiler process for each target, and each proc
 ./kotlin task :<module>:compileMacosArm64Release
 ```
 
+## Tests
+
+Unit tests are in `test` and `test@<platform>` of each module. The Compose tests draw real pixels on the JVM.
+
+The pictures in `test-images` are small generated files, one for each case, such as a rotation tag or an animation.
+
 ## Public API
 
 Every module uses the explicit API mode of Kotlin, so each public declaration states its visibility and its type.
@@ -33,11 +39,11 @@ The klib dump covers the native and web platforms. Compile each platform first, 
 ## Publishing
 
 Every library module is published as a Kotlin Archive (KAR), one file that holds all targets except the JVM and Android.
-The [kar-publish](https://github.com/yuroyami/kar-publish) plugin does this. Add it with the first library module.
+The [kar-publish](https://github.com/yuroyami/kar-publish) plugin does this.
 
 ## Versions
 
-- Kotlin: `settings.kotlin.version` in `library.module-template.yaml`, in `api-draft/module.yaml` and in each `build-plugins/*/module.yaml`.
+- Kotlin: `settings.kotlin.version` in `library.module-template.yaml` and in each `build-plugins/*/module.yaml`.
 - Kotlin Toolchain: `kotlin_cli_version` in the `kotlin` script. Change it with `./kotlin update`.
 - Libraries: `libs.versions.toml`.
 

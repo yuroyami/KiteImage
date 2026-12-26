@@ -1,15 +1,38 @@
 [versions]
-# The Kotlin version is in library.module-template.yaml and api-draft/module.yaml.
-compose = "1.14.0-alpha01"
-compose-material3 = "1.14.0-alpha01"
+# The Kotlin version is in library.module-template.yaml. The Compose compiler in compose.module-template.yaml
+# and settings.kotlin.version in the build plugins and in sample follow it.
+atomicfu = "0.33.0"
+# Kotlin Toolchain 0.15.0 cannot build an Android target with Compose 1.14.0-alpha01, which needs AGP 9.4.
+compose = "1.13.0"
+compose-material3 = "1.13.0"
+imagekodec = "0.6.1"
 kitecanvas = "0.4.0"
 kotlinx-coroutines = "1.12.0-rc01"
+kotlinx-io = "0.9.3"
+ktor = "3.6.3"
+robolectric = "4.19-beta-1"
+skiko = "0.156.1"
 
 [libraries]
+atomicfu = { module = "org.jetbrains.kotlinx:atomicfu", version.ref = "atomicfu" }
+compose-components-resources = { module = "org.jetbrains.compose.components:components-resources", version.ref = "compose" }
 compose-foundation = { module = "org.jetbrains.compose.foundation:foundation", version.ref = "compose" }
 compose-material3 = { module = "org.jetbrains.compose.material3:material3", version.ref = "compose-material3" }
 compose-runtime = { module = "org.jetbrains.compose.runtime:runtime", version.ref = "compose" }
 compose-ui = { module = "org.jetbrains.compose.ui:ui", version.ref = "compose" }
+compose-ui-skiko = { module = "org.jetbrains.compose.ui:ui-skiko", version.ref = "compose" }
+compose-ui-test = { module = "org.jetbrains.compose.ui:ui-test", version.ref = "compose" }
+compose-ui-test-junit4 = { module = "org.jetbrains.compose.ui:ui-test-junit4", version.ref = "compose" }
+imagekodec = { module = "io.github.yuroyami:imagekodec", version.ref = "imagekodec" }
+imagekodec-heic = { module = "io.github.yuroyami:imagekodec-heic", version.ref = "imagekodec" }
 kitecanvas-pixels = { module = "io.github.yuroyami:kitecanvas-pixels", version.ref = "kitecanvas" }
-kitecanvas-vector = { module = "io.github.yuroyami:kitecanvas-vector", version.ref = "kitecanvas" }
+kitecanvas-pixels-compose = { module = "io.github.yuroyami:kitecanvas-pixels-compose", version.ref = "kitecanvas" }
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinx-coroutines" }
+kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "kotlinx-coroutines" }
+kotlinx-coroutines-swing = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-swing", version.ref = "kotlinx-coroutines" }
+kotlinx-io-core = { module = "org.jetbrains.kotlinx:kotlinx-io-core", version.ref = "kotlinx-io" }
+ktor-client-core = { module = "io.ktor:ktor-client-core", version.ref = "ktor" }
+ktor-client-mock = { module = "io.ktor:ktor-client-mock", version.ref = "ktor" }
+robolectric = { module = "org.robolectric:robolectric", version.ref = "robolectric" }
+skiko-awt-runtime-macos-arm64 = { module = "org.jetbrains.skiko:skiko-awt-runtime-macos-arm64", version.ref = "skiko" }
+skiko-awt-runtime-linux-x64 = { module = "org.jetbrains.skiko:skiko-awt-runtime-linux-x64", version.ref = "skiko" }

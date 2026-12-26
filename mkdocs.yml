@@ -70,5 +70,10 @@ plugins:
 
 nav:
   - Home: index.md
+  - Guide:
+      - Compose: guide/compose.md
+      - Caching: guide/caching.md
+      - Loader: guide/loader.md
+      - Testing: guide/testing.md
   - Reference:
       - API reference: https://yuroyami.github.io/KiteImage/api/

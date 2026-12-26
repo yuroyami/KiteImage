@@ -1,0 +1,5 @@
+public final class io/github/yuroyami/kiteimage/ktor/KtorTransport : io/github/yuroyami/kiteimage/HttpTransport {
+	public fun <init> (Lio/ktor/client/HttpClient;)V
+	public fun execute (Lio/github/yuroyami/kiteimage/HttpRequest;Lkotlin/jvm/functions/Function2;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+

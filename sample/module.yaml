@@ -1,0 +1,21 @@
+# A desktop app that shows a feed, a detail view, animations and errors. `./kotlin run -m sample` starts it.
+product: jvm/app
+
+dependencies:
+  - //kiteimage
+  - //kiteimage-heic
+  - $compose.desktop.currentOs
+  - $libs.compose.material3
+  - $libs.kotlinx.coroutines.swing
+
+settings:
+  kotlin:
+    version: 2.5.0
+  compose:
+    enabled: true
+    version: 1.13.0
+  jvm:
+    jdk:
+      version: 25
+    release: 21
+    mainClass: io.github.yuroyami.kiteimage.sample.MainKt

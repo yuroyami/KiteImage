@@ -1,0 +1,9 @@
+public final class io/github/yuroyami/kiteimage/heic/HeicModule : io/github/yuroyami/kiteimage/KiteImageModule {
+	public fun <init> ()V
+	public fun install (Lio/github/yuroyami/kiteimage/ImageLoaderBuilder;)V
+}
+
+public final class io/github/yuroyami/kiteimage/heic/HeicModuleKt {
+	public static final fun heic (Lio/github/yuroyami/kiteimage/ImageLoaderBuilder;)V
+}
+

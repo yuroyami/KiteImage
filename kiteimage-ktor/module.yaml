@@ -1,0 +1,83 @@
+product:
+  type: kmp/lib
+  platforms: [ jvm, android, iosArm64, iosSimulatorArm64, macosArm64, js, wasmJs ]
+
+apply:
+  - //library.module-template.yaml
+
+dependencies:
+  - //kiteimage-core: exported
+  - $libs.ktor.client.core: exported
+
+test-dependencies:
+  - $libs.kotlinx.coroutines.test
+  - $libs.ktor.client.mock
+
+settings:
+  android:
+    namespace: io.github.yuroyami.kiteimage.ktor
+  publishing:
+    pom:
+      name: KiteImage Ktor
+      description: >-
+        Lets KiteImage load through the Ktor client of an app.
+
+# Pin the klib name to the group and the artifact name. Set it per platform: on @native, it also
+# renames the klibs of shared native code, which must keep their own names.
+settings@iosArm64:
+  kotlin:
+    freeCompilerArgs: [ -module-name=io.github.yuroyami:kiteimage-ktor, -Xshort-module-name=kiteimage-ktor ]
+
+settings@iosSimulatorArm64:
+  kotlin:
+    freeCompilerArgs: [ -module-name=io.github.yuroyami:kiteimage-ktor, -Xshort-module-name=kiteimage-ktor ]
+
+settings@macosArm64:
+  kotlin:
+    freeCompilerArgs: [ -module-name=io.github.yuroyami:kiteimage-ktor, -Xshort-module-name=kiteimage-ktor ]
+
+settings@js:
+  kotlin:
+    freeCompilerArgs: [ -Xir-module-name=io.github.yuroyami:kiteimage-ktor ]
+
+settings@wasmJs:
+  kotlin:
+    freeCompilerArgs: [ -Xir-module-name=io.github.yuroyami:kiteimage-ktor ]
+
+# Tests compile into their own klib, which needs a different name.
+test-settings@iosArm64:
+  kotlin:
+    freeCompilerArgs: [ -module-name=kiteimage-ktor_test, -Xshort-module-name=kiteimage-ktor_test ]
+
+test-settings@iosSimulatorArm64:
+  kotlin:
+    freeCompilerArgs: [ -module-name=kiteimage-ktor_test, -Xshort-module-name=kiteimage-ktor_test ]
+
+test-settings@macosArm64:
+  kotlin:
+    freeCompilerArgs: [ -module-name=kiteimage-ktor_test, -Xshort-module-name=kiteimage-ktor_test ]
+
+test-settings@js:
+  kotlin:
+    freeCompilerArgs: [ -Xir-module-name=kiteimage-ktor_test ]
+
+test-settings@wasmJs:
+  kotlin:
+    freeCompilerArgs: [ -Xir-module-name=kiteimage-ktor_test ]
+
+plugins:
+  # Publishes the JS, Wasm and native code of the module as one Kotlin Archive (KAR).
+  kar-publish: enabled
+  abi-check:
+    enabled: true
+    # `./kotlin check klibAbi` reads the klib of each of these platforms. Compile each one first,
+    # one platform for each call: `./kotlin task :kiteimage-ktor:compile<Platform>Release`.
+    klibPlatforms: [ iosArm64, iosSimulatorArm64, macosArm64, js, wasmJs ]
+  dokka:
+    enabled: true
+    moduleName: kiteimage-ktor
+    includes: [ Module.md ]
+    customStyleSheets: [ ../docs/api-theme/kite.css ]
+    templatesDir: ../dokka-templates
+    footerMessage: Apache-2.0 · KiteImage is part of the Kite family.
+    sourceLinkUrl: https://github.com/yuroyami/KiteImage/blob/main/kiteimage-ktor/src

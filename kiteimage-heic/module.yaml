@@ -1,0 +1,84 @@
+product:
+  type: kmp/lib
+  platforms: [ jvm, android, iosArm64, iosSimulatorArm64, macosArm64, js, wasmJs ]
+
+apply:
+  - //library.module-template.yaml
+
+dependencies:
+  - //kiteimage-codecs: exported
+  - $libs.imagekodec.heic
+
+test-dependencies:
+  - $libs.kotlinx.coroutines.test
+
+settings:
+  kotlin:
+    optIns: [ kotlin.RequiresOptIn, io.github.yuroyami.kiteimage.InternalKiteImageApi ]
+  android:
+    namespace: io.github.yuroyami.kiteimage.heic
+  publishing:
+    pom:
+      name: KiteImage HEIC
+      description: >-
+        Lets KiteImage decode HEIC where the platform cannot. HEVC is covered by patents.
+
+# Pin the klib name to the group and the artifact name. Set it per platform: on @native, it also
+# renames the klibs of shared native code, which must keep their own names.
+settings@iosArm64:
+  kotlin:
+    freeCompilerArgs: [ -module-name=io.github.yuroyami:kiteimage-heic, -Xshort-module-name=kiteimage-heic ]
+
+settings@iosSimulatorArm64:
+  kotlin:
+    freeCompilerArgs: [ -module-name=io.github.yuroyami:kiteimage-heic, -Xshort-module-name=kiteimage-heic ]
+
+settings@macosArm64:
+  kotlin:
+    freeCompilerArgs: [ -module-name=io.github.yuroyami:kiteimage-heic, -Xshort-module-name=kiteimage-heic ]
+
+settings@js:
+  kotlin:
+    freeCompilerArgs: [ -Xir-module-name=io.github.yuroyami:kiteimage-heic ]
+
+settings@wasmJs:
+  kotlin:
+    freeCompilerArgs: [ -Xir-module-name=io.github.yuroyami:kiteimage-heic ]
+
+# Tests compile into their own klib, which needs a different name.
+test-settings@iosArm64:
+  kotlin:
+    freeCompilerArgs: [ -module-name=kiteimage-heic_test, -Xshort-module-name=kiteimage-heic_test ]
+
+test-settings@iosSimulatorArm64:
+  kotlin:
+    freeCompilerArgs: [ -module-name=kiteimage-heic_test, -Xshort-module-name=kiteimage-heic_test ]
+
+test-settings@macosArm64:
+  kotlin:
+    freeCompilerArgs: [ -module-name=kiteimage-heic_test, -Xshort-module-name=kiteimage-heic_test ]
+
+test-settings@js:
+  kotlin:
+    freeCompilerArgs: [ -Xir-module-name=kiteimage-heic_test ]
+
+test-settings@wasmJs:
+  kotlin:
+    freeCompilerArgs: [ -Xir-module-name=kiteimage-heic_test ]
+
+plugins:
+  # Publishes the JS, Wasm and native code of the module as one Kotlin Archive (KAR).
+  kar-publish: enabled
+  abi-check:
+    enabled: true
+    # `./kotlin check klibAbi` reads the klib of each of these platforms. Compile each one first,
+    # one platform for each call: `./kotlin task :kiteimage-heic:compile<Platform>Release`.
+    klibPlatforms: [ iosArm64, iosSimulatorArm64, macosArm64, js, wasmJs ]
+  dokka:
+    enabled: true
+    moduleName: kiteimage-heic
+    includes: [ Module.md ]
+    customStyleSheets: [ ../docs/api-theme/kite.css ]
+    templatesDir: ../dokka-templates
+    footerMessage: Apache-2.0 · KiteImage is part of the Kite family.
+    sourceLinkUrl: https://github.com/yuroyami/KiteImage/blob/main/kiteimage-heic/src

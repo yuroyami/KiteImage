@@ -1,0 +1,1086 @@
+public final class io/github/yuroyami/kiteimage/Affects : java/lang/Enum {
+	public static final field Bytes Lio/github/yuroyami/kiteimage/Affects;
+	public static final field Nothing Lio/github/yuroyami/kiteimage/Affects;
+	public static final field Pixels Lio/github/yuroyami/kiteimage/Affects;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/yuroyami/kiteimage/Affects;
+	public static fun values ()[Lio/github/yuroyami/kiteimage/Affects;
+}
+
+public final class io/github/yuroyami/kiteimage/AfterRefresh : java/lang/Enum {
+	public static final field Replace Lio/github/yuroyami/kiteimage/AfterRefresh;
+	public static final field ShowNextTime Lio/github/yuroyami/kiteimage/AfterRefresh;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/yuroyami/kiteimage/AfterRefresh;
+	public static fun values ()[Lio/github/yuroyami/kiteimage/AfterRefresh;
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/AnimatedImage : io/github/yuroyami/kiteimage/LoadedImage {
+	public abstract fun delayOf-5sfh64U (I)J
+	public abstract fun frame (I)Lio/github/yuroyami/kiteimage/RasterImage;
+	public abstract fun getDuration-UwyO8pc ()J
+	public abstract fun getFrameCount ()I
+	public abstract fun getRepeat ()Lio/github/yuroyami/kiteimage/Repeat;
+}
+
+public final class io/github/yuroyami/kiteimage/Blur : io/github/yuroyami/kiteimage/ImageTransform {
+	public fun <init> (I)V
+	public fun getKey ()Ljava/lang/String;
+	public final fun getRadius ()I
+	public fun getSizeIndependent ()Z
+	public fun transform (Lio/github/yuroyami/kiteimage/PixelScope;)V
+}
+
+public final class io/github/yuroyami/kiteimage/BlurHash {
+	public static final field INSTANCE Lio/github/yuroyami/kiteimage/BlurHash;
+	public final fun decode (Ljava/lang/String;II)Lio/github/yuroyami/kitecanvas/pixels/PixelBuffer;
+	public static synthetic fun decode$default (Lio/github/yuroyami/kiteimage/BlurHash;Ljava/lang/String;IIILjava/lang/Object;)Lio/github/yuroyami/kitecanvas/pixels/PixelBuffer;
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/ByteSource {
+	public fun getPath ()Ljava/lang/String;
+	public abstract fun getSize ()Ljava/lang/Long;
+	public abstract fun readAll (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class io/github/yuroyami/kiteimage/ByteSource$DefaultImpls {
+	public static fun getPath (Lio/github/yuroyami/kiteimage/ByteSource;)Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/CacheLevel : java/lang/Enum {
+	public static final field Disk Lio/github/yuroyami/kiteimage/CacheLevel;
+	public static final field Memory Lio/github/yuroyami/kiteimage/CacheLevel;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/yuroyami/kiteimage/CacheLevel;
+	public static fun values ()[Lio/github/yuroyami/kiteimage/CacheLevel;
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/CacheRule {
+}
+
+public final class io/github/yuroyami/kiteimage/CacheRule$AtLeast : io/github/yuroyami/kiteimage/CacheRule {
+	public synthetic fun <init> (JLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-UwyO8pc ()J
+	public final fun copy-LRDsOJo (J)Lio/github/yuroyami/kiteimage/CacheRule$AtLeast;
+	public static synthetic fun copy-LRDsOJo$default (Lio/github/yuroyami/kiteimage/CacheRule$AtLeast;JILjava/lang/Object;)Lio/github/yuroyami/kiteimage/CacheRule$AtLeast;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getTime-UwyO8pc ()J
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/CacheRule$Fixed : io/github/yuroyami/kiteimage/CacheRule {
+	public synthetic fun <init> (JLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-UwyO8pc ()J
+	public final fun copy-LRDsOJo (J)Lio/github/yuroyami/kiteimage/CacheRule$Fixed;
+	public static synthetic fun copy-LRDsOJo$default (Lio/github/yuroyami/kiteimage/CacheRule$Fixed;JILjava/lang/Object;)Lio/github/yuroyami/kiteimage/CacheRule$Fixed;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getTime-UwyO8pc ()J
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/CacheRule$Forever : io/github/yuroyami/kiteimage/CacheRule {
+	public static final field INSTANCE Lio/github/yuroyami/kiteimage/CacheRule$Forever;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/CacheRule$Http : io/github/yuroyami/kiteimage/CacheRule {
+	public static final field INSTANCE Lio/github/yuroyami/kiteimage/CacheRule$Http;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/CacheUse : java/lang/Enum {
+	public static final field Off Lio/github/yuroyami/kiteimage/CacheUse;
+	public static final field On Lio/github/yuroyami/kiteimage/CacheUse;
+	public static final field ReadOnly Lio/github/yuroyami/kiteimage/CacheUse;
+	public static final field WriteOnly Lio/github/yuroyami/kiteimage/CacheUse;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/yuroyami/kiteimage/CacheUse;
+	public static fun values ()[Lio/github/yuroyami/kiteimage/CacheUse;
+}
+
+public final class io/github/yuroyami/kiteimage/DecodeAttempt {
+	public fun <init> (Ljava/lang/String;Ljava/lang/Throwable;)V
+	public final fun getCause ()Ljava/lang/Throwable;
+	public final fun getEngine ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/DecodeSpec {
+	public final fun checkNeeded ()V
+	public final fun frameSize (I)Lio/github/yuroyami/kiteimage/PixelSize;
+	public final fun get (Lio/github/yuroyami/kiteimage/ImageOption;)Ljava/lang/Object;
+	public final fun getAllowPartial ()Z
+	public final fun getAnimate ()Z
+	public final fun getMaxAnimationBytes ()J
+	public final fun getTarget ()Lio/github/yuroyami/kiteimage/PixelSize;
+	public final fun isNeeded ()Z
+}
+
+public final class io/github/yuroyami/kiteimage/DecoderOptions {
+	public final fun add (Lio/github/yuroyami/kiteimage/ImageEngine;)V
+	public final fun getMaxPixels ()J
+	public final fun only (Lio/github/yuroyami/kiteimage/ImageEngine;)V
+	public final fun prefer (Lio/github/yuroyami/kiteimage/ImageEngine;[Lio/github/yuroyami/kiteimage/ImageFormat;)V
+	public final fun setMaxPixels (J)V
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/DiskStore {
+	public abstract fun clear (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun entries ()Ljava/util/List;
+	public abstract fun file (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun getByteSize ()J
+	public abstract fun getMaxBytes ()J
+	public abstract fun info (Ljava/lang/Object;)Lio/github/yuroyami/kiteimage/StoredInfo;
+	public abstract fun pin (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun pinned ()Ljava/util/List;
+	public abstract fun put (Ljava/lang/Object;[BLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun remove (Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun unpin (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class io/github/yuroyami/kiteimage/DispatcherOptions {
+	public final fun getCpu ()Lkotlin/coroutines/CoroutineContext;
+	public final fun getIo ()Lkotlin/coroutines/CoroutineContext;
+	public final fun setCpu (Lkotlin/coroutines/CoroutineContext;)V
+	public final fun setIo (Lkotlin/coroutines/CoroutineContext;)V
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/FetchInterceptor {
+	public abstract fun intercept (Lio/github/yuroyami/kiteimage/HttpRequest;Lkotlin/jvm/functions/Function2;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class io/github/yuroyami/kiteimage/FetchedBytes {
+	public fun <init> (ILio/github/yuroyami/kiteimage/HttpHeaders;[B)V
+	public final fun copy (ILio/github/yuroyami/kiteimage/HttpHeaders;[B)Lio/github/yuroyami/kiteimage/FetchedBytes;
+	public static synthetic fun copy$default (Lio/github/yuroyami/kiteimage/FetchedBytes;ILio/github/yuroyami/kiteimage/HttpHeaders;[BILjava/lang/Object;)Lio/github/yuroyami/kiteimage/FetchedBytes;
+	public final fun getBody ()[B
+	public final fun getHeaders ()Lio/github/yuroyami/kiteimage/HttpHeaders;
+	public final fun getStatus ()I
+}
+
+public final class io/github/yuroyami/kiteimage/FrameAnimation : io/github/yuroyami/kiteimage/AnimatedImage {
+	public fun <init> (Lio/github/yuroyami/kiteimage/ImageInfo;Ljava/util/List;Ljava/util/List;Lio/github/yuroyami/kiteimage/Repeat;)V
+	public fun delayOf-5sfh64U (I)J
+	public fun frame (I)Lio/github/yuroyami/kiteimage/RasterImage;
+	public fun getByteSize ()J
+	public fun getDuration-UwyO8pc ()J
+	public fun getFrameCount ()I
+	public fun getHeight ()I
+	public fun getInfo ()Lio/github/yuroyami/kiteimage/ImageInfo;
+	public fun getRepeat ()Lio/github/yuroyami/kiteimage/Repeat;
+	public fun getWidth ()I
+}
+
+public final class io/github/yuroyami/kiteimage/Grayscale : io/github/yuroyami/kiteimage/ImageTransform {
+	public static final field INSTANCE Lio/github/yuroyami/kiteimage/Grayscale;
+	public fun getKey ()Ljava/lang/String;
+	public fun getSizeIndependent ()Z
+	public fun transform (Lio/github/yuroyami/kiteimage/PixelScope;)V
+}
+
+public final class io/github/yuroyami/kiteimage/HttpHeaders {
+	public static final field Companion Lio/github/yuroyami/kiteimage/HttpHeaders$Companion;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun get (Ljava/lang/String;)Ljava/lang/String;
+	public final fun getAll (Ljava/lang/String;)Ljava/util/List;
+	public fun hashCode ()I
+	public final fun toList ()Ljava/util/List;
+	public fun toString ()Ljava/lang/String;
+	public final fun with (Ljava/lang/String;Ljava/lang/String;)Lio/github/yuroyami/kiteimage/HttpHeaders;
+	public final fun without (Ljava/lang/String;)Lio/github/yuroyami/kiteimage/HttpHeaders;
+}
+
+public final class io/github/yuroyami/kiteimage/HttpHeaders$Companion {
+	public final fun getEmpty ()Lio/github/yuroyami/kiteimage/HttpHeaders;
+	public final fun of (Ljava/util/List;)Lio/github/yuroyami/kiteimage/HttpHeaders;
+	public final fun of ([Lkotlin/Pair;)Lio/github/yuroyami/kiteimage/HttpHeaders;
+}
+
+public final class io/github/yuroyami/kiteimage/HttpRequest {
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Lio/github/yuroyami/kiteimage/HttpHeaders;Lio/github/yuroyami/kiteimage/Priority;[B)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lio/github/yuroyami/kiteimage/HttpHeaders;Lio/github/yuroyami/kiteimage/Priority;[BILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun copy (Ljava/lang/String;Lio/github/yuroyami/kiteimage/HttpHeaders;)Lio/github/yuroyami/kiteimage/HttpRequest;
+	public static synthetic fun copy$default (Lio/github/yuroyami/kiteimage/HttpRequest;Ljava/lang/String;Lio/github/yuroyami/kiteimage/HttpHeaders;ILjava/lang/Object;)Lio/github/yuroyami/kiteimage/HttpRequest;
+	public final fun getBody ()[B
+	public final fun getHeaders ()Lio/github/yuroyami/kiteimage/HttpHeaders;
+	public final fun getMethod ()Ljava/lang/String;
+	public final fun getPriority ()Lio/github/yuroyami/kiteimage/Priority;
+	public final fun getUrl ()Ljava/lang/String;
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/HttpResponse {
+	public abstract fun getHeaders ()Lio/github/yuroyami/kiteimage/HttpHeaders;
+	public abstract fun getStatus ()I
+	public abstract fun getUrl ()Ljava/lang/String;
+	public abstract fun read ([BIILkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/HttpTransport {
+	public abstract fun execute (Lio/github/yuroyami/kiteimage/HttpRequest;Lkotlin/jvm/functions/Function2;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/ImageAnalyzer {
+	public abstract fun analyze (Lio/github/yuroyami/kitecanvas/pixels/PixelBuffer;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun getKey ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/ImageEngine {
+	public abstract fun decode (Lio/github/yuroyami/kiteimage/ByteSource;Lio/github/yuroyami/kiteimage/ImageInfo;Lio/github/yuroyami/kiteimage/DecodeSpec;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun getName ()Ljava/lang/String;
+	public fun isMemorySafe ()Z
+	public fun probe ([BLio/github/yuroyami/kiteimage/ImageFormat;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun support (Lio/github/yuroyami/kiteimage/ImageInfo;)Lio/github/yuroyami/kiteimage/Support;
+}
+
+public final class io/github/yuroyami/kiteimage/ImageEngine$DefaultImpls {
+	public static fun isMemorySafe (Lio/github/yuroyami/kiteimage/ImageEngine;)Z
+	public static fun probe (Lio/github/yuroyami/kiteimage/ImageEngine;[BLio/github/yuroyami/kiteimage/ImageFormat;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public abstract class io/github/yuroyami/kiteimage/ImageError : java/lang/Exception {
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Throwable;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+}
+
+public final class io/github/yuroyami/kiteimage/ImageError$Aborted : io/github/yuroyami/kiteimage/ImageError {
+	public fun <init> (Ljava/lang/Throwable;)V
+}
+
+public final class io/github/yuroyami/kiteimage/ImageError$Connection : io/github/yuroyami/kiteimage/ImageError {
+	public fun <init> (Ljava/lang/Throwable;)V
+}
+
+public final class io/github/yuroyami/kiteimage/ImageError$Corrupt : io/github/yuroyami/kiteimage/ImageError {
+	public fun <init> (Ljava/util/List;)V
+	public final fun getAttempts ()Ljava/util/List;
+}
+
+public final class io/github/yuroyami/kiteimage/ImageError$Failed : io/github/yuroyami/kiteimage/ImageError {
+	public fun <init> (Ljava/lang/Throwable;)V
+}
+
+public final class io/github/yuroyami/kiteimage/ImageError$Http : io/github/yuroyami/kiteimage/ImageError {
+	public fun <init> (ILio/github/yuroyami/kiteimage/HttpHeaders;[B)V
+	public final fun getBodyStart ()[B
+	public final fun getHeaders ()Lio/github/yuroyami/kiteimage/HttpHeaders;
+	public final fun getStatus ()I
+}
+
+public final class io/github/yuroyami/kiteimage/ImageError$Incomplete : io/github/yuroyami/kiteimage/ImageError {
+	public fun <init> (Ljava/lang/Long;J)V
+	public final fun getExpected ()Ljava/lang/Long;
+	public final fun getReceived ()J
+}
+
+public final class io/github/yuroyami/kiteimage/ImageError$NetworkDisabled : io/github/yuroyami/kiteimage/ImageError {
+	public fun <init> ()V
+}
+
+public final class io/github/yuroyami/kiteimage/ImageError$NoSource : io/github/yuroyami/kiteimage/ImageError {
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;)V
+	public final fun getType ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/ImageError$NoTransport : io/github/yuroyami/kiteimage/ImageError {
+	public fun <init> ()V
+}
+
+public final class io/github/yuroyami/kiteimage/ImageError$NotAnImage : io/github/yuroyami/kiteimage/ImageError {
+	public fun <init> (Ljava/lang/String;[B)V
+	public final fun getBytesStart ()[B
+	public final fun getContentType ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/ImageError$Phase : java/lang/Enum {
+	public static final field Connect Lio/github/yuroyami/kiteimage/ImageError$Phase;
+	public static final field Idle Lio/github/yuroyami/kiteimage/ImageError$Phase;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/yuroyami/kiteimage/ImageError$Phase;
+	public static fun values ()[Lio/github/yuroyami/kiteimage/ImageError$Phase;
+}
+
+public final class io/github/yuroyami/kiteimage/ImageError$Timeout : io/github/yuroyami/kiteimage/ImageError {
+	public fun <init> (Lio/github/yuroyami/kiteimage/ImageError$Phase;)V
+	public final fun getPhase ()Lio/github/yuroyami/kiteimage/ImageError$Phase;
+}
+
+public final class io/github/yuroyami/kiteimage/ImageError$TooLarge : io/github/yuroyami/kiteimage/ImageError {
+	public fun <init> (Ljava/lang/String;JJ)V
+	public final fun getActual ()J
+	public final fun getAllowed ()J
+	public final fun getLimit ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/ImageError$UnsupportedFormat : io/github/yuroyami/kiteimage/ImageError {
+	public fun <init> (Lio/github/yuroyami/kiteimage/ImageFormat;Ljava/lang/String;)V
+	public final fun getFormat ()Lio/github/yuroyami/kiteimage/ImageFormat;
+	public final fun getModule ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/ImageEvent {
+}
+
+public final class io/github/yuroyami/kiteimage/ImageEvent$Failure : io/github/yuroyami/kiteimage/ImageEvent {
+	public fun <init> (Lio/github/yuroyami/kiteimage/ImageError;Lio/github/yuroyami/kiteimage/LoadedImage;Lio/github/yuroyami/kiteimage/Trace;)V
+	public final fun getError ()Lio/github/yuroyami/kiteimage/ImageError;
+	public final fun getStillShown ()Lio/github/yuroyami/kiteimage/LoadedImage;
+	public final fun getTrace ()Lio/github/yuroyami/kiteimage/Trace;
+}
+
+public final class io/github/yuroyami/kiteimage/ImageEvent$Preview : io/github/yuroyami/kiteimage/ImageEvent {
+	public fun <init> (Lio/github/yuroyami/kiteimage/LoadedImage;)V
+	public final fun getImage ()Lio/github/yuroyami/kiteimage/LoadedImage;
+}
+
+public final class io/github/yuroyami/kiteimage/ImageEvent$Progress : io/github/yuroyami/kiteimage/ImageEvent {
+	public fun <init> (JLjava/lang/Long;)V
+	public final fun getReceived ()J
+	public final fun getTotal ()Ljava/lang/Long;
+}
+
+public final class io/github/yuroyami/kiteimage/ImageEvent$Success : io/github/yuroyami/kiteimage/ImageEvent {
+	public fun <init> (Lio/github/yuroyami/kiteimage/LoadedImage;ZLio/github/yuroyami/kiteimage/Trace;)V
+	public final fun getImage ()Lio/github/yuroyami/kiteimage/LoadedImage;
+	public final fun getTrace ()Lio/github/yuroyami/kiteimage/Trace;
+	public final fun isStale ()Z
+}
+
+public final class io/github/yuroyami/kiteimage/ImageFile {
+	public final fun getFormat ()Lio/github/yuroyami/kiteimage/ImageFormat;
+	public final fun getPath ()Ljava/lang/String;
+	public final fun getSize ()I
+	public final fun readBytes ()[B
+}
+
+public final class io/github/yuroyami/kiteimage/ImageFormat {
+	public static final field Companion Lio/github/yuroyami/kiteimage/ImageFormat$Companion;
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getMimeType ()Ljava/lang/String;
+	public final fun getName ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/ImageFormat$Companion {
+	public final fun getAvif ()Lio/github/yuroyami/kiteimage/ImageFormat;
+	public final fun getBmp ()Lio/github/yuroyami/kiteimage/ImageFormat;
+	public final fun getGif ()Lio/github/yuroyami/kiteimage/ImageFormat;
+	public final fun getHeic ()Lio/github/yuroyami/kiteimage/ImageFormat;
+	public final fun getIco ()Lio/github/yuroyami/kiteimage/ImageFormat;
+	public final fun getJpeg ()Lio/github/yuroyami/kiteimage/ImageFormat;
+	public final fun getJpeg2000 ()Lio/github/yuroyami/kiteimage/ImageFormat;
+	public final fun getJpegXl ()Lio/github/yuroyami/kiteimage/ImageFormat;
+	public final fun getJpegXr ()Lio/github/yuroyami/kiteimage/ImageFormat;
+	public final fun getPng ()Lio/github/yuroyami/kiteimage/ImageFormat;
+	public final fun getTiff ()Lio/github/yuroyami/kiteimage/ImageFormat;
+	public final fun getWebP ()Lio/github/yuroyami/kiteimage/ImageFormat;
+	public final fun sniff ([B)Lio/github/yuroyami/kiteimage/ImageFormat;
+}
+
+public final class io/github/yuroyami/kiteimage/ImageInfo {
+	public fun <init> (Lio/github/yuroyami/kiteimage/ImageFormat;IIIZII)V
+	public synthetic fun <init> (Lio/github/yuroyami/kiteimage/ImageFormat;IIIZIIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getBitsPerChannel ()I
+	public final fun getFormat ()Lio/github/yuroyami/kiteimage/ImageFormat;
+	public final fun getFrameCount ()I
+	public final fun getHasAlpha ()Z
+	public final fun getHeight ()I
+	public final fun getOrientation ()I
+	public final fun getSize ()Lio/github/yuroyami/kiteimage/PixelSize;
+	public final fun getWidth ()I
+	public final fun isAnimated ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/ImageLoader : java/lang/AutoCloseable {
+	public static final field Companion Lio/github/yuroyami/kiteimage/ImageLoader$Companion;
+	public abstract fun awaitIdle (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun clear (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun copy (Lkotlin/jvm/functions/Function1;)Lio/github/yuroyami/kiteimage/ImageLoader;
+	public abstract fun download (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun enqueue (Ljava/lang/Object;Lkotlin/coroutines/CoroutineContext;Lio/github/yuroyami/kiteimage/ImageTarget;)Lio/github/yuroyami/kiteimage/LoadHandle;
+	public static synthetic fun enqueue$default (Lio/github/yuroyami/kiteimage/ImageLoader;Ljava/lang/Object;Lkotlin/coroutines/CoroutineContext;Lio/github/yuroyami/kiteimage/ImageTarget;ILjava/lang/Object;)Lio/github/yuroyami/kiteimage/LoadHandle;
+	public abstract fun execute (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun explain (Ljava/lang/Object;Lio/github/yuroyami/kiteimage/PixelSize;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public static synthetic fun explain$default (Lio/github/yuroyami/kiteimage/ImageLoader;Ljava/lang/Object;Lio/github/yuroyami/kiteimage/PixelSize;Lkotlin/coroutines/Continuation;ILjava/lang/Object;)Ljava/lang/Object;
+	public abstract fun getMemory ()Lio/github/yuroyami/kiteimage/MemoryStore;
+	public abstract fun getStats ()Lio/github/yuroyami/kiteimage/LoaderStats;
+	public abstract fun getStore ()Lio/github/yuroyami/kiteimage/DiskStore;
+	public abstract fun image (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun load (Ljava/lang/Object;)Lkotlinx/coroutines/flow/Flow;
+	public abstract fun peek (Ljava/lang/Object;Lio/github/yuroyami/kiteimage/PixelSize;)Lio/github/yuroyami/kiteimage/MemoryAnswer;
+	public static synthetic fun peek$default (Lio/github/yuroyami/kiteimage/ImageLoader;Ljava/lang/Object;Lio/github/yuroyami/kiteimage/PixelSize;ILjava/lang/Object;)Lio/github/yuroyami/kiteimage/MemoryAnswer;
+	public abstract fun prefetch (Ljava/lang/Object;Lio/github/yuroyami/kiteimage/CacheLevel;)Lio/github/yuroyami/kiteimage/LoadHandle;
+	public static synthetic fun prefetch$default (Lio/github/yuroyami/kiteimage/ImageLoader;Ljava/lang/Object;Lio/github/yuroyami/kiteimage/CacheLevel;ILjava/lang/Object;)Lio/github/yuroyami/kiteimage/LoadHandle;
+}
+
+public final class io/github/yuroyami/kiteimage/ImageLoader$Companion {
+	public final fun configure (Lkotlin/jvm/functions/Function1;)V
+	public final fun getDefault ()Lio/github/yuroyami/kiteimage/ImageLoader;
+	public final fun setDefault (Lio/github/yuroyami/kiteimage/ImageLoader;)V
+}
+
+public final class io/github/yuroyami/kiteimage/ImageLoader$DefaultImpls {
+	public static synthetic fun enqueue$default (Lio/github/yuroyami/kiteimage/ImageLoader;Ljava/lang/Object;Lkotlin/coroutines/CoroutineContext;Lio/github/yuroyami/kiteimage/ImageTarget;ILjava/lang/Object;)Lio/github/yuroyami/kiteimage/LoadHandle;
+	public static synthetic fun explain$default (Lio/github/yuroyami/kiteimage/ImageLoader;Ljava/lang/Object;Lio/github/yuroyami/kiteimage/PixelSize;Lkotlin/coroutines/Continuation;ILjava/lang/Object;)Ljava/lang/Object;
+	public static synthetic fun peek$default (Lio/github/yuroyami/kiteimage/ImageLoader;Ljava/lang/Object;Lio/github/yuroyami/kiteimage/PixelSize;ILjava/lang/Object;)Lio/github/yuroyami/kiteimage/MemoryAnswer;
+	public static synthetic fun prefetch$default (Lio/github/yuroyami/kiteimage/ImageLoader;Ljava/lang/Object;Lio/github/yuroyami/kiteimage/CacheLevel;ILjava/lang/Object;)Lio/github/yuroyami/kiteimage/LoadHandle;
+}
+
+public final class io/github/yuroyami/kiteimage/ImageLoaderBuilder {
+	public final fun add (Lio/github/yuroyami/kiteimage/FetchInterceptor;)V
+	public final fun add (Lio/github/yuroyami/kiteimage/LoadObserver;)V
+	public final fun add (Lio/github/yuroyami/kiteimage/RequestRewriter;)V
+	public final fun cacheRule (Lio/github/yuroyami/kiteimage/CacheRule;)V
+	public final fun cacheRule (Ljava/lang/String;Lio/github/yuroyami/kiteimage/CacheRule;)V
+	public final fun decoders (Lkotlin/jvm/functions/Function1;)V
+	public final fun defaults (Lkotlin/jvm/functions/Function1;)V
+	public final fun dispatchers (Lkotlin/jvm/functions/Function1;)V
+	public final fun getDiscover ()Z
+	public final fun getFinish ()Lkotlin/jvm/functions/Function2;
+	public final fun ignoreQuery ([Ljava/lang/String;)V
+	public final fun memory (Lkotlin/jvm/functions/Function1;)V
+	public final fun memorySafe (Lkotlin/jvm/functions/Function1;)V
+	public static synthetic fun memorySafe$default (Lio/github/yuroyami/kiteimage/ImageLoaderBuilder;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
+	public final fun network (Lkotlin/jvm/functions/Function1;)V
+	public final fun responsive (Ljava/lang/String;Lkotlin/jvm/functions/Function2;)V
+	public final fun setDiscover (Z)V
+	public final fun setFinish (Lkotlin/jvm/functions/Function2;)V
+	public final fun source (Lkotlin/reflect/KClass;Lkotlin/jvm/functions/Function1;)V
+	public final fun store (Lkotlin/jvm/functions/Function1;)V
+}
+
+public final class io/github/yuroyami/kiteimage/ImageOption {
+	public fun <init> (Ljava/lang/String;Ljava/lang/Object;Lio/github/yuroyami/kiteimage/Affects;)V
+	public final fun getAffects ()Lio/github/yuroyami/kiteimage/Affects;
+	public final fun getDefault ()Ljava/lang/Object;
+	public final fun getName ()Ljava/lang/String;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/ImageRequest {
+	public final fun copy (Lkotlin/jvm/functions/Function1;)Lio/github/yuroyami/kiteimage/ImageRequest;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun get (Lio/github/yuroyami/kiteimage/ImageOption;)Ljava/lang/Object;
+	public final fun getModel ()Ljava/lang/Object;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/ImageRequestBuilder {
+	public final fun account (Ljava/lang/String;)V
+	public final fun afterRefresh (Lio/github/yuroyami/kiteimage/AfterRefresh;)V
+	public final fun allowPartial (Z)V
+	public static synthetic fun allowPartial$default (Lio/github/yuroyami/kiteimage/ImageRequestBuilder;ZILjava/lang/Object;)V
+	public final fun alternatives ([Ljava/lang/Object;)V
+	public final fun analyze ([Lio/github/yuroyami/kiteimage/ImageAnalyzer;)V
+	public final fun animated (Z)V
+	public final fun cacheRule (Lio/github/yuroyami/kiteimage/CacheRule;)V
+	public final fun engine (Lio/github/yuroyami/kiteimage/ImageEngine;)V
+	public final fun exactSize (Z)V
+	public static synthetic fun exactSize$default (Lio/github/yuroyami/kiteimage/ImageRequestBuilder;ZILjava/lang/Object;)V
+	public final fun header (Ljava/lang/String;Ljava/lang/String;Z)V
+	public static synthetic fun header$default (Lio/github/yuroyami/kiteimage/ImageRequestBuilder;Ljava/lang/String;Ljava/lang/String;ZILjava/lang/Object;)V
+	public final fun key (Ljava/lang/String;)V
+	public final fun method (Ljava/lang/String;[B)V
+	public static synthetic fun method$default (Lio/github/yuroyami/kiteimage/ImageRequestBuilder;Ljava/lang/String;[BILjava/lang/Object;)V
+	public final fun originalSize ()V
+	public final fun preview (Ljava/lang/Object;)V
+	public final fun priority (Lio/github/yuroyami/kiteimage/Priority;)V
+	public final fun refresh (Z)V
+	public static synthetic fun refresh$default (Lio/github/yuroyami/kiteimage/ImageRequestBuilder;ZILjava/lang/Object;)V
+	public final fun sameAs (Ljava/lang/Object;)V
+	public final fun set (Lio/github/yuroyami/kiteimage/ImageOption;Ljava/lang/Object;)V
+	public final fun size (Lio/github/yuroyami/kiteimage/SizeSource;Lio/github/yuroyami/kiteimage/Scale;)V
+	public final fun size (Ljava/lang/Integer;Ljava/lang/Integer;Lio/github/yuroyami/kiteimage/Scale;)V
+	public static synthetic fun size$default (Lio/github/yuroyami/kiteimage/ImageRequestBuilder;Lio/github/yuroyami/kiteimage/SizeSource;Lio/github/yuroyami/kiteimage/Scale;ILjava/lang/Object;)V
+	public static synthetic fun size$default (Lio/github/yuroyami/kiteimage/ImageRequestBuilder;Ljava/lang/Integer;Ljava/lang/Integer;Lio/github/yuroyami/kiteimage/Scale;ILjava/lang/Object;)V
+	public final fun sourceSize (II)V
+	public final fun transform ([Lio/github/yuroyami/kiteimage/ImageTransform;)V
+	public final fun unset (Lio/github/yuroyami/kiteimage/ImageOption;)V
+	public final fun use (Lio/github/yuroyami/kiteimage/CacheUse;Lio/github/yuroyami/kiteimage/CacheUse;Z)V
+	public static synthetic fun use$default (Lio/github/yuroyami/kiteimage/ImageRequestBuilder;Lio/github/yuroyami/kiteimage/CacheUse;Lio/github/yuroyami/kiteimage/CacheUse;ZILjava/lang/Object;)V
+}
+
+public final class io/github/yuroyami/kiteimage/ImageResult {
+	public final fun get (Lio/github/yuroyami/kiteimage/ImageAnalyzer;)Ljava/lang/Object;
+	public final fun getError ()Lio/github/yuroyami/kiteimage/ImageError;
+	public final fun getImage ()Lio/github/yuroyami/kiteimage/LoadedImage;
+	public final fun getRequest ()Lio/github/yuroyami/kiteimage/ImageRequest;
+	public final fun getTrace ()Lio/github/yuroyami/kiteimage/Trace;
+	public final fun isStale ()Z
+}
+
+public final class io/github/yuroyami/kiteimage/ImageSlot {
+	public fun <init> (Lio/github/yuroyami/kiteimage/ImageLoader;Lkotlinx/coroutines/CoroutineScope;Lkotlin/jvm/functions/Function1;)V
+	public final fun getImage ()Lio/github/yuroyami/kiteimage/LoadedImage;
+	public final fun getLoader ()Lio/github/yuroyami/kiteimage/ImageLoader;
+	public final fun getModel ()Ljava/lang/Object;
+	public final fun getOnEvent ()Lkotlin/jvm/functions/Function1;
+	public final fun getState ()Lio/github/yuroyami/kiteimage/SlotState;
+	public final fun getTarget ()Lio/github/yuroyami/kiteimage/PixelTarget;
+	public final fun getWhenModelChanges ()Lio/github/yuroyami/kiteimage/WhenModelChanges;
+	public final fun isAttached ()Z
+	public final fun isOld ()Z
+	public final fun isPreview ()Z
+	public final fun isVisible ()Z
+	public final fun reload ()V
+	public final fun setAttached (Z)V
+	public final fun setLoader (Lio/github/yuroyami/kiteimage/ImageLoader;)V
+	public final fun setModel (Ljava/lang/Object;)V
+	public final fun setOnEvent (Lkotlin/jvm/functions/Function1;)V
+	public final fun setTarget (Lio/github/yuroyami/kiteimage/PixelTarget;)V
+	public final fun setVisible (Z)V
+	public final fun setWhenModelChanges (Lio/github/yuroyami/kiteimage/WhenModelChanges;)V
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/ImageSource {
+	public fun getHost ()Ljava/lang/String;
+	public abstract fun getKey ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/ImageSource$Bytes : io/github/yuroyami/kiteimage/ImageSource {
+	public fun <init> (Ljava/lang/String;Lkotlin/jvm/functions/Function1;)V
+	public fun <init> ([B)V
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getHost ()Ljava/lang/String;
+	public fun getKey ()Ljava/lang/String;
+	public final fun getRead ()Lkotlin/jvm/functions/Function1;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/ImageSource$Custom : io/github/yuroyami/kiteimage/ImageSource {
+	public abstract fun open (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class io/github/yuroyami/kiteimage/ImageSource$Custom$DefaultImpls {
+	public static fun getHost (Lio/github/yuroyami/kiteimage/ImageSource$Custom;)Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/ImageSource$DefaultImpls {
+	public static fun getHost (Lio/github/yuroyami/kiteimage/ImageSource;)Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/ImageSource$File : io/github/yuroyami/kiteimage/ImageSource {
+	public fun <init> (Ljava/lang/String;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getHost ()Ljava/lang/String;
+	public fun getKey ()Ljava/lang/String;
+	public final fun getPath ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/ImageSource$Responsive : io/github/yuroyami/kiteimage/ImageSource {
+	public fun <init> (Ljava/util/List;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getHost ()Ljava/lang/String;
+	public fun getKey ()Ljava/lang/String;
+	public final fun getWidths ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/ImageSource$Url : io/github/yuroyami/kiteimage/ImageSource {
+	public fun <init> (Ljava/lang/String;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getHost ()Ljava/lang/String;
+	public fun getKey ()Ljava/lang/String;
+	public final fun getUrl ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/ImageTarget {
+	public abstract fun onEvent (Lio/github/yuroyami/kiteimage/ImageEvent;)V
+}
+
+public abstract class io/github/yuroyami/kiteimage/ImageTransform {
+	public fun <init> ()V
+	public fun equals (Ljava/lang/Object;)Z
+	public abstract fun getKey ()Ljava/lang/String;
+	public fun getSizeIndependent ()Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+	public abstract fun transform (Lio/github/yuroyami/kiteimage/PixelScope;)V
+}
+
+public abstract interface annotation class io/github/yuroyami/kiteimage/InternalKiteImageApi : java/lang/annotation/Annotation {
+}
+
+public final class io/github/yuroyami/kiteimage/KiteImageBlocking {
+	public static final fun executeBlocking (Lio/github/yuroyami/kiteimage/ImageLoader;Ljava/lang/Object;)Lio/github/yuroyami/kiteimage/ImageResult;
+}
+
+public abstract interface annotation class io/github/yuroyami/kiteimage/KiteImageDsl : java/lang/annotation/Annotation {
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/KiteImageModule {
+	public abstract fun install (Lio/github/yuroyami/kiteimage/ImageLoaderBuilder;)V
+}
+
+public final class io/github/yuroyami/kiteimage/KiteImageModules {
+	public static final field INSTANCE Lio/github/yuroyami/kiteimage/KiteImageModules;
+	public final fun register (Ljava/lang/String;Lio/github/yuroyami/kiteimage/KiteImageModule;)V
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/LoadHandle {
+	public fun cancel ()V
+	public abstract fun getJob ()Lkotlinx/coroutines/Job;
+	public abstract fun getPriority ()Lio/github/yuroyami/kiteimage/Priority;
+	public fun isActive ()Z
+	public abstract fun setPriority (Lio/github/yuroyami/kiteimage/Priority;)V
+}
+
+public final class io/github/yuroyami/kiteimage/LoadHandle$DefaultImpls {
+	public static fun cancel (Lio/github/yuroyami/kiteimage/LoadHandle;)V
+	public static fun isActive (Lio/github/yuroyami/kiteimage/LoadHandle;)Z
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/LoadObserver {
+	public fun onEvent (Lio/github/yuroyami/kiteimage/ImageRequest;Lio/github/yuroyami/kiteimage/ImageEvent;)V
+	public fun onEvicted (Ljava/lang/String;J)V
+}
+
+public final class io/github/yuroyami/kiteimage/LoadObserver$DefaultImpls {
+	public static fun onEvent (Lio/github/yuroyami/kiteimage/LoadObserver;Lio/github/yuroyami/kiteimage/ImageRequest;Lio/github/yuroyami/kiteimage/ImageEvent;)V
+	public static fun onEvicted (Lio/github/yuroyami/kiteimage/LoadObserver;Ljava/lang/String;J)V
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/LoadedImage {
+	public abstract fun getByteSize ()J
+	public abstract fun getHeight ()I
+	public abstract fun getInfo ()Lio/github/yuroyami/kiteimage/ImageInfo;
+	public abstract fun getWidth ()I
+}
+
+public final class io/github/yuroyami/kiteimage/LoaderKt {
+	public static final fun ImageLoader (Lkotlin/jvm/functions/Function1;)Lio/github/yuroyami/kiteimage/ImageLoader;
+	public static synthetic fun ImageLoader$default (Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lio/github/yuroyami/kiteimage/ImageLoader;
+	public static final fun getKB (I)J
+	public static final fun getMB (I)J
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/LoaderStats {
+	public abstract fun getDecodes ()J
+	public abstract fun getDiskHits ()J
+	public abstract fun getDownloadedBytes ()J
+	public abstract fun getDownloads ()J
+	public abstract fun getErrors ()Ljava/util/Map;
+	public abstract fun getMemoryHits ()J
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/MemoryAnswer {
+}
+
+public final class io/github/yuroyami/kiteimage/MemoryAnswer$None : io/github/yuroyami/kiteimage/MemoryAnswer {
+	public static final field INSTANCE Lio/github/yuroyami/kiteimage/MemoryAnswer$None;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/MemoryAnswer$Preview : io/github/yuroyami/kiteimage/MemoryAnswer {
+	public fun <init> (Lio/github/yuroyami/kiteimage/LoadedImage;)V
+	public final fun getImage ()Lio/github/yuroyami/kiteimage/LoadedImage;
+}
+
+public final class io/github/yuroyami/kiteimage/MemoryAnswer$Ready : io/github/yuroyami/kiteimage/MemoryAnswer {
+	public fun <init> (Lio/github/yuroyami/kiteimage/LoadedImage;)V
+	public final fun getImage ()Lio/github/yuroyami/kiteimage/LoadedImage;
+}
+
+public final class io/github/yuroyami/kiteimage/MemoryBytes : io/github/yuroyami/kiteimage/ByteSource {
+	public fun <init> ([BLjava/lang/String;)V
+	public synthetic fun <init> ([BLjava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun getPath ()Ljava/lang/String;
+	public fun getSize ()Ljava/lang/Long;
+	public fun readAll (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/MemoryMiss {
+}
+
+public final class io/github/yuroyami/kiteimage/MemoryMiss$ForbiddenByRequest : io/github/yuroyami/kiteimage/MemoryMiss {
+	public static final field INSTANCE Lio/github/yuroyami/kiteimage/MemoryMiss$ForbiddenByRequest;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/MemoryMiss$NotThere : io/github/yuroyami/kiteimage/MemoryMiss {
+	public static final field INSTANCE Lio/github/yuroyami/kiteimage/MemoryMiss$NotThere;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/MemoryMiss$WrongSize : io/github/yuroyami/kiteimage/MemoryMiss {
+	public fun <init> (Lio/github/yuroyami/kiteimage/PixelSize;Lio/github/yuroyami/kiteimage/PixelTarget;)V
+	public final fun component1 ()Lio/github/yuroyami/kiteimage/PixelSize;
+	public final fun component2 ()Lio/github/yuroyami/kiteimage/PixelTarget;
+	public final fun copy (Lio/github/yuroyami/kiteimage/PixelSize;Lio/github/yuroyami/kiteimage/PixelTarget;)Lio/github/yuroyami/kiteimage/MemoryMiss$WrongSize;
+	public static synthetic fun copy$default (Lio/github/yuroyami/kiteimage/MemoryMiss$WrongSize;Lio/github/yuroyami/kiteimage/PixelSize;Lio/github/yuroyami/kiteimage/PixelTarget;ILjava/lang/Object;)Lio/github/yuroyami/kiteimage/MemoryMiss$WrongSize;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getHad ()Lio/github/yuroyami/kiteimage/PixelSize;
+	public final fun getWanted ()Lio/github/yuroyami/kiteimage/PixelTarget;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/MemoryOptions {
+	public final fun getMaxAnimationBytes ()J
+	public final fun getMaxBytes ()Ljava/lang/Long;
+	public final fun getReleaseWhenHidden ()Z
+	public final fun getWindows ()F
+	public final fun setMaxAnimationBytes (J)V
+	public final fun setMaxBytes (Ljava/lang/Long;)V
+	public final fun setReleaseWhenHidden (Z)V
+	public final fun setWindows (F)V
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/MemoryStore {
+	public abstract fun clear ()V
+	public abstract fun getByteSize ()J
+	public abstract fun getEntries ()Ljava/util/List;
+	public abstract fun getMaxBytes ()J
+	public abstract fun put (Lio/github/yuroyami/kiteimage/ImageRequest;Lio/github/yuroyami/kiteimage/LoadedImage;)V
+	public abstract fun remove (Ljava/lang/Object;)Z
+	public abstract fun setMaxBytes (J)V
+	public abstract fun sizes (Ljava/lang/Object;)Ljava/util/List;
+	public abstract fun trimTo (J)V
+}
+
+public final class io/github/yuroyami/kiteimage/MemoryStore$Entry {
+	public fun <init> (Ljava/lang/String;Lio/github/yuroyami/kiteimage/PixelSize;J)V
+	public final fun getByteSize ()J
+	public final fun getKey ()Ljava/lang/String;
+	public final fun getSize ()Lio/github/yuroyami/kiteimage/PixelSize;
+}
+
+public final class io/github/yuroyami/kiteimage/NeededSize {
+	public final fun getHeight ()Ljava/lang/Integer;
+	public final fun getWidth ()I
+	public final fun getWidthStep ()I
+}
+
+public final class io/github/yuroyami/kiteimage/NetworkOptions {
+	public final fun getMaxDownloadBytes ()J
+	public final fun getMaxParallel ()I
+	public final fun getMaxPerHost ()I
+	public final fun getPublicHostsOnly ()Z
+	public final fun getRetries ()I
+	public final fun getTransport ()Lio/github/yuroyami/kiteimage/HttpTransport;
+	public final fun getUserAgent ()Ljava/lang/String;
+	public final fun setMaxDownloadBytes (J)V
+	public final fun setMaxParallel (I)V
+	public final fun setMaxPerHost (I)V
+	public final fun setPublicHostsOnly (Z)V
+	public final fun setRetries (I)V
+	public final fun setTransport (Lio/github/yuroyami/kiteimage/HttpTransport;)V
+	public final fun setUserAgent (Ljava/lang/String;)V
+}
+
+public final class io/github/yuroyami/kiteimage/Palette {
+	public static final field Companion Lio/github/yuroyami/kiteimage/Palette$Companion;
+	public final fun getAccent ()I
+	public final fun getDominant ()I
+	public final fun getOnDominant ()I
+}
+
+public final class io/github/yuroyami/kiteimage/Palette$Companion : io/github/yuroyami/kiteimage/ImageAnalyzer {
+	public fun analyze (Lio/github/yuroyami/kitecanvas/pixels/PixelBuffer;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun getKey ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/PixelImage : io/github/yuroyami/kiteimage/RasterImage {
+	public fun <init> (Lio/github/yuroyami/kiteimage/ImageInfo;Lio/github/yuroyami/kitecanvas/pixels/PixelBuffer;)V
+	public fun getByteSize ()J
+	public fun getHeight ()I
+	public fun getInfo ()Lio/github/yuroyami/kiteimage/ImageInfo;
+	public final fun getPixels ()Lio/github/yuroyami/kitecanvas/pixels/PixelBuffer;
+	public fun getWidth ()I
+	public fun toPixels (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class io/github/yuroyami/kiteimage/PixelScope {
+	public final fun checkActive ()V
+	public final fun getHeight ()I
+	public final fun getPixels ()[I
+	public final fun getSource ()[I
+	public final fun getWidth ()I
+}
+
+public final class io/github/yuroyami/kiteimage/PixelSize {
+	public fun <init> (II)V
+	public final fun component1 ()I
+	public final fun component2 ()I
+	public final fun copy (II)Lio/github/yuroyami/kiteimage/PixelSize;
+	public static synthetic fun copy$default (Lio/github/yuroyami/kiteimage/PixelSize;IIILjava/lang/Object;)Lio/github/yuroyami/kiteimage/PixelSize;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getHeight ()I
+	public final fun getWidth ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/PixelTarget {
+	public fun <init> (Ljava/lang/Integer;Ljava/lang/Integer;Lio/github/yuroyami/kiteimage/Scale;)V
+	public synthetic fun <init> (Ljava/lang/Integer;Ljava/lang/Integer;Lio/github/yuroyami/kiteimage/Scale;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/Integer;
+	public final fun component2 ()Ljava/lang/Integer;
+	public final fun component3 ()Lio/github/yuroyami/kiteimage/Scale;
+	public final fun copy (Ljava/lang/Integer;Ljava/lang/Integer;Lio/github/yuroyami/kiteimage/Scale;)Lio/github/yuroyami/kiteimage/PixelTarget;
+	public static synthetic fun copy$default (Lio/github/yuroyami/kiteimage/PixelTarget;Ljava/lang/Integer;Ljava/lang/Integer;Lio/github/yuroyami/kiteimage/Scale;ILjava/lang/Object;)Lio/github/yuroyami/kiteimage/PixelTarget;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getHeight ()Ljava/lang/Integer;
+	public final fun getScale ()Lio/github/yuroyami/kiteimage/Scale;
+	public final fun getWidth ()Ljava/lang/Integer;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/PixelTools {
+	public static final field INSTANCE Lio/github/yuroyami/kiteimage/PixelTools;
+	public final fun resample (Lio/github/yuroyami/kitecanvas/pixels/PixelBuffer;II)Lio/github/yuroyami/kitecanvas/pixels/PixelBuffer;
+	public final fun upright (Lio/github/yuroyami/kitecanvas/pixels/PixelBuffer;I)Lio/github/yuroyami/kitecanvas/pixels/PixelBuffer;
+}
+
+public final class io/github/yuroyami/kiteimage/Plan {
+	public fun <init> (Ljava/lang/String;Ljava/util/List;)V
+	public final fun getNow ()Ljava/lang/String;
+	public final fun getPath ()Ljava/util/List;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/Playback {
+	public fun <init> ()V
+	public fun <init> (ZFLio/github/yuroyami/kiteimage/Repeat;)V
+	public synthetic fun <init> (ZFLio/github/yuroyami/kiteimage/Repeat;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun attach (Lio/github/yuroyami/kiteimage/AnimatedImage;)V
+	public final fun getFrame ()I
+	public final fun getOnEnd ()Lkotlin/jvm/functions/Function0;
+	public final fun getPosition-UwyO8pc ()J
+	public final fun getRepeat ()Lio/github/yuroyami/kiteimage/Repeat;
+	public final fun getSpeed ()F
+	public final fun getState ()Lkotlinx/coroutines/flow/StateFlow;
+	public final fun isPlaying ()Z
+	public final fun restart ()V
+	public final fun seekTo (I)V
+	public final fun seekTo-LRDsOJo (J)V
+	public final fun setOnEnd (Lkotlin/jvm/functions/Function0;)V
+	public final fun setPlaying (Z)V
+	public final fun setRepeat (Lio/github/yuroyami/kiteimage/Repeat;)V
+	public final fun setSpeed (F)V
+	public final fun tick-LRDsOJo (J)V
+}
+
+public final class io/github/yuroyami/kiteimage/Playback$State {
+	public fun <init> (IZ)V
+	public final fun component1 ()I
+	public final fun component2 ()Z
+	public final fun copy (IZ)Lio/github/yuroyami/kiteimage/Playback$State;
+	public static synthetic fun copy$default (Lio/github/yuroyami/kiteimage/Playback$State;IZILjava/lang/Object;)Lio/github/yuroyami/kiteimage/Playback$State;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getFrame ()I
+	public fun hashCode ()I
+	public final fun isPlaying ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/Priority : java/lang/Enum {
+	public static final field High Lio/github/yuroyami/kiteimage/Priority;
+	public static final field Idle Lio/github/yuroyami/kiteimage/Priority;
+	public static final field Normal Lio/github/yuroyami/kiteimage/Priority;
+	public static final field Soon Lio/github/yuroyami/kiteimage/Priority;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/yuroyami/kiteimage/Priority;
+	public static fun values ()[Lio/github/yuroyami/kiteimage/Priority;
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/RasterImage : io/github/yuroyami/kiteimage/LoadedImage {
+	public abstract fun toPixels (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/Repeat {
+}
+
+public final class io/github/yuroyami/kiteimage/Repeat$Forever : io/github/yuroyami/kiteimage/Repeat {
+	public static final field INSTANCE Lio/github/yuroyami/kiteimage/Repeat$Forever;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/Repeat$FromFile : io/github/yuroyami/kiteimage/Repeat {
+	public static final field INSTANCE Lio/github/yuroyami/kiteimage/Repeat$FromFile;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/Repeat$Times : io/github/yuroyami/kiteimage/Repeat {
+	public fun <init> (I)V
+	public final fun component1 ()I
+	public final fun copy (I)Lio/github/yuroyami/kiteimage/Repeat$Times;
+	public static synthetic fun copy$default (Lio/github/yuroyami/kiteimage/Repeat$Times;IILjava/lang/Object;)Lio/github/yuroyami/kiteimage/Repeat$Times;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCount ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/RequestKt {
+	public static final fun ImageRequest (Ljava/lang/Object;Lkotlin/jvm/functions/Function1;)Lio/github/yuroyami/kiteimage/ImageRequest;
+	public static synthetic fun ImageRequest$default (Ljava/lang/Object;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lio/github/yuroyami/kiteimage/ImageRequest;
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/RequestRewriter {
+	public abstract fun rewrite (Lio/github/yuroyami/kiteimage/ImageRequest;)Lio/github/yuroyami/kiteimage/ImageRequest;
+}
+
+public final class io/github/yuroyami/kiteimage/Scale : java/lang/Enum {
+	public static final field Fill Lio/github/yuroyami/kiteimage/Scale;
+	public static final field Fit Lio/github/yuroyami/kiteimage/Scale;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/yuroyami/kiteimage/Scale;
+	public static fun values ()[Lio/github/yuroyami/kiteimage/Scale;
+}
+
+public final class io/github/yuroyami/kiteimage/SignedUrls {
+	public static final field INSTANCE Lio/github/yuroyami/kiteimage/SignedUrls;
+	public final fun getAzure ()[Ljava/lang/String;
+	public final fun getCloudFront ()[Ljava/lang/String;
+	public final fun getGoogleCloudStorage ()[Ljava/lang/String;
+	public final fun getS3 ()[Ljava/lang/String;
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/SizeSource {
+	public abstract fun size (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/SlotState {
+}
+
+public final class io/github/yuroyami/kiteimage/SlotState$Failed : io/github/yuroyami/kiteimage/SlotState {
+	public fun <init> (Lio/github/yuroyami/kiteimage/ImageError;)V
+	public final fun getError ()Lio/github/yuroyami/kiteimage/ImageError;
+}
+
+public final class io/github/yuroyami/kiteimage/SlotState$Loading : io/github/yuroyami/kiteimage/SlotState {
+	public fun <init> (JLjava/lang/Long;)V
+	public final fun getReceived ()J
+	public final fun getTotal ()Ljava/lang/Long;
+}
+
+public final class io/github/yuroyami/kiteimage/SlotState$Showing : io/github/yuroyami/kiteimage/SlotState {
+	public fun <init> (ZLio/github/yuroyami/kiteimage/Trace;)V
+	public final fun getTrace ()Lio/github/yuroyami/kiteimage/Trace;
+	public final fun isStale ()Z
+}
+
+public final class io/github/yuroyami/kiteimage/SlotState$Waiting : io/github/yuroyami/kiteimage/SlotState {
+	public static final field INSTANCE Lio/github/yuroyami/kiteimage/SlotState$Waiting;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/yuroyami/kiteimage/StoreCipher {
+	public abstract fun decrypt ([B)[B
+	public abstract fun encrypt ([B)[B
+}
+
+public final class io/github/yuroyami/kiteimage/StoreOptions {
+	public final fun getAppName ()Ljava/lang/String;
+	public final fun getDirectory ()Ljava/lang/String;
+	public final fun getMaxBytes ()Ljava/lang/Long;
+	public final fun off ()V
+	public final fun setAppName (Ljava/lang/String;)V
+	public final fun setDirectory (Ljava/lang/String;)V
+	public final fun setMaxBytes (Ljava/lang/Long;)V
+	public final fun wrap (Lio/github/yuroyami/kiteimage/StoreCipher;)V
+}
+
+public final class io/github/yuroyami/kiteimage/StoredInfo {
+	public final fun getAccount ()Ljava/lang/String;
+	public final fun getAddress ()Ljava/lang/String;
+	public final fun getByteSize ()J
+	public final fun getHost ()Ljava/lang/String;
+	public final fun getImage ()Lio/github/yuroyami/kiteimage/ImageInfo;
+	public final fun getStoredAtMillis ()J
+	public final fun getThumbHash ()[B
+	public final fun isFresh ()Z
+	public final fun isPinned ()Z
+}
+
+public final class io/github/yuroyami/kiteimage/Support : java/lang/Enum {
+	public static final field Full Lio/github/yuroyami/kiteimage/Support;
+	public static final field IfNobodyElse Lio/github/yuroyami/kiteimage/Support;
+	public static final field No Lio/github/yuroyami/kiteimage/Support;
+	public static final field Still Lio/github/yuroyami/kiteimage/Support;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/yuroyami/kiteimage/Support;
+	public static fun values ()[Lio/github/yuroyami/kiteimage/Support;
+}
+
+public final class io/github/yuroyami/kiteimage/ThumbHash : io/github/yuroyami/kiteimage/ImageAnalyzer {
+	public static final field INSTANCE Lio/github/yuroyami/kiteimage/ThumbHash;
+	public fun analyze (Lio/github/yuroyami/kitecanvas/pixels/PixelBuffer;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public final fun aspectRatio ([B)Ljava/lang/Float;
+	public final fun decode ([B)Lio/github/yuroyami/kitecanvas/pixels/PixelBuffer;
+	public final fun encode (Lio/github/yuroyami/kitecanvas/pixels/PixelBuffer;)[B
+	public fun getKey ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/Trace {
+	public final fun getDecoder ()Ljava/lang/String;
+	public final fun getMemoryMiss ()Lio/github/yuroyami/kiteimage/MemoryMiss;
+	public final fun getOrigin ()Lio/github/yuroyami/kiteimage/Trace$Origin;
+	public final fun getSteps ()Ljava/util/List;
+	public final fun getTotalMillis ()D
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/Trace$Origin : java/lang/Enum {
+	public static final field Disk Lio/github/yuroyami/kiteimage/Trace$Origin;
+	public static final field Local Lio/github/yuroyami/kiteimage/Trace$Origin;
+	public static final field Memory Lio/github/yuroyami/kiteimage/Trace$Origin;
+	public static final field Network Lio/github/yuroyami/kiteimage/Trace$Origin;
+	public static final field None Lio/github/yuroyami/kiteimage/Trace$Origin;
+	public static final field Revalidated Lio/github/yuroyami/kiteimage/Trace$Origin;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/yuroyami/kiteimage/Trace$Origin;
+	public static fun values ()[Lio/github/yuroyami/kiteimage/Trace$Origin;
+}
+
+public final class io/github/yuroyami/kiteimage/Trace$Step {
+	public fun <init> (Ljava/lang/String;DLjava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;DLjava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getDetail ()Ljava/lang/String;
+	public final fun getMillis ()D
+	public final fun getName ()Ljava/lang/String;
+}
+
+public final class io/github/yuroyami/kiteimage/WhenModelChanges : java/lang/Enum {
+	public static final field KeepOld Lio/github/yuroyami/kiteimage/WhenModelChanges;
+	public static final field StartOver Lio/github/yuroyami/kiteimage/WhenModelChanges;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/yuroyami/kiteimage/WhenModelChanges;
+	public static fun values ()[Lio/github/yuroyami/kiteimage/WhenModelChanges;
+}
+
+public final class io/github/yuroyami/kiteimage/fakes/Fakes {
+	public static final field INSTANCE Lio/github/yuroyami/kiteimage/fakes/Fakes;
+	public final fun event (Lio/github/yuroyami/kiteimage/ImageResult;)Lio/github/yuroyami/kiteimage/ImageEvent;
+	public final fun failure (Ljava/lang/Object;Lio/github/yuroyami/kiteimage/ImageError;)Lio/github/yuroyami/kiteimage/ImageResult;
+	public final fun success (Ljava/lang/Object;Lio/github/yuroyami/kiteimage/LoadedImage;)Lio/github/yuroyami/kiteimage/ImageResult;
+}
+

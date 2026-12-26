@@ -1,0 +1,10 @@
+public final class io/github/yuroyami/kiteimage/compose/resources/ComposeResourcesModule : io/github/yuroyami/kiteimage/KiteImageModule {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun install (Lio/github/yuroyami/kiteimage/ImageLoaderBuilder;)V
+}
+
+public final class io/github/yuroyami/kiteimage/compose/resources/ResourcesKt {
+	public static final fun composeResources (Lio/github/yuroyami/kiteimage/ImageLoaderBuilder;)V
+}
+
