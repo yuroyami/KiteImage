@@ -1,0 +1,23 @@
+Probe8.java:33: warning: [unchecked] unchecked method invocation: method add in class Builder is applied to given types
+                .components(new ComponentRegistry.Builder().add(i).add(f, kotlin.jvm.internal.Reflection.getOrCreateKotlinClass(Uri.class)).build()).build();
+                                                                      ^
+  required: Factory<T>,KClass<T>
+  found:    Factory<Uri>,KClass
+  where T is a type-variable:
+    T extends Object declared in method <T>add(Factory<T>,KClass<T>)
+Probe8.java:33: warning: [unchecked] unchecked conversion
+                .components(new ComponentRegistry.Builder().add(i).add(f, kotlin.jvm.internal.Reflection.getOrCreateKotlinClass(Uri.class)).build()).build();
+                                                                                                                               ^
+  required: KClass<T>
+  found:    KClass
+  where T is a type-variable:
+    T extends Object declared in method <T>add(Factory<T>,KClass<T>)
+2 warnings
+https://e.com/i.jpg  ->  https://e.com/i.jpg?width=100&height=50
+https://e.com/i.jpg?sig=x%2By  ->  https://e.com/i.jpg?width=100&height=50
+https://e.com/a%20b.jpg  ->  https://e.com/a b.jpg?width=100&height=50
+https://e.com/track%231.jpg  ->  https://e.com/track#1.jpg?width=100&height=50
+https://e.com/50%25.jpg  ->  https://e.com/50%.jpg?width=100&height=50
+https://e.com/a%2Fb.jpg  ->  https://e.com/a/b.jpg?width=100&height=50
+size written into the address=false  fetches for 400, 300, 200, 100 px: 1  entries in the memory cache: 1
+size written into the address=true  fetches for 400, 300, 200, 100 px: 4  entries in the memory cache: 4

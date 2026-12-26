@@ -1,0 +1,10 @@
+build/
+.idea/
+.DS_Store
+local.properties
+*.iml
+xcuserdata/
+
+# Written by failed golden image tests.
+*.actual.png
+*.diff.png

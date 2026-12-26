@@ -1,0 +1,68 @@
+<!doctype html><meta charset="utf-8"><title>decode</title>
+<script type="module">
+// ?lib=js|wasm|native|nativemain & mode=steady|curve|support & cases=file:op,file:op & warm=ms & measure=ms
+const q = new URLSearchParams(location.search)
+const sizes = { 'fjord12': [4000, 3000], 'forest12': [4000, 3000], 'iphone': [4032, 3024], 'screen-phone': [1080, 2400], 'screen-desktop': [2560, 1440], 'flower': [2268, 1512], 'icon': [512, 512], 'pan': [480, 270] }
+const sizeOf = (f) => { for (const k in sizes) if (f.startsWith(k)) return sizes[k]; return [1080, 1350] }
+const bytesOf = async (f) => new Int8Array(await (await fetch('/images/' + f)).arrayBuffer())
+const lib = q.get('lib'), mode = q.get('mode') ?? 'steady', warm = Number(q.get('warm') ?? 3000), measure = Number(q.get('measure') ?? 3000)
+const cases = (q.get('cases') ?? '').split(',').filter(Boolean).map((c) => c.split(':'))
+const stats = (name, op, t) => { t.sort((a, b) => a - b); const n = t.length, f = (x) => x.toFixed(2); return `steady\t${lib}\t${op}\t${name}\t\tn=${n}\tmed=${f(t[n >> 1])}\tp10=${f(t[Math.floor(n / 10)])}\tp90=${f(t[Math.min(n - 1, Math.floor(n * 9 / 10))])}\tmin=${f(t[0])}\tmax=${f(t[n - 1])}` }
+
+// The browser's decoder, in a worker as Coil 3.7 does it: createImageBitmap with a resize, a draw, a read back, a transfer.
+const code = `let canvas, context; onmessage = async (e) => { const { data, w, h, id } = e.data; try {
+  const s = performance.now(); const bmp = await createImageBitmap(new Blob([data]), w ? { resizeWidth: w, resizeHeight: h, resizeQuality: 'high' } : {}); const d = performance.now()
+  if (!canvas || canvas.width < bmp.width || canvas.height < bmp.height) { canvas = new OffscreenCanvas(bmp.width, bmp.height); context = canvas.getContext('2d', { willReadFrequently: true }) }
+  context.clearRect(0, 0, bmp.width, bmp.height); context.drawImage(bmp, 0, 0); const px = context.getImageData(0, 0, bmp.width, bmp.height); const r = performance.now()
+  postMessage({ id, w: bmp.width, h: bmp.height, decode: d - s, read: r - d, buffer: px.data.buffer }, [px.data.buffer]); bmp.close() } catch (x) { postMessage({ id, error: String(x) }) } }`
+let worker, next = 0; const waiting = new Map()
+const native = (data, w, h) => new Promise((ok, no) => {
+  if (!worker) { worker = new Worker(URL.createObjectURL(new Blob([code], { type: 'text/javascript' }))); worker.onmessage = (e) => { const p = waiting.get(e.data.id); waiting.delete(e.data.id); e.data.error ? p.no(new Error(e.data.error)) : p.ok(e.data) } }
+  const id = next++; waiting.set(id, { ok, no }); const copy = data.slice().buffer; worker.postMessage({ data: copy, w, h, id }, [copy])
+})
+
+window.run = async () => {
+  const out = []
+  if (mode === 'support') {
+    for (const [f] of cases) { try { const r = await native(await bytesOf(f)); out.push(`support\t${f}\tyes ${r.w}x${r.h}`) } catch (x) { out.push(`support\t${f}\tno ${x.message}`) } }
+    for (const t of ['jpeg', 'png', 'webp', 'gif', 'avif', 'jxl', 'heic', 'heif', 'tiff', 'jp2']) out.push(`ImageDecoder\timage/${t}\t${typeof ImageDecoder === 'undefined' ? 'no API' : await ImageDecoder.isTypeSupported('image/' + t)}`)
+    out.push(navigator.userAgent + ' cores=' + navigator.hardwareConcurrency)
+    return out.join('\n')
+  }
+  if (mode === 'anim') {   // every frame through WebCodecs' ImageDecoder, the browser's own animation decoder
+    for (const [f] of cases) {
+      const data = await bytesOf(f), t = []; let frames = 0
+      for (let i = 0; i < 8; i++) {
+        const s = performance.now(), d = new ImageDecoder({ data, type: 'image/' + f.split('.').pop() })
+        await d.tracks.ready; frames = 0
+        for (let k = 0; ; k++) { let r; try { r = await d.decode({ frameIndex: k }) } catch { break } frames++; r.image.close() }
+        d.close(); t.push(performance.now() - s)
+      }
+      t.sort((a, b) => a - b); out.push(`anim\tImageDecoder\t${f}\tframes=${frames}\tmed=${t[t.length >> 1].toFixed(1)}\tmin=${t[0].toFixed(1)}`)
+    }
+    return out.join('\n')
+  }
+  let kodec
+  const load = performance.now()
+  if (lib === 'js') kodec = await import('/js/bench-js.mjs')
+  if (lib === 'wasm') kodec = await import('/wasm/bench-wasm.mjs')
+  if (kodec) out.push(`load\t${lib}\t${(performance.now() - load).toFixed(1)} ms for module fetch and start`)
+  for (const [f, op] of cases) {
+    const data = await bytesOf(f), [w, h] = sizeOf(f)
+    try {
+      if (kodec) out.push(mode === 'curve' ? kodec.webCurve(lib + '-chrome', f, op, data, w, h, Number(q.get('runs') ?? 10)) : kodec.webSteady(lib + '-chrome', f, op, data, w, h, warm, measure, 3))
+      else {
+        const tw = op === 'full' ? 0 : Number(op.slice(1)), th = tw ? Math.round(h * tw / w) : 0
+        const t = [], dec = []; let end = performance.now() + warm
+        if (mode === 'curve') { for (let i = 0; i < 10; i++) { const s = performance.now(); await native(data, tw, th); t.push((performance.now() - s).toFixed(1)) } out.push(`curve\t${lib}\t${op}\t${f}\t${t}`); continue }
+        while (performance.now() < end) await native(data, tw, th)
+        end = performance.now() + measure
+        while (performance.now() < end || t.length < 3) { const s = performance.now(); const r = await native(data, tw, th); t.push(performance.now() - s); dec.push(r.decode) }
+        out.push(stats(f, op, t) + `\tcreateImageBitmap=${dec.sort((a, b) => a - b)[dec.length >> 1].toFixed(2)}`)
+      }
+    } catch (x) { out.push(`error\t${lib}\t${op}\t${f}\t${x?.message ?? x}`) }
+    console.log(out.at(-1))
+  }
+  return ''
+}
+</script>

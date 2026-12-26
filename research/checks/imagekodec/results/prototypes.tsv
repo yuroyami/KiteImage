@@ -1,0 +1,52 @@
+# Fri Dec 25 06:32:36 UTC 2026 load: 1.82 1.51 1.74
+steady	jvm-jars	ik	full	fjord-1080-base.jpg	1080x1350	n=135	med=26.5232	p10=19.8281	p90=28.2960	min=19.0217	max=36.0162	alloc=8088064
+steady	jvm-jars-fast	ik	full	fjord-1080-base.jpg	1080x1350	n=173	med=18.7519	p10=18.3400	p90=26.1780	min=18.2088	max=26.8210	alloc=8088064
+steady	Dalvik 2.1.0 jit	full	fjord-1080-base.jpg	n=69	med=36.3990	p10=34.5910	p90=40.0785	min=32.6989	max=41.4612
+steady	Dalvik 2.1.0 fastjit	full	fjord-1080-base.jpg	n=102	med=23.9156	p10=23.4992	p90=25.2724	min=22.9957	max=37.9288
+steady	jvm-jars	ik	full	fjord-1080-prog.jpg	1080x1350	n=86	med=39.2078	p10=37.7682	p90=47.6284	min=36.6639	max=55.1819	alloc=12562368
+steady	jvm-jars-fast	ik	full	fjord-1080-prog.jpg	1080x1350	n=88	med=38.4695	p10=37.5304	p90=44.0295	min=36.4901	max=57.5832	alloc=12562368
+steady	Dalvik 2.1.0 jit	full	fjord-1080-prog.jpg	n=52	med=46.1627	p10=44.9283	p90=53.1678	min=44.5791	max=67.0868
+steady	Dalvik 2.1.0 fastjit	full	fjord-1080-prog.jpg	n=53	med=46.4486	p10=44.7679	p90=50.0762	min=43.9833	max=66.4476
+steady	jvm-jars	ik	full	fjord12-base.jpg	4000x3000	n=17	med=229.3217	p10=156.3883	p90=235.5538	min=151.4971	max=235.8591	alloc=66093304
+steady	jvm-jars-fast	ik	full	fjord12-base.jpg	4000x3000	n=22	med=155.7355	p10=145.6818	p90=205.1894	min=144.6193	max=206.9926	alloc=66093304
+steady	Dalvik 2.1.0 jit	full	fjord12-base.jpg	n=13	med=192.1447	p10=183.1483	p90=205.6006	min=180.5208	max=293.2206
+steady	Dalvik 2.1.0 fastjit	full	fjord12-base.jpg	n=13	med=193.0554	p10=183.0181	p90=259.3403	min=182.9581	max=295.8203
+steady	jvm-jars	ik	full	fjord-1080.png	1080x1350	n=73	med=46.3746	p10=44.2626	p90=54.1812	min=43.6425	max=70.1395	alloc=24794904
+steady	jvm-jars-fast	ik	full	fjord-1080.png	1080x1350	n=67	med=56.5634	p10=45.3918	p90=58.6929	min=44.5779	max=59.5924	alloc=24794904
+steady	Dalvik 2.1.0 jit	full	fjord-1080.png	n=23	med=109.5068	p10=104.0377	p90=128.2625	min=101.7191	max=142.1818
+steady	Dalvik 2.1.0 fastjit	full	fjord-1080.png	n=31	med=67.7567	p10=65.8768	p90=128.8706	min=65.2954	max=129.1905
+steady	jvm-jars	ik	full	screen-phone.png	1080x2400	n=141	med=24.7450	p10=21.2158	p90=28.8545	min=20.4789	max=32.4045	alloc=27124328
+steady	jvm-jars-fast	ik	full	screen-phone.png	1080x2400	n=158	med=21.3188	p10=18.0472	p90=26.4085	min=17.5808	max=29.9851	alloc=27124328
+steady	Dalvik 2.1.0 jit	full	screen-phone.png	n=25	med=99.4756	p10=96.3534	p90=104.1465	min=95.7689	max=110.5721
+steady	Dalvik 2.1.0 fastjit	full	screen-phone.png	n=83	med=29.8670	p10=29.0467	p90=32.1821	min=28.4088	max=36.9011
+steady	jvm-jars	ik	full	flower-alpha.png	2268x1512	n=18	med=195.5715	p10=190.2648	p90=202.4837	min=189.9641	max=202.8177	alloc=57445960
+steady	jvm-jars-fast	ik	full	flower-alpha.png	2268x1512	n=15	med=231.6279	p10=227.5643	p90=240.6943	min=227.3266	max=298.1395	alloc=57445960
+steady	Dalvik 2.1.0 jit	full	flower-alpha.png	n=8	med=343.9081	p10=320.6241	p90=352.8101	min=320.6241	max=352.8101
+steady	Dalvik 2.1.0 fastjit	full	flower-alpha.png	n=9	med=303.9540	p10=250.2643	p90=355.6960	min=250.2643	max=355.6960
+steady	jvm-jars	ik	full	fjord-1080-lossless.webp	1080x1350	n=37	med=95.7219	p10=95.1697	p90=98.4219	min=93.4684	max=102.7939	alloc=6090720
+steady	jvm-jars-fast	ik	full	fjord-1080-lossless.webp	1080x1350	n=59	med=59.6051	p10=59.0655	p90=60.1874	min=58.4355	max=62.6012	alloc=6279592
+steady	Dalvik 2.1.0 jit	full	fjord-1080-lossless.webp	n=10	med=250.7315	p10=249.6678	p90=253.6451	min=248.8449	max=253.6451
+steady	Dalvik 2.1.0 fastjit	full	fjord-1080-lossless.webp	n=39	med=59.7006	p10=57.3521	p90=85.0180	min=55.1071	max=86.7985
+steady	jvm-jars	ik	full	screen-phone-lossless.webp	1080x2400	n=333	med=10.2715	p10=9.9794	p90=11.0339	min=9.4184	max=14.4052	alloc=10501064
+steady	jvm-jars-fast	ik	full	screen-phone-lossless.webp	1080x2400	n=404	med=8.3730	p10=8.0615	p90=9.3849	min=7.7521	max=15.4082	alloc=10554584
+steady	Dalvik 2.1.0 jit	full	screen-phone-lossless.webp	n=139	med=17.8700	p10=17.1245	p90=19.0124	min=16.6992	max=23.9935
+steady	Dalvik 2.1.0 fastjit	full	screen-phone-lossless.webp	n=166	med=15.0054	p10=14.4900	p90=15.5533	min=14.1590	max=20.1993
+steady	Dalvik 2.1.0 aot	full	fjord-1080-base.jpg	n=92	med=26.5051	p10=25.5963	p90=30.1029	min=25.1674	max=37.1194
+steady	Dalvik 2.1.0 fastaot	full	fjord-1080-base.jpg	n=95	med=24.6007	p10=23.8728	p90=31.0991	min=23.0286	max=41.8586
+steady	Dalvik 2.1.0 aot	full	screen-phone.png	n=23	med=111.8842	p10=106.0075	p90=125.4200	min=103.9581	max=135.8625
+steady	Dalvik 2.1.0 fastaot	full	screen-phone.png	n=77	med=31.4966	p10=30.2311	p90=35.3680	min=29.4521	max=47.9273
+steady	Dalvik 2.1.0 aot	full	fjord-1080-lossless.webp	n=16	med=159.6737	p10=157.0977	p90=165.2019	min=155.9440	max=168.9213
+steady	Dalvik 2.1.0 fastaot	full	fjord-1080-lossless.webp	n=43	med=57.6694	p10=57.0473	p90=60.4708	min=54.5353	max=90.2777
+# done Fri Dec 25 06:41:27 UTC 2026
+# Fri Dec 25 06:42:47 UTC 2026 second round for PNG: jars-fast2 = png.py and png2.py; load: 2.07 1.50 1.55
+steady	jvm-jars	ik	full	flower-alpha.png	2268x1512	n=11	med=228.5789	p10=220.5690	p90=278.3387	min=214.7797	max=287.0327	alloc=57445960
+steady	jvm-jars-fast2	ik	full	flower-alpha.png	2268x1512	n=13	med=190.5929	p10=184.5986	p90=224.8655	min=183.6052	max=243.3309	alloc=57445960
+steady	jvm-jars	ik	full	flower-alpha.png	2268x1512	n=11	med=230.9422	p10=216.8817	p90=274.1040	min=215.4151	max=277.0949	alloc=57445960
+steady	jvm-jars-fast2	ik	full	flower-alpha.png	2268x1512	n=14	med=186.8261	p10=179.8981	p90=197.5734	min=179.0935	max=233.5041	alloc=57445960
+steady	jvm-jars	ik	full	fjord-1080.png	1080x1350	n=51	med=47.1355	p10=44.3951	p90=59.6375	min=43.8217	max=60.9026	alloc=24794904
+steady	jvm-jars-fast2	ik	full	fjord-1080.png	1080x1350	n=50	med=52.8734	p10=43.0572	p90=58.4861	min=41.8806	max=60.7111	alloc=24794904
+steady	jvm-jars	ik	full	fjord-1080.png	1080x1350	n=54	med=45.9159	p10=44.0487	p90=49.5386	min=43.7116	max=61.4275	alloc=24794904
+steady	jvm-jars-fast2	ik	full	fjord-1080.png	1080x1350	n=54	med=44.7923	p10=42.4846	p90=54.3762	min=41.4675	max=74.3198	alloc=24794904
+steady	Dalvik 2.1.0 fast2jit	full	screen-phone.png	n=88	med=27.9764	p10=26.8886	p90=30.5490	min=26.4086	max=40.1323
+steady	Dalvik 2.1.0 fast2jit	full	fjord-1080.png	n=30	med=95.5825	p10=64.6688	p90=97.2535	min=63.1253	max=102.7375
+steady	Dalvik 2.1.0 fast2jit	full	flower-alpha.png	n=9	med=298.2897	p10=219.8177	p90=315.5257	min=219.8177	max=315.5257

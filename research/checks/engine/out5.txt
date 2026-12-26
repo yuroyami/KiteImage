@@ -1,0 +1,2 @@
+decoder: cancelled while running; work finished anyway=true; job cancelled=true; images kept in the memory cache=0
+fetcher returns ready image: cancelled while running; work finished anyway=true; job cancelled=true; images kept in the memory cache=1

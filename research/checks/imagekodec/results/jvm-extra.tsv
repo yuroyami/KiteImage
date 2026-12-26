@@ -1,0 +1,30 @@
+# Fri Dec 25 05:42:38 UTC 2026 -Xms2g -Xmx2g
+steady	ik	w540	fjord-1080-base.jpg	540x675	n=252	med=11.7894	p10=11.5518	p90=12.3213	min=11.3595	max=14.9737	alloc=2602880
+steady	ik	w540	fjord-1080-prog.jpg	540x675	n=96	med=30.8183	p10=29.8100	p90=32.2633	min=28.5499	max=42.3665	alloc=7077184
+steady	ik	probe	fjord-1080-base.jpg	1080x1350	n=51299	med=0.0001	p10=0.0001	p90=0.0002	min=0.0001	max=0.0222	alloc=168
+steady	ik	probe	fjord12-base.jpg	4000x3000	n=51309	med=0.0001	p10=0.0001	p90=0.0002	min=0.0001	max=0.0263	alloc=144
+steady	ik	probe	fjord-1080.png	1080x1350	n=42178	med=0.0002	p10=0.0002	p90=0.0002	min=0.0001	max=0.0271	alloc=624
+steady	ik	probe	fjord-1080-lossy.webp	1080x1350	n=145494	med=0.0000	p10=0.0000	p90=0.0001	min=0.0000	max=0.0333	alloc=152
+steady	ik	probe	fjord-1080.avif	1080x1350	n=1088	med=0.0067	p10=0.0062	p90=0.0075	min=0.0058	max=0.0314	alloc=31840
+steady	ik	probe	fjord-1080-d1.jxl	1080x1350	n=62401	med=0.0001	p10=0.0001	p90=0.0001	min=0.0001	max=0.0304	alloc=552
+steady	ik	probe	iphone.heic	4032x3024	n=23	med=0.3064	p10=0.2945	p90=0.3499	min=0.2911	max=0.5567	alloc=616608
+steady	ik	probe	pan-60f.gif	480x270	n=13	med=0.5708	p10=0.5665	p90=0.7409	min=0.5665	max=0.8496	alloc=2176
+steady	ik	probe	pan-60f.webp	480x270	n=1959	med=0.0037	p10=0.0036	p90=0.0039	min=0.0034	max=0.0242	alloc=11528
+steady	ik	srgb	iphone.heic	4032x3024	n=11	med=908.5435	p10=891.2905	p90=1089.6920	min=891.2034	max=1227.4826	alloc=223631592
+steady	ik	full	iphone.heic	4032x3024	n=11	med=707.3363	p10=699.0580	p90=902.3523	min=686.1944	max=913.4928	alloc=173558256
+steady	ik	grid4	iphone.heic	4032x3024	n=21	med=346.0773	p10=336.5018	p90=361.2257	min=332.6767	max=376.1644	alloc=87815416
+steady	ik	scale400	screen-phone.png	400x889	n=92	med=25.9648	p10=25.6405	p90=35.2309	min=24.6154	max=37.8619	alloc=1422440
+steady	ik	scale400	fjord12-lossy.webp	400x300	n=52	med=48.0481	p10=47.8365	p90=49.0443	min=47.7798	max=52.9832	alloc=480088
+steady	ik	scale540	fjord-1080-base.jpg	540x675	n=183	med=13.6382	p10=13.2494	p90=14.1095	min=12.5968	max=19.0889	alloc=1458040
+steady	ik	scale1000	fjord-1080-base.jpg	1000x1250	n=55	med=46.0014	p10=45.8069	p90=46.5713	min=45.7013	max=47.3977	alloc=5000040
+steady	ik	fastscaleV400	screen-phone.png	400x889	n=123	med=20.0379	p10=18.6711	p90=22.3284	min=18.0598	max=23.3981	alloc=1450560
+steady	ik	fastscaleV400	fjord12-lossy.webp	400x300	n=104	med=22.7903	p10=22.2960	p90=24.8387	min=22.0220	max=44.7284	alloc=566560
+steady	ik	fastscaleV540	fjord-1080-base.jpg	540x675	n=440	med=5.5716	p10=5.4614	p90=5.9779	min=5.3852	max=10.6934	alloc=1488400
+steady	ik	fastscaleV1000	fjord-1080-base.jpg	1000x1250	n=96	med=26.7613	p10=25.7921	p90=27.0289	min=16.4110	max=27.6034	alloc=5037760
+steady	ik	toskia	screen-phone.png	1080x2400	n=493	med=4.9334	p10=4.6435	p90=5.6090	min=4.4623	max=13.9528	alloc=269128
+steady	skia	w400q	fjord-1080-base.jpg	400x500	n=138	med=21.3267	p10=21.0467	p90=21.9821	min=20.8532	max=39.6252	alloc=968
+steady	skia	w400q	screen-phone.png	400x889	n=116	med=25.7166	p10=25.0359	p90=26.5605	min=24.1089	max=34.9214	alloc=968
+par	ik	full	fjord-1080-base.jpg	threads=1	52.47 decodes/s
+par	skia	full	fjord-1080-base.jpg	threads=1	76.36 decodes/s
+par	ik	full	fjord-1080-base.jpg	threads=4	194.48 decodes/s
+par	skia	full	fjord-1080-base.jpg	threads=4	306.01 decodes/s

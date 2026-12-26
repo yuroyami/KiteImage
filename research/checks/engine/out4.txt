@@ -1,0 +1,5 @@
+transformations(circle)                                key extras={coil#transformations=0:circle, coil#size=Size(width=Pixels(px=100), height=Pixels(px=100))} source=NETWORK fetches=1
+transformations(blur)                                  key extras={coil#transformations=0:blur, coil#size=Size(width=Pixels(px=100), height=Pixels(px=100))} source=NETWORK fetches=1
+transformations(circle).memoryCacheKey(null as Key?)   key extras={coil#size=Size(width=Pixels(px=100), height=Pixels(px=100))} source=NETWORK fetches=1
+transformations(blur).memoryCacheKey(null as Key?)     key extras={coil#size=Size(width=Pixels(px=100), height=Pixels(px=100))} source=MEMORY_CACHE fetches=0
+transformations(circle).memoryCacheKeyExtras(map)      key extras={user=7, coil#size=Size(width=Pixels(px=100), height=Pixels(px=100))} source=NETWORK fetches=1

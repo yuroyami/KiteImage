@@ -1,0 +1,8 @@
+modules:
+  - api-draft
+  - build-plugins/abi-check
+  - build-plugins/dokka
+
+plugins:
+  - //build-plugins/abi-check
+  - //build-plugins/dokka

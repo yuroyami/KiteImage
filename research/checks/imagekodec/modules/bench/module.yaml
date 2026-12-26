@@ -1,0 +1,17 @@
+# Benchmark harness, common code. Not part of ImageKodec: it exists only in this working copy.
+product:
+  type: kmp/lib
+  platforms: [ js, wasmJs, linuxX64 ]
+
+dependencies:
+  - //imagekodec
+  - //imagekodec-heic
+
+settings:
+  kotlin:
+    version: 2.5.0
+    optIns: [ kotlin.RequiresOptIn ]
+  jvm:
+    jdk:
+      version: 25
+    release: 21

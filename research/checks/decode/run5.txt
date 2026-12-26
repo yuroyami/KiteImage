@@ -1,0 +1,6 @@
+exif/large_metadata.jpg stored 4032x3024 orientation RIGHT_TOP 4044438 bytes
+   Coil 3.7.0 to 378x504              378x504                peak above the start 151.5 MB, best of 3 about 300 ms
+   Skiko Codec at 1/8 (not rotated)   504x378                peak above the start 0.7 MB, best of 3 about 40 ms
+exif/large_metadata_normalized.jpg stored 3024x4032 orientation TOP_LEFT 4014190 bytes
+   Coil 3.7.0 to 378x504              378x504                peak above the start 46.5 MB, best of 3 about 120 ms
+   Skiko Codec at 1/8 (not rotated)   378x504                peak above the start 0.0 MB, best of 3 about 43 ms

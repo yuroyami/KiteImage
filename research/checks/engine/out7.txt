@@ -1,0 +1,3 @@
+    4 KB image as data URI: hits=300/300  allocated per hit=12,096 bytes  best time per hit=58 us  key length=5,358 chars  size counted by the cache=100
+  100 KB image as data URI: hits=300/300  allocated per hit=268,096 bytes  best time per hit=764 us  key length=133,358 chars  size counted by the cache=100
+ 1000 KB image as data URI: hits=300/300  allocated per hit=2,668,096 bytes  best time per hit=7,702 us  key length=1,333,358 chars  size counted by the cache=100

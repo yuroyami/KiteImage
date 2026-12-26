@@ -1,0 +1,24 @@
+# The planned public API as Kotlin declarations without bodies. It is never published.
+product: jvm/lib
+
+dependencies:
+  - $libs.kotlinx.coroutines.core: exported
+  - $libs.kitecanvas.pixels: exported
+  - $libs.kitecanvas.vector: exported
+  - $libs.compose.runtime: exported
+  - $libs.compose.foundation: exported
+  - $libs.compose.ui: exported
+  # Only the examples use Material 3.
+  - $libs.compose.material3
+
+settings:
+  kotlin:
+    version: 2.5.0
+    explicitApi: strict
+  compose:
+    enabled: true
+    version: 1.14.0-alpha01
+  jvm:
+    jdk:
+      version: 25
+    release: 21

@@ -1,0 +1,126 @@
+# Fri Dec 25 06:17:16 UTC 2026 Google Chrome for Testing 159.0.8154.112  load: 1.26 2.73 2.47
+support	fjord-1080-10bit.avif	yes 1080x1350
+support	fjord-1080-444.jpg	yes 1080x1350
+support	fjord-1080-base.jpg	yes 1080x1350
+support	fjord-1080-d1.jxl	yes 1080x1350
+support	fjord-1080-lossless.jxl	yes 1080x1350
+support	fjord-1080-lossless.webp	yes 1080x1350
+support	fjord-1080-lossy.webp	yes 1080x1350
+support	fjord-1080-prog.jpg	yes 1080x1350
+support	fjord-1080-recompressed.jxl	yes 1080x1350
+support	fjord-1080.avif	yes 1080x1350
+support	fjord-1080.heic	no InvalidStateError: The source image could not be decoded.
+support	fjord-1080.png	yes 1080x1350
+support	fjord12-base.jpg	yes 4000x3000
+support	fjord12-d1.jxl	yes 4000x3000
+support	fjord12-lossy.webp	yes 4000x3000
+support	fjord12-prog.jpg	yes 4000x3000
+support	fjord12.avif	yes 4000x3000
+support	flower-alpha.png	yes 2268x1512
+support	forest-1080-base.jpg	yes 1080x1350
+support	forest-1080-lossy.webp	yes 1080x1350
+support	forest-1080-prog.jpg	yes 1080x1350
+support	forest-1080.avif	yes 1080x1350
+support	forest12-base.jpg	yes 4000x3000
+support	forest12-prog.jpg	yes 4000x3000
+support	icon-alpha.png	yes 512x512
+support	iphone.heic	no InvalidStateError: The source image could not be decoded.
+support	pan-60f.avif	yes 480x270
+support	pan-60f.gif	yes 480x270
+support	pan-60f.webp	yes 480x270
+support	pug-1080-base.jpg	yes 1080x1350
+support	pug-1080-prog.jpg	yes 1080x1350
+support	screen-desktop.png	yes 2560x1440
+support	screen-phone-lossless.webp	yes 1080x2400
+support	screen-phone.png	yes 1080x2400
+ImageDecoder	image/jpeg	true
+ImageDecoder	image/png	true
+ImageDecoder	image/webp	true
+ImageDecoder	image/gif	true
+ImageDecoder	image/avif	true
+ImageDecoder	image/jxl	true
+ImageDecoder	image/heic	false
+ImageDecoder	image/heif	false
+ImageDecoder	image/tiff	false
+ImageDecoder	image/jp2	false
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 cores=4
+anim	ImageDecoder	pan-60f.gif	frames=60	med=69.7	min=63.1
+anim	ImageDecoder	pan-60f.webp	frames=60	med=196.0	min=193.7
+anim	ImageDecoder	pan-60f.avif	frames=60	med=87.9	min=79.6
+steady	native	full	fjord-1080-base.jpg		n=156	med=15.96	p10=15.08	p90=17.59	min=14.26	max=19.37	createImageBitmap=10.25
+steady	native	w400	fjord-1080-base.jpg		n=155	med=15.94	p10=15.08	p90=17.69	min=14.43	max=21.18	createImageBitmap=14.40
+steady	native	full	fjord-1080-prog.jpg		n=84	med=29.63	p10=28.40	p90=31.35	min=27.64	max=36.06	createImageBitmap=23.08
+steady	native	full	fjord12-base.jpg		n=21	med=119.14	p10=117.42	p90=121.58	min=114.72	max=134.28	createImageBitmap=66.66
+steady	native	w400	fjord12-base.jpg		n=32	med=80.42	p10=78.04	p90=82.57	min=73.29	max=84.50	createImageBitmap=78.08
+steady	native	full	fjord-1080.png		n=89	med=28.06	p10=26.84	p90=29.57	min=26.07	max=31.73	createImageBitmap=21.41
+steady	native	w400	fjord-1080.png		n=91	med=27.21	p10=26.36	p90=29.08	min=25.58	max=32.96	createImageBitmap=25.14
+steady	native	full	screen-phone.png		n=105	med=23.70	p10=22.51	p90=25.65	min=22.03	max=32.08	createImageBitmap=13.28
+steady	native	w400	screen-phone.png		n=117	med=21.30	p10=19.90	p90=22.70	min=18.95	max=27.49	createImageBitmap=19.39
+steady	native	full	flower-alpha.png		n=34	med=75.43	p10=72.71	p90=77.93	min=72.04	max=91.89	createImageBitmap=59.15
+steady	native	full	fjord-1080-lossy.webp		n=68	med=36.12	p10=35.09	p90=40.52	min=34.34	max=44.83	createImageBitmap=28.75
+steady	native	w400	fjord-1080-lossy.webp		n=71	med=35.22	p10=33.98	p90=36.69	min=33.24	max=41.02	createImageBitmap=33.52
+steady	native	full	fjord-1080-lossless.webp		n=53	med=47.38	p10=46.06	p90=49.46	min=45.09	max=55.07	createImageBitmap=39.66
+steady	native	full	fjord-1080.avif		n=52	med=48.70	p10=46.79	p90=50.75	min=45.05	max=52.12	createImageBitmap=41.64
+steady	native	w400	fjord-1080.avif		n=52	med=47.68	p10=45.53	p90=53.20	min=43.78	max=57.65	createImageBitmap=46.02
+
+steady	js-chrome	full	fjord-1080-base.jpg	1080x1350	n=81	med=36.9200	p10=36.5600	p90=38.0700	min=36.3050	max=40.1650
+steady	js-chrome	w400	fjord-1080-base.jpg	400x500	n=3	med=1077.4500	p10=1047.7300	p90=1094.6000	min=1047.7300	max=1094.6000
+steady	js-chrome	full	fjord-1080-prog.jpg	1080x1350	n=38	med=79.7850	p10=79.0250	p90=81.0700	min=78.5950	max=83.3200
+steady	js-chrome	full	fjord12-base.jpg	4000x3000	n=11	med=289.0500	p10=287.7750	p90=291.7450	min=287.1350	max=292.4100
+steady	js-chrome	w400	fjord12-base.jpg	400x300	n=5	med=628.2150	p10=611.4750	p90=640.4950	min=611.4750	max=640.4950
+steady	js-chrome	full	fjord-1080.png	1080x1350	n=29	med=98.1750	p10=96.1000	p90=148.5200	min=92.9100	max=157.0950
+steady	js-chrome	w400	fjord-1080.png	400x500	n=3	med=2085.4400	p10=2054.7450	p90=2089.2600	min=2054.7450	max=2089.2600
+steady	js-chrome	full	screen-phone.png	1080x2400	n=68	med=42.4000	p10=40.9500	p90=47.5700	min=40.6500	max=67.0000
+steady	js-chrome	w400	screen-phone.png	400x889	n=3	med=3790.6300	p10=3742.6850	p90=4121.0350	min=3742.6850	max=4121.0350
+steady	js-chrome	full	flower-alpha.png	2268x1512	n=9	med=360.7300	p10=351.0700	p90=363.4400	min=351.0700	max=363.4400
+steady	js-chrome	full	fjord-1080-lossy.webp	1080x1350	n=22	med=136.5950	p10=132.5150	p90=140.3650	min=128.4950	max=142.9300
+steady	js-chrome	w400	fjord-1080-lossy.webp	400x500	n=3	med=2192.0450	p10=2186.6900	p90=2227.8650	min=2186.6900	max=2227.8650
+steady	js-chrome	full	fjord-1080-lossless.webp	1080x1350	n=3	med=2888.1200	p10=2831.6250	p90=3083.3800	min=2831.6250	max=3083.3800
+steady	js-chrome	full	fjord-1080.avif	1080x1350	n=3	med=3701.5400	p10=3645.5200	p90=3720.1700	min=3645.5200	max=3720.1700
+steady	js-chrome	w400	fjord-1080.avif	400x500	n=3	med=6779.3900	p10=5872.5350	p90=7656.5800	min=5872.5350	max=7656.5800
+steady	js-chrome	full	fjord-1080-d1.jxl	1080x1350	n=4	med=927.1150	p10=898.0250	p90=1126.9750	min=898.0250	max=1126.9750
+steady	js-chrome	full	fjord-1080.heic	1080x1350	n=13	med=240.5950	p10=239.4900	p90=244.4850	min=239.3900	max=249.6750
+steady	js-chrome	full	iphone.heic	4032x3024	n=3	med=1306.6950	p10=1294.2800	p90=1315.1200	min=1294.2800	max=1315.1200
+steady	js-chrome	animstream	pan-60f.gif	480x270*60	n=3	med=1020.2050	p10=1003.9550	p90=1030.0300	min=1003.9550	max=1030.0300
+steady	js-chrome	animstream	pan-60f.webp	480x270*60	n=5	med=664.1000	p10=657.7200	p90=705.6450	min=657.7200	max=705.6450
+
+steady	wasm-chrome	full	fjord-1080-base.jpg	1080x1350	n=59	med=50.7650	p10=50.1450	p90=52.2400	min=49.8350	max=55.3400
+steady	wasm-chrome	w400	fjord-1080-base.jpg	400x500	n=84	med=35.3850	p10=34.2150	p90=37.7200	min=30.8950	max=56.3150
+steady	wasm-chrome	full	fjord-1080-prog.jpg	1080x1350	n=34	med=90.0850	p10=88.6600	p90=91.1500	min=86.8000	max=96.9950
+steady	wasm-chrome	full	fjord12-base.jpg	4000x3000	n=8	med=414.1500	p10=407.4750	p90=421.4050	min=407.4750	max=421.4050
+steady	wasm-chrome	w400	fjord12-base.jpg	400x300	n=36	med=83.9350	p10=83.0750	p90=86.0500	min=81.4550	max=86.8200
+steady	wasm-chrome	full	fjord-1080.png	1080x1350	n=24	med=125.9450	p10=123.1750	p90=128.2200	min=122.6500	max=131.3050
+steady	wasm-chrome	w400	fjord-1080.png	400x500	n=21	med=142.8050	p10=140.6300	p90=147.1800	min=140.2250	max=149.2750
+steady	wasm-chrome	full	screen-phone.png	1080x2400	n=26	med=116.2050	p10=111.1050	p90=120.4350	min=109.1250	max=123.2450
+steady	wasm-chrome	w400	screen-phone.png	400x889	n=21	med=147.0100	p10=145.3750	p90=151.7000	min=144.0850	max=153.8850
+steady	wasm-chrome	full	flower-alpha.png	2268x1512	n=7	med=445.2000	p10=440.1600	p90=507.8700	min=440.1600	max=507.8700
+steady	wasm-chrome	full	fjord-1080-lossy.webp	1080x1350	n=30	med=102.5150	p10=99.8600	p90=106.7100	min=93.9800	max=109.0900
+steady	wasm-chrome	w400	fjord-1080-lossy.webp	400x500	n=25	med=121.1500	p10=119.7100	p90=124.7550	min=119.1250	max=125.6050
+steady	wasm-chrome	full	fjord-1080-lossless.webp	1080x1350	n=14	med=225.9050	p10=224.2350	p90=228.8550	min=224.0200	max=231.2150
+steady	wasm-chrome	full	fjord-1080.avif	1080x1350	n=8	med=428.0000	p10=418.4200	p90=439.3700	min=418.4200	max=439.3700
+steady	wasm-chrome	w400	fjord-1080.avif	400x500	n=7	med=445.8600	p10=426.2300	p90=448.2550	min=426.2300	max=448.2550
+steady	wasm-chrome	full	fjord-1080-d1.jxl	1080x1350	n=9	med=359.4800	p10=355.3250	p90=373.6600	min=355.3250	max=373.6600
+steady	wasm-chrome	full	fjord-1080.heic	1080x1350	n=10	med=269.1350	p10=265.3550	p90=384.2300	min=263.3050	max=384.2300
+steady	wasm-chrome	full	iphone.heic	4032x3024	n=3	med=2034.3650	p10=1846.8300	p90=2618.5350	min=1846.8300	max=2618.5350
+steady	wasm-chrome	animstream	pan-60f.gif	480x270*60	n=22	med=142.8100	p10=135.6800	p90=147.5700	min=134.1900	max=154.6050
+steady	wasm-chrome	animstream	pan-60f.webp	480x270*60	n=4	med=817.4000	p10=776.8800	p90=818.8600	min=776.8800	max=818.8600
+
+curve	js-chrome	full	fjord-1080-base.jpg	79.8550,64.2400,62.1650,62.5000,58.1100,60.2750,61.4300,60.1650,60.4450,61.2150
+curve	js-chrome	full	fjord-1080-base.jpg	68.3300,39.6400,37.9600,39.3550,36.7900,36.6800,37.4250,36.3650,36.9900,37.2500
+curve	js-chrome	full	fjord-1080-base.jpg	69.0500,41.8900,38.7500,39.7150,42.2650,44.9500,37.7400,38.8100,43.0900,37.4600
+curve	js-chrome	full	fjord-1080-lossy.webp	183.8150,137.2250,127.0250,137.0050,148.1450,139.6300,138.5300,137.9100,137.5450,184.1650
+curve	js-chrome	full	fjord-1080-lossy.webp	184.3950,136.9400,131.9700,135.2450,124.1850,121.5950,129.6950,131.1950,129.9550,132.5150
+curve	js-chrome	full	fjord-1080-lossy.webp	185.5500,135.9250,147.6700,136.3400,144.4800,142.4400,136.0650,132.1900,129.0600,132.9500
+curve	js-chrome	full	screen-phone.png	80.9250,52.6300,42.1750,43.1300,42.8000,47.0250,44.4150,56.9950,43.3000,41.7350
+curve	js-chrome	full	screen-phone.png	84.4500,49.8100,43.8650,46.3550,77.3000,43.6650,43.7000,42.7500,43.2250,43.2300
+curve	js-chrome	full	screen-phone.png	74.2650,50.0650,42.6450,43.4550,79.1900,42.1850,41.9250,42.3000,42.3800,45.0800
+curve	wasm-chrome	full	fjord-1080-base.jpg	73.5850,51.3900,54.1200,50.8350,51.1500,52.3050,51.9850,50.5400,49.7950,52.9550
+curve	wasm-chrome	full	fjord-1080-base.jpg	81.9000,54.7750,57.4200,52.1000,52.4400,52.3050,50.0400,52.0500,58.2100,51.1850
+curve	wasm-chrome	full	fjord-1080-base.jpg	75.6750,53.5500,56.8050,51.9250,50.7750,50.6800,49.8300,50.1700,49.2700,46.7300
+curve	wasm-chrome	full	fjord-1080-lossy.webp	150.7800,109.0400,114.5200,107.3300,111.2200,107.5350,104.7100,109.2200,110.2250,113.1800
+curve	wasm-chrome	full	fjord-1080-lossy.webp	150.7850,109.7700,106.7000,107.7050,107.3650,106.6200,104.2450,106.6500,106.5450,108.9950
+curve	wasm-chrome	full	fjord-1080-lossy.webp	219.6900,158.3500,159.9100,155.9700,130.2750,133.2450,153.8700,153.2850,157.8700,154.6650
+curve	wasm-chrome	full	screen-phone.png	253.1800,125.3950,122.6900,178.1500,187.7950,118.6400,116.5700,116.4700,119.5500,124.7400
+curve	wasm-chrome	full	screen-phone.png	424.8950,180.8000,121.2850,117.6600,123.1050,124.4450,121.5050,117.2550,121.6400,123.0550
+curve	wasm-chrome	full	screen-phone.png	247.9900,124.0800,118.5150,113.3600,113.7950,113.7850,155.2100,184.3750,114.6800,115.6400
+# done Fri Dec 25 06:25:29 UTC 2026

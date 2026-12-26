@@ -1,0 +1,5 @@
+drop     250 images of 5.6 MB: process 95 MB after warm-up, highest 165 MB, garbage collections 35, heap in use 3 MB
+cache20  250 images of 5.6 MB: process 96 MB after warm-up, highest 188 MB, garbage collections 35, heap in use 3 MB
+close    250 images of 5.6 MB: process 79 MB after warm-up, highest 89 MB, garbage collections 35, heap in use 3 MB
+drop     70 images of 45.8 MB (12 MP): process 158 MB after warm-up, highest 762 MB, garbage collections 5, heap in use 5 MB
+close    70 images of 45.8 MB (12 MP): process 112 MB after warm-up, highest 121 MB, garbage collections 5, heap in use 4 MB

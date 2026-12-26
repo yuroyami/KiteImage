@@ -1,0 +1,141 @@
+fjord-1080-base.jpg              full       ik       1080x1350      med=    19.21 p10=    18.92 p90=    19.64 min=    18.62 alloc=    8.09MB rounds=1 meds=19.2 
+fjord-1080-base.jpg              w400       ik       400x500        med=    20.02 p10=    19.78 p90=    20.43 min=    18.85 alloc=    3.40MB rounds=1 meds=20.0 
+fjord-1080-base.jpg              full       skia     1080x1350      med=    12.29 p10=    12.01 p90=    12.54 min=    11.51 alloc=    0.00MB rounds=1 meds=12.3 
+fjord-1080-base.jpg              w400       skia     400x500        med=    13.11 p10=    12.58 p90=    13.47 min=    11.34 alloc=    0.00MB rounds=1 meds=13.1 
+fjord-1080-base.jpg              full       imageio  1080x1350      med=    10.31 p10=    10.05 p90=    10.87 min=     9.80 alloc=    9.21MB rounds=1 meds=10.3 
+fjord-1080-base.jpg              w400       imageio  540x675        med=     8.12 p10=     7.84 p90=     9.70 min=     7.39 alloc=    2.64MB rounds=1 meds=8.1 
+forest-1080-base.jpg             full       ik       1080x1350      med=    20.17 p10=    19.89 p90=    20.65 min=    19.15 alloc=    8.09MB rounds=1 meds=20.2 
+forest-1080-base.jpg             w400       ik       400x500        med=    20.16 p10=    19.17 p90=    20.44 min=    18.33 alloc=    3.40MB rounds=1 meds=20.2 
+forest-1080-base.jpg             full       skia     1080x1350      med=    12.65 p10=    12.39 p90=    12.94 min=    11.98 alloc=    0.00MB rounds=1 meds=12.6 
+forest-1080-base.jpg             w400       skia     400x500        med=    13.35 p10=    13.02 p90=    13.66 min=    12.28 alloc=    0.00MB rounds=1 meds=13.4 
+forest-1080-base.jpg             full       imageio  1080x1350      med=    10.58 p10=    10.08 p90=    11.40 min=     9.61 alloc=    9.22MB rounds=1 meds=10.6 
+forest-1080-base.jpg             w400       imageio  540x675        med=     8.24 p10=     7.99 p90=    10.04 min=     7.55 alloc=    2.65MB rounds=2 meds=8.2,11.6 NOISY
+pug-1080-base.jpg                full       ik       1080x1350      med=    14.32 p10=    14.17 p90=    14.60 min=    13.54 alloc=    8.09MB rounds=1 meds=14.3 
+pug-1080-base.jpg                w400       ik       400x500        med=    16.13 p10=    15.57 p90=    16.60 min=    14.86 alloc=    3.40MB rounds=1 meds=16.1 
+pug-1080-base.jpg                full       skia     1080x1350      med=     8.78 p10=     8.62 p90=     8.98 min=     8.31 alloc=    0.00MB rounds=1 meds=8.8 
+pug-1080-base.jpg                w400       skia     400x500        med=     9.44 p10=     9.21 p90=     9.62 min=     8.73 alloc=    0.00MB rounds=1 meds=9.4 
+pug-1080-base.jpg                full       imageio  1080x1350      med=     8.14 p10=     7.91 p90=     8.38 min=     7.14 alloc=    8.93MB rounds=1 meds=8.1 
+pug-1080-base.jpg                w400       imageio  540x675        med=     5.33 p10=     5.05 p90=     7.02 min=     4.70 alloc=    2.36MB rounds=2 meds=5.3,6.8 NOISY
+fjord-1080-prog.jpg              full       ik       1080x1350      med=    37.10 p10=    36.70 p90=    37.75 min=    36.28 alloc=   12.56MB rounds=1 meds=37.1 
+fjord-1080-prog.jpg              w400       ik       400x500        med=    37.79 p10=    37.31 p90=    38.78 min=    37.00 alloc=    7.88MB rounds=1 meds=37.8 
+fjord-1080-prog.jpg              full       skia     1080x1350      med=    24.74 p10=    24.43 p90=    25.11 min=    23.53 alloc=    0.00MB rounds=1 meds=24.7 
+fjord-1080-prog.jpg              w400       skia     400x500        med=    25.07 p10=    24.85 p90=    25.56 min=    24.68 alloc=    0.00MB rounds=1 meds=25.1 
+fjord-1080-prog.jpg              full       imageio  1080x1350      med=    91.82 p10=    81.86 p90=    94.21 min=    80.97 alloc=   48.74MB rounds=1 meds=91.8 
+fjord-1080-prog.jpg              w400       imageio  540x675        med=    63.28 p10=    61.65 p90=    63.85 min=    60.27 alloc=   12.58MB rounds=1 meds=63.3 
+forest-1080-prog.jpg             full       ik       1080x1350      med=    38.19 p10=    37.21 p90=    39.06 min=    36.26 alloc=   12.56MB rounds=1 meds=38.2 
+forest-1080-prog.jpg             w400       ik       400x500        med=    39.04 p10=    38.48 p90=    40.30 min=    38.35 alloc=    7.88MB rounds=1 meds=39.0 
+forest-1080-prog.jpg             full       skia     1080x1350      med=    25.59 p10=    25.27 p90=    25.99 min=    25.00 alloc=    0.00MB rounds=1 meds=25.6 
+forest-1080-prog.jpg             w400       skia     400x500        med=    26.10 p10=    25.86 p90=    26.54 min=    24.81 alloc=    0.00MB rounds=1 meds=26.1 
+forest-1080-prog.jpg             full       imageio  1080x1350      med=    84.60 p10=    81.41 p90=    91.31 min=    80.65 alloc=   48.75MB rounds=1 meds=84.6 
+forest-1080-prog.jpg             w400       imageio  540x675        med=    89.24 p10=    84.71 p90=    99.12 min=    82.67 alloc=   12.58MB rounds=1 meds=89.2 
+pug-1080-prog.jpg                full       ik       1080x1350      med=    24.85 p10=    24.45 p90=    25.37 min=    23.36 alloc=   12.56MB rounds=1 meds=24.8 
+pug-1080-prog.jpg                w400       ik       400x500        med=    27.20 p10=    26.78 p90=    28.22 min=    26.48 alloc=    7.88MB rounds=1 meds=27.2 
+pug-1080-prog.jpg                full       skia     1080x1350      med=    14.79 p10=    14.59 p90=    21.62 min=    14.44 alloc=    0.00MB rounds=2 meds=14.8,15.0 NOISY
+pug-1080-prog.jpg                w400       skia     400x500        med=    15.27 p10=    15.11 p90=    15.47 min=    14.84 alloc=    0.00MB rounds=1 meds=15.3 
+pug-1080-prog.jpg                full       imageio  1080x1350      med=    79.03 p10=    70.95 p90=    85.63 min=    68.43 alloc=   48.49MB rounds=1 meds=79.0 
+pug-1080-prog.jpg                w400       imageio  540x675        med=    54.79 p10=    51.63 p90=    56.60 min=    49.22 alloc=   12.32MB rounds=1 meds=54.8 
+fjord-1080-444.jpg               full       ik       1080x1350      med=    28.38 p10=    27.89 p90=    29.12 min=    27.65 alloc=   10.25MB rounds=1 meds=28.4 
+fjord-1080-444.jpg               w400       ik       400x500        med=    25.92 p10=    25.33 p90=    26.36 min=    24.05 alloc=    3.39MB rounds=1 meds=25.9 
+fjord-1080-444.jpg               full       skia     1080x1350      med=    17.01 p10=    16.84 p90=    17.18 min=    16.06 alloc=    0.00MB rounds=1 meds=17.0 
+fjord-1080-444.jpg               w400       skia     400x500        med=    17.88 p10=    16.86 p90=    18.29 min=    14.79 alloc=    0.00MB rounds=1 meds=17.9 
+fjord-1080-444.jpg               full       imageio  1080x1350      med=    14.74 p10=    14.28 p90=    15.76 min=    13.30 alloc=    9.53MB rounds=1 meds=14.7 
+fjord-1080-444.jpg               w400       imageio  540x675        med=    12.67 p10=    12.22 p90=    13.95 min=    11.73 alloc=    2.96MB rounds=1 meds=12.7 
+fjord12-base.jpg                 full       ik       4000x3000      med=   154.54 p10=   152.44 p90=   157.06 min=   150.62 alloc=   66.09MB rounds=1 meds=154.5 
+fjord12-base.jpg                 w400       ik       400x300        med=    56.20 p10=    55.71 p90=    56.73 min=    55.30 alloc=    1.83MB rounds=1 meds=56.2 
+fjord12-base.jpg                 full       skia     4000x3000      med=    98.38 p10=    98.05 p90=    98.97 min=    95.90 alloc=    0.00MB rounds=1 meds=98.4 
+fjord12-base.jpg                 w400       skia     400x300        med=   102.01 p10=    99.77 p90=   201.14 min=    98.66 alloc=    0.00MB rounds=2 meds=102.0,106.2 NOISY
+fjord12-base.jpg                 full       imageio  4000x3000      med=    76.72 p10=    75.75 p90=    79.62 min=    72.63 alloc=   75.27MB rounds=1 meds=76.7 
+fjord12-base.jpg                 w400       imageio  400x300        med=    52.83 p10=    50.89 p90=    55.40 min=    50.43 alloc=    3.93MB rounds=1 meds=52.8 
+forest12-base.jpg                full       ik       4000x3000      med=   163.83 p10=   160.49 p90=   180.82 min=   159.53 alloc=   66.09MB rounds=2 meds=163.8,165.3 
+forest12-base.jpg                w400       ik       400x300        med=    62.27 p10=    60.57 p90=    67.60 min=    57.48 alloc=    1.83MB rounds=2 meds=62.3,78.9 
+forest12-base.jpg                full       skia     4000x3000      med=   106.73 p10=   105.18 p90=   162.59 min=   104.79 alloc=    0.00MB rounds=2 meds=161.2,106.7 NOISY
+forest12-base.jpg                w400       skia     400x300        med=   110.64 p10=   108.24 p90=   151.88 min=   102.36 alloc=    0.00MB rounds=2 meds=164.5,110.6 NOISY
+forest12-base.jpg                full       imageio  4000x3000      med=    86.69 p10=    81.81 p90=    93.10 min=    79.73 alloc=   75.78MB rounds=2 meds=90.2,86.7 
+forest12-base.jpg                w400       imageio  400x300        med=    58.68 p10=    55.55 p90=   107.27 min=    54.84 alloc=    4.45MB rounds=2 meds=78.5,58.7 NOISY
+fjord12-prog.jpg                 full       ik       4000x3000      med=   350.05 p10=   311.92 p90=   440.14 min=   307.59 alloc=  102.47MB rounds=2 meds=365.6,350.1 NOISY
+fjord12-prog.jpg                 w400       ik       400x300        med=   214.21 p10=   203.68 p90=   316.50 min=   198.33 alloc=   38.21MB rounds=2 meds=214.8,214.2 NOISY
+fjord12-prog.jpg                 full       skia     4000x3000      med=   196.56 p10=   193.41 p90=   353.94 min=   193.09 alloc=    0.00MB rounds=2 meds=196.6,200.0 NOISY
+fjord12-prog.jpg                 w400       skia     400x300        med=   211.34 p10=   198.60 p90=   276.73 min=   198.26 alloc=    0.00MB rounds=2 meds=211.3,283.1 NOISY
+fjord12-prog.jpg                 full       imageio  4000x3000      med=   763.24 p10=   707.25 p90=   839.96 min=   679.81 alloc=  399.55MB rounds=2 meds=763.2,810.9 
+fjord12-prog.jpg                 w400       imageio  400x300        med=   431.01 p10=   419.91 p90=   454.97 min=   417.20 alloc=    7.07MB rounds=2 meds=434.0,431.0 
+fjord-1080.png                   full       ik       1080x1350      med=    44.80 p10=    43.97 p90=    46.29 min=    42.12 alloc=   24.79MB rounds=2 meds=45.1,44.8 
+fjord-1080.png                   w400       ik       400x500        med=    60.00 p10=    58.31 p90=    77.54 min=    57.63 alloc=   25.59MB rounds=2 meds=60.0,61.3 NOISY
+fjord-1080.png                   full       skia     1080x1350      med=    23.19 p10=    22.77 p90=    26.32 min=    21.93 alloc=    0.00MB rounds=2 meds=23.2,24.4 
+fjord-1080.png                   w400       skia     400x500        med=    24.44 p10=    23.95 p90=    25.71 min=    23.22 alloc=    0.00MB rounds=2 meds=24.4,24.6 
+fjord-1080.png                   full       imageio  1080x1350      med=    39.73 p10=    38.67 p90=    41.73 min=    38.01 alloc=   12.10MB rounds=2 meds=39.7,66.9 
+fjord-1080.png                   w400       imageio  540x675        med=    42.04 p10=    41.78 p90=    43.07 min=    41.43 alloc=    4.45MB rounds=2 meds=42.0,42.5 
+screen-phone.png                 full       ik       1080x2400      med=    18.32 p10=    17.85 p90=    19.55 min=    17.32 alloc=   27.12MB rounds=1 meds=18.3 
+screen-phone.png                 w400       ik       400x889        med=    46.40 p10=    43.95 p90=    61.86 min=    43.38 alloc=   28.55MB rounds=2 meds=46.4,55.8 NOISY
+screen-phone.png                 full       skia     1080x2400      med=     9.93 p10=     9.62 p90=    14.07 min=     9.28 alloc=    0.00MB rounds=2 meds=9.9,10.4 NOISY
+screen-phone.png                 w400       skia     400x889        med=    11.23 p10=    11.00 p90=    11.69 min=    10.30 alloc=    0.00MB rounds=1 meds=11.2 
+screen-phone.png                 full       imageio  1080x2400      med=    21.86 p10=    21.05 p90=    27.29 min=    20.13 alloc=   16.42MB rounds=2 meds=21.9,23.0 NOISY
+screen-phone.png                 w400       imageio  540x1200       med=    27.67 p10=    27.00 p90=    30.58 min=    26.65 alloc=    2.81MB rounds=1 meds=27.7 
+screen-desktop.png               full       ik       2560x1440      med=    53.99 p10=    52.99 p90=    59.41 min=    52.51 alloc=   45.48MB rounds=1 meds=54.0 
+screen-desktop.png               w400       ik       400x225        med=    71.70 p10=    70.02 p90=   107.48 min=    67.55 alloc=   45.84MB rounds=2 meds=71.7,76.3 NOISY
+screen-desktop.png               full       skia     2560x1440      med=    30.69 p10=    28.31 p90=    34.94 min=    27.00 alloc=    0.00MB rounds=2 meds=38.5,30.7 
+screen-desktop.png               w400       skia     400x225        med=    27.84 p10=    27.48 p90=    38.59 min=    27.32 alloc=    0.00MB rounds=2 meds=27.8,27.9 NOISY
+screen-desktop.png               full       imageio  2560x1440      med=    52.11 p10=    51.17 p90=    55.81 min=    50.80 alloc=   26.05MB rounds=1 meds=52.1 
+screen-desktop.png               w400       imageio  427x240        med=    45.05 p10=    44.17 p90=    46.50 min=    42.49 alloc=    4.24MB rounds=1 meds=45.0 
+flower-alpha.png                 full       ik       2268x1512      med=   197.28 p10=   190.15 p90=   205.23 min=   189.62 alloc=   57.45MB rounds=2 meds=197.3,197.4 
+flower-alpha.png                 w400       ik       400x267        med=   220.37 p10=   218.01 p90=   222.72 min=   217.01 alloc=   57.87MB rounds=2 meds=224.9,220.4 
+flower-alpha.png                 full       skia     2268x1512      med=    75.92 p10=    75.62 p90=    76.65 min=    75.47 alloc=    0.00MB rounds=2 meds=81.5,75.9 
+flower-alpha.png                 w400       skia     400x267        med=    76.83 p10=    76.32 p90=    78.02 min=    71.96 alloc=    0.00MB rounds=2 meds=85.4,76.8 
+flower-alpha.png                 full       imageio  2268x1512      med=   169.97 p10=   168.32 p90=   173.73 min=   167.89 alloc=   34.47MB rounds=2 meds=172.6,170.0 
+flower-alpha.png                 w400       imageio  454x303        med=   150.49 p10=   148.00 p90=   174.84 min=   146.70 alloc=    7.62MB rounds=2 meds=153.8,150.5 
+icon-alpha.png                   full       ik       512x512        med=     2.02 p10=     1.94 p90=     2.16 min=     1.85 alloc=    4.23MB rounds=2 meds=2.3,2.0 
+icon-alpha.png                   w128       ik       128x128        med=     2.96 p10=     2.84 p90=     4.09 min=     2.71 alloc=    4.30MB rounds=2 meds=3.0,3.2 NOISY
+icon-alpha.png                   full       skia     512x512        med=     1.28 p10=     1.25 p90=     1.38 min=     1.24 alloc=    0.00MB rounds=1 meds=1.3 
+icon-alpha.png                   w128       skia     128x128        med=     1.35 p10=     1.32 p90=     1.40 min=     1.22 alloc=    0.00MB rounds=2 meds=1.4,1.4 
+icon-alpha.png                   full       imageio  512x512        med=     2.53 p10=     2.43 p90=     3.33 min=     2.37 alloc=    2.18MB rounds=2 meds=2.5,2.7 NOISY
+icon-alpha.png                   w128       imageio  128x128        med=     2.09 p10=     2.06 p90=     2.16 min=     2.03 alloc=    0.14MB rounds=2 meds=2.1,2.1 
+fjord-1080-lossy.webp            full       ik       1080x1350      med=    66.44 p10=    64.08 p90=    67.04 min=    62.84 alloc=   15.08MB rounds=2 meds=68.1,66.4 
+fjord-1080-lossy.webp            w400       ik       400x500        med=    81.48 p10=    80.87 p90=    82.23 min=    77.80 alloc=   15.88MB rounds=2 meds=116.3,81.5 
+fjord-1080-lossy.webp            full       skia     1080x1350      med=    25.32 p10=    25.06 p90=    25.68 min=    23.76 alloc=    0.00MB rounds=2 meds=31.7,25.3 
+fjord-1080-lossy.webp            w400       skia     400x500        med=    25.93 p10=    25.70 p90=    26.18 min=    25.30 alloc=    0.00MB rounds=2 meds=26.9,25.9 
+forest-1080-lossy.webp           full       ik       1080x1350      med=    67.85 p10=    64.59 p90=    68.87 min=    63.79 alloc=   16.77MB rounds=2 meds=92.1,67.9 
+forest-1080-lossy.webp           w400       ik       400x500        med=    82.96 p10=    82.31 p90=    83.82 min=    82.10 alloc=   17.57MB rounds=2 meds=118.4,83.0 
+forest-1080-lossy.webp           full       skia     1080x1350      med=    27.38 p10=    26.97 p90=    28.11 min=    24.94 alloc=    0.00MB rounds=2 meds=27.9,27.4 
+forest-1080-lossy.webp           w400       skia     400x500        med=    34.22 p10=    32.97 p90=    35.14 min=    30.49 alloc=    0.00MB rounds=1 meds=34.2 
+fjord-1080-lossless.webp         full       ik       1080x1350      med=   136.12 p10=   135.07 p90=   136.91 min=   134.55 alloc=    6.09MB rounds=1 meds=136.1 
+fjord-1080-lossless.webp         w400       ik       400x500        med=   152.80 p10=   151.48 p90=   155.55 min=   150.98 alloc=    6.89MB rounds=1 meds=152.8 
+fjord-1080-lossless.webp         full       skia     1080x1350      med=    30.44 p10=    30.07 p90=    31.40 min=    29.64 alloc=    0.00MB rounds=1 meds=30.4 
+fjord-1080-lossless.webp         w400       skia     400x500        med=    31.11 p10=    30.91 p90=    31.67 min=    29.51 alloc=    0.00MB rounds=2 meds=33.9,31.1 
+screen-phone-lossless.webp       full       ik       1080x2400      med=     9.84 p10=     9.52 p90=    10.25 min=     8.78 alloc=   10.50MB rounds=2 meds=10.7,9.8 
+screen-phone-lossless.webp       w400       ik       400x889        med=    36.25 p10=    35.42 p90=    41.12 min=    34.33 alloc=   11.92MB rounds=2 meds=37.2,36.3 
+screen-phone-lossless.webp       full       skia     1080x2400      med=     5.66 p10=     5.39 p90=     6.39 min=     5.12 alloc=    0.00MB rounds=2 meds=6.1,5.7 
+screen-phone-lossless.webp       w400       skia     400x889        med=     7.24 p10=     6.71 p90=     7.79 min=     6.34 alloc=    0.00MB rounds=2 meds=10.9,7.2 
+fjord12-lossy.webp               full       ik       4000x3000      med=   436.85 p10=   431.63 p90=   449.26 min=   430.86 alloc=  103.80MB rounds=2 meds=598.8,436.8 
+fjord12-lossy.webp               w400       ik       400x300        med=   476.16 p10=   473.91 p90=   484.55 min=   473.03 alloc=  104.28MB rounds=2 meds=691.8,476.2 
+fjord12-lossy.webp               full       skia     4000x3000      med=   138.71 p10=   137.36 p90=   142.47 min=   137.15 alloc=    0.00MB rounds=2 meds=144.7,138.7 
+fjord12-lossy.webp               w400       skia     400x300        med=   142.16 p10=   137.76 p90=   159.89 min=   137.36 alloc=    0.00MB rounds=2 meds=191.7,142.2 
+fjord-1080.avif                  full       ik       1080x1350      med=   164.09 p10=   160.89 p90=   224.68 min=   160.50 alloc=   52.19MB rounds=2 meds=296.2,164.1 NOISY
+fjord-1080.avif                  w400       ik       400x500        med=   189.70 p10=   177.60 p90=   253.90 min=   175.75 alloc=   53.02MB rounds=2 meds=270.0,189.7 NOISY
+forest-1080.avif                 full       ik       1080x1350      med=   238.35 p10=   236.68 p90=   241.45 min=   211.80 alloc=   51.08MB rounds=1 meds=238.4 
+forest-1080.avif                 w400       ik       400x500        med=   184.82 p10=   182.27 p90=   193.85 min=   181.85 alloc=   51.91MB rounds=2 meds=198.9,184.8 
+fjord-1080-10bit.avif            full       ik       1080x1350      med=   166.58 p10=   164.85 p90=   178.09 min=   164.35 alloc=   55.37MB rounds=1 meds=166.6 
+fjord-1080-10bit.avif            w400       ik       400x500        med=   192.32 p10=   181.01 p90=   201.62 min=   175.87 alloc=   56.21MB rounds=1 meds=192.3 
+fjord12.avif                     full       ik       4000x3000      med=   975.81 p10=   965.67 p90=  1333.68 min=   964.80 alloc=  425.54MB rounds=2 meds=984.1,975.8 NOISY
+fjord12.avif                     w400       ik       400x300        med=  1027.02 p10=  1010.44 p90=  1237.85 min=  1005.22 alloc=  426.05MB rounds=2 meds=1031.0,1027.0 NOISY
+fjord-1080-d1.jxl                full       ik       1080x1350      med=   216.62 p10=   213.28 p90=   223.76 min=   209.29 alloc=  113.11MB rounds=1 meds=216.6 
+fjord-1080-d1.jxl                w400       ik       400x500        med=   235.40 p10=   228.48 p90=   246.07 min=   227.03 alloc=  113.91MB rounds=1 meds=235.4 
+fjord-1080-lossless.jxl          full       ik       1080x1350      med=   497.04 p10=   479.65 p90=   541.31 min=   474.04 alloc=   63.27MB rounds=1 meds=497.0 
+fjord-1080-lossless.jxl          w400       ik       400x500        med=   490.84 p10=   485.72 p90=   614.64 min=   485.10 alloc=   64.07MB rounds=2 meds=725.2,490.8 NOISY
+fjord-1080-recompressed.jxl      full       ik       1080x1350      med=    93.92 p10=    92.74 p90=   110.70 min=    92.41 alloc=   60.19MB rounds=1 meds=93.9 
+fjord-1080-recompressed.jxl      w400       ik       400x500        med=   108.58 p10=   107.41 p90=   111.68 min=   104.56 alloc=   60.99MB rounds=1 meds=108.6 
+fjord12-d1.jxl                   full       ik       4000x3000      med=  1665.79 p10=  1648.45 p90=  1731.65 min=  1639.22 alloc=  780.88MB rounds=1 meds=1665.8 
+fjord12-d1.jxl                   w400       ik       400x300        med=  1765.94 p10=  1745.94 p90=  1803.07 min=  1743.31 alloc=  781.36MB rounds=1 meds=1765.9 
+fjord-1080.heic                  full       ik       1080x1350      med=   140.72 p10=   137.00 p90=   149.00 min=   135.63 alloc=   15.94MB rounds=2 meds=141.3,140.7 
+fjord-1080.heic                  w400       ik       400x500        med=   152.13 p10=   150.45 p90=   179.87 min=   149.78 alloc=   16.77MB rounds=2 meds=209.5,152.1 
+iphone.heic                      full       ik       4032x3024      med=   704.84 p10=   696.58 p90=   707.48 min=   691.21 alloc=  173.56MB rounds=2 meds=717.6,704.8 
+iphone.heic                      w400       ik       400x300        med=   850.94 p10=   847.61 p90=   870.68 min=   835.19 alloc=  151.95MB rounds=2 meds=855.4,850.9 
+iphone.heic                      grid4      ik       4032x3024      med=   351.54 p10=   339.07 p90=   373.97 min=   338.49 alloc=   87.82MB rounds=2 meds=352.8,351.5 
+iphone.heic                      thumb      ik       null           med=     0.01 p10=     0.01 p90=     0.02 min=     0.01 alloc=    0.05MB rounds=2 meds=0.0,0.0 NOISY
+pan-60f.gif                      animstream ik       480x270*60     med=    93.31 p10=    92.14 p90=    95.24 min=    91.08 alloc=   50.14MB rounds=1 meds=93.3 
+pan-60f.gif                      animstream skia     480x270        med=    43.63 p10=    43.41 p90=    44.04 min=    42.26 alloc=    0.00MB rounds=1 meds=43.6 
+pan-60f.gif                      animstream imageio  480x270        med=   152.87 p10=   147.41 p90=   159.06 min=   145.44 alloc=   19.06MB rounds=1 meds=152.9 
+pan-60f-opt.gif                  animstream ik       480x270*60     med=    92.34 p10=    90.89 p90=    94.99 min=    89.87 alloc=   50.05MB rounds=1 meds=92.3 
+pan-60f-opt.gif                  animstream skia     480x270        med=    39.11 p10=    38.50 p90=    45.53 min=    37.49 alloc=    0.00MB rounds=1 meds=39.1 
+pan-60f-opt.gif                  animstream imageio  480x270        med=   147.80 p10=   145.57 p90=   150.92 min=   145.38 alloc=   18.96MB rounds=1 meds=147.8 
+pan-60f.webp                     animstream ik       480x270*60     med=   307.97 p10=   304.13 p90=   316.73 min=   303.30 alloc=  150.33MB rounds=1 meds=308.0 
+pan-60f.webp                     animstream skia     480x270        med=   167.38 p10=   162.56 p90=   184.01 min=   162.18 alloc=    0.00MB rounds=1 meds=167.4 
+pan-60f.avif                     animstream ik       480x270*60     med=   647.22 p10=   638.24 p90=   664.97 min=   638.11 alloc=  160.97MB rounds=1 meds=647.2 

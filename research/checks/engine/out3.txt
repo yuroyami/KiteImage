@@ -1,0 +1,11 @@
+warning: unknown enum constant Scope.LIBRARY_GROUP
+  reason: class file for androidx.annotation.RestrictTo$Scope not found
+warning: unknown enum constant Scope.LIBRARY_GROUP
+warning: unknown enum constant Scope.LIBRARY_GROUP
+3 warnings
+1 first request, view attached all the time                events=[onStart, onStop] isStarted after onStop=false observers=2
+2 detach, attach (restart, same target)                    events=[onStart, onStart] isStarted after onStop=true observers=1
+3 load() before attach, then attach (restart)              events=[onStart] isStarted after onStop=true observers=1
+4 second load() on the same ImageView, equal target        events=[onStart] isStarted after onStop=true observers=1
+5 as 2, but old request disposed before the new starts     events=[onStart, onStart, onStop] isStarted after onStop=false observers=2
+6 observer added to a DESTROYED lifecycle                  events=[] observers=1 state=DESTROYED

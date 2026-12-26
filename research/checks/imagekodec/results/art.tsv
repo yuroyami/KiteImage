@@ -1,0 +1,167 @@
+# Fri Dec 25 05:58:52 UTC 2026 ART of Android 12, x86_64 load: 1.21 2.61 2.25
+steady	Dalvik 2.1.0 jit	full	fjord-1080-base.jpg	n=104	med=24.0695	p10=23.6694	p90=25.1286	min=23.2975	max=26.1927
+steady	Dalvik 2.1.0 aot	full	fjord-1080-base.jpg	n=65	med=41.1958	p10=27.4143	p90=41.6537	min=25.6272	max=42.0777
+steady	Dalvik 2.1.0 jit	w400	fjord-1080-base.jpg	n=104	med=24.1051	p10=23.3862	p90=24.8294	min=22.0865	max=28.3196
+steady	Dalvik 2.1.0 aot	w400	fjord-1080-base.jpg	n=82	med=25.8951	p10=25.6053	p90=56.4890	min=25.4812	max=58.6162
+steady	Dalvik 2.1.0 jit	full	pug-1080-base.jpg	n=128	med=19.4802	p10=18.8429	p90=20.1743	min=17.9099	max=24.4102
+steady	Dalvik 2.1.0 aot	full	pug-1080-base.jpg	n=119	med=21.0783	p10=20.7179	p90=21.5990	min=19.8286	max=22.7579
+steady	Dalvik 2.1.0 jit	w400	pug-1080-base.jpg	n=107	med=20.2236	p10=20.0630	p90=36.3455	min=19.9140	max=39.2882
+steady	Dalvik 2.1.0 aot	w400	pug-1080-base.jpg	n=115	med=21.6834	p10=21.5030	p90=22.1823	min=21.3108	max=22.7901
+steady	Dalvik 2.1.0 jit	full	fjord-1080-prog.jpg	n=56	med=44.4838	p10=43.9964	p90=45.0806	min=43.7207	max=50.5434
+steady	Dalvik 2.1.0 aot	full	fjord-1080-prog.jpg	n=54	med=46.4485	p10=45.9469	p90=47.0686	min=45.6903	max=49.8973
+steady	Dalvik 2.1.0 jit	w400	fjord-1080-prog.jpg	n=55	med=45.6308	p10=45.0176	p90=46.9492	min=44.7602	max=49.9149
+steady	Dalvik 2.1.0 aot	w400	fjord-1080-prog.jpg	n=53	med=46.9889	p10=46.4190	p90=49.0814	min=45.9571	max=51.0023
+steady	Dalvik 2.1.0 jit	full	fjord-1080.png	n=24	med=103.2370	p10=100.9907	p90=109.6506	min=100.3356	max=147.7374
+steady	Dalvik 2.1.0 aot	full	fjord-1080.png	n=22	med=110.9186	p10=108.2245	p90=117.4946	min=107.1582	max=156.6653
+steady	Dalvik 2.1.0 jit	w400	fjord-1080.png	n=21	med=122.2589	p10=121.0622	p90=125.2732	min=119.5527	max=128.1143
+steady	Dalvik 2.1.0 aot	w400	fjord-1080.png	n=20	med=126.6583	p10=125.3568	p90=131.9832	min=124.8454	max=135.1921
+steady	Dalvik 2.1.0 jit	full	fjord-1080-lossy.webp	n=33	med=77.3020	p10=75.9015	p90=78.9647	min=75.6740	max=82.7466
+steady	Dalvik 2.1.0 aot	full	fjord-1080-lossy.webp	n=22	med=122.9917	p10=81.3787	p90=123.9893	min=80.1194	max=124.7350
+steady	Dalvik 2.1.0 jit	w400	fjord-1080-lossy.webp	n=26	med=97.0400	p10=95.3517	p90=100.2931	min=94.8279	max=105.9173
+steady	Dalvik 2.1.0 aot	w400	fjord-1080-lossy.webp	n=21	med=102.6560	p10=98.3692	p90=159.3314	min=96.7942	max=160.2796
+steady	Dalvik 2.1.0 jit	full	fjord-1080-lossless.webp	n=15	med=163.0270	p10=160.7967	p90=194.9900	min=160.2630	max=197.2851
+steady	Dalvik 2.1.0 aot	full	fjord-1080-lossless.webp	n=16	med=160.8480	p10=155.2508	p90=166.9445	min=153.2533	max=167.9029
+steady	Dalvik 2.1.0 jit	w400	fjord-1080-lossless.webp	n=11	med=200.5676	p10=187.4666	p90=295.3079	min=185.4127	max=296.5817
+steady	Dalvik 2.1.0 aot	w400	fjord-1080-lossless.webp	n=13	med=182.9712	p10=177.9333	p90=261.6551	min=177.3976	max=273.4681
+steady	Dalvik 2.1.0 jit	full	fjord-1080.avif	n=8	med=320.2885	p10=313.0814	p90=409.8420	min=313.0814	max=409.8420
+steady	Dalvik 2.1.0 aot	full	fjord-1080.avif	n=6	med=519.0295	p10=329.3107	p90=544.8987	min=329.3107	max=544.8987
+steady	Dalvik 2.1.0 jit	w400	fjord-1080.avif	n=8	med=322.7900	p10=321.0223	p90=328.4620	min=321.0223	max=328.4620
+steady	Dalvik 2.1.0 aot	w400	fjord-1080.avif	n=8	med=338.1775	p10=332.9388	p90=354.7923	min=332.9388	max=354.7923
+steady	Dalvik 2.1.0 jit	full	fjord12-base.jpg	n=14	med=186.0927	p10=184.0041	p90=193.6577	min=183.9398	max=195.5773
+steady	Dalvik 2.1.0 aot	full	fjord12-base.jpg	n=13	med=195.2034	p10=193.8492	p90=197.2926	min=193.2208	max=197.8471
+steady	Dalvik 2.1.0 jit	w400	fjord12-base.jpg	n=38	med=66.0300	p10=65.5415	p90=67.0927	min=65.4080	max=67.7097
+steady	Dalvik 2.1.0 aot	w400	fjord12-base.jpg	n=34	med=75.2216	p10=74.5532	p90=76.0364	min=73.4439	max=76.1453
+steady	Dalvik 2.1.0 jit	full	screen-phone.png	n=27	med=94.5534	p10=91.7185	p90=96.5455	min=90.9014	max=99.5162
+steady	Dalvik 2.1.0 aot	full	screen-phone.png	n=25	med=103.6460	p10=101.6204	p90=107.5920	min=100.0641	max=109.4819
+steady	Dalvik 2.1.0 jit	w400	screen-phone.png	n=20	med=130.3673	p10=128.3888	p90=134.5205	min=127.5917	max=147.4635
+steady	Dalvik 2.1.0 aot	w400	screen-phone.png	n=19	med=138.9207	p10=137.4038	p90=139.7272	min=137.2076	max=140.1108
+steady	Dalvik 2.1.0 jit	full	flower-alpha.png	n=8	med=333.4332	p10=314.6680	p90=334.0726	min=314.6680	max=334.0726
+steady	Dalvik 2.1.0 aot	full	flower-alpha.png	n=8	med=340.3054	p10=338.1244	p90=348.0873	min=338.1244	max=348.0873
+steady	Dalvik 2.1.0 jit	full	screen-phone-lossless.webp	n=148	med=16.9655	p10=16.4555	p90=17.4855	min=16.0197	max=18.2557
+steady	Dalvik 2.1.0 aot	full	screen-phone-lossless.webp	n=174	med=14.3664	p10=14.0004	p90=14.8659	min=13.8458	max=17.6959
+steady	Dalvik 2.1.0 jit	full	fjord-1080-d1.jxl	n=11	med=227.7574	p10=226.4398	p90=228.6392	min=225.7571	max=242.0356
+steady	Dalvik 2.1.0 aot	full	fjord-1080-d1.jxl	n=12	med=225.1692	p10=219.8320	p90=228.6700	min=219.6286	max=234.3096
+steady	Dalvik 2.1.0 jit	full	fjord-1080.heic	n=15	med=173.2460	p10=171.5234	p90=180.7113	min=171.1355	max=187.4494
+steady	Dalvik 2.1.0 aot	full	fjord-1080.heic	n=14	med=179.3233	p10=176.3655	p90=183.6915	min=176.0585	max=184.1742
+steady	Dalvik 2.1.0 jit	full	iphone.heic	n=5	med=971.8168	p10=968.3435	p90=1076.2999	min=968.3435	max=1076.2999
+steady	Dalvik 2.1.0 aot	full	iphone.heic	n=5	med=923.0930	p10=916.2201	p90=940.8123	min=916.2201	max=940.8123
+steady	Dalvik 2.1.0 jit	full	fjord12-lossy.webp	n=9	med=493.5826	p10=487.4923	p90=496.2716	min=487.4923	max=496.2716
+steady	Dalvik 2.1.0 aot	full	fjord12-lossy.webp	n=8	med=516.9246	p10=513.5770	p90=522.2882	min=513.5770	max=522.2882
+steady	Dalvik 2.1.0 jit	animstream	pan-60f.gif	n=17	med=142.6365	p10=141.0975	p90=156.5009	min=140.8724	max=254.2392
+steady	Dalvik 2.1.0 aot	animstream	pan-60f.gif	n=18	med=145.2627	p10=142.9809	p90=149.3772	min=142.8619	max=150.0683
+steady	Dalvik 2.1.0 jit	animstream	pan-60f.webp	n=6	med=435.7602	p10=434.3382	p90=438.8231	min=434.3382	max=438.8231
+steady	Dalvik 2.1.0 aot	animstream	pan-60f.webp	n=6	med=444.1589	p10=440.0343	p90=445.2838	min=440.0343	max=445.2838
+steady	Dalvik 2.1.0 jit	animstream	pan-60f.avif	n=5	med=1020.5283	p10=1009.6636	p90=1027.6802	min=1009.6636	max=1027.6802
+steady	Dalvik 2.1.0 aot	animstream	pan-60f.avif	n=5	med=1068.8919	p10=1042.0299	p90=1092.3771	min=1042.0299	max=1092.3771
+curve	Dalvik 2.1.0 jit	full	fjord-1080-base.jpg	86.3,30.2,27.8,24.9,24.7,24.6,23.7,24.8,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-prog.jpg	124.8,56.9,45.9,46.3,45.3,45.5,45.6,48.3,
+curve	Dalvik 2.1.0 jit	full	screen-phone.png	175.0,119.2,144.6,96.6,97.9,97.5,98.0,95.8,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-lossy.webp	202.0,90.8,91.2,80.3,80.7,79.1,78.8,78.6,
+curve	Dalvik 2.1.0 jit	full	fjord-1080.avif	589.6,338.0,324.8,314.3,310.5,311.1,314.3,310.5,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-base.jpg	27.2,25.6,25.6,25.7,25.6,25.8,40.1,40.6,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-prog.jpg	47.8,47.3,46.4,46.8,46.6,46.4,46.6,47.2,
+curve	Dalvik 2.1.0 aot	full	screen-phone.png	106.4,106.6,104.5,104.8,103.3,104.7,104.3,104.5,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-lossy.webp	79.6,79.1,80.1,79.2,79.0,78.7,78.6,78.9,
+curve	Dalvik 2.1.0 aot	full	fjord-1080.avif	352.2,316.5,316.6,316.5,317.2,315.7,316.6,314.9,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-base.jpg	86.9,29.7,27.2,24.9,24.5,25.2,25.5,24.8,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-prog.jpg	127.8,56.6,43.9,44.0,45.5,45.8,47.7,44.9,
+curve	Dalvik 2.1.0 jit	full	screen-phone.png	175.4,116.9,143.7,95.3,96.5,94.6,96.6,96.0,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-lossy.webp	188.9,89.5,90.7,79.4,79.6,78.7,77.9,78.4,
+curve	Dalvik 2.1.0 jit	full	fjord-1080.avif	592.9,339.3,320.0,314.3,313.1,311.6,309.6,315.2,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-base.jpg	29.2,26.0,26.0,27.0,27.1,28.4,26.1,27.2,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-prog.jpg	47.7,46.7,46.4,46.2,46.5,47.1,46.3,46.3,
+curve	Dalvik 2.1.0 aot	full	screen-phone.png	108.6,106.8,106.3,106.5,104.6,104.2,105.5,106.1,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-lossy.webp	102.6,78.9,80.7,78.8,78.3,77.9,77.9,78.1,
+curve	Dalvik 2.1.0 aot	full	fjord-1080.avif	349.1,320.5,315.6,316.0,316.6,318.6,318.1,316.9,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-base.jpg	85.6,30.1,27.9,24.8,25.3,24.8,24.7,24.7,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-prog.jpg	127.2,57.0,45.3,45.2,45.0,44.5,45.2,44.9,
+curve	Dalvik 2.1.0 jit	full	screen-phone.png	180.7,119.4,146.2,97.1,95.3,97.1,96.7,96.5,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-lossy.webp	185.7,95.3,91.1,80.9,80.9,78.9,79.5,79.1,
+curve	Dalvik 2.1.0 jit	full	fjord-1080.avif	584.8,336.4,315.3,344.9,332.9,330.6,347.9,338.3,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-base.jpg	29.1,25.6,26.2,27.8,26.4,25.6,25.6,25.9,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-prog.jpg	50.6,48.9,48.1,47.0,47.1,48.8,47.5,47.5,
+curve	Dalvik 2.1.0 aot	full	screen-phone.png	112.1,108.0,105.9,104.9,105.3,104.5,105.4,106.3,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-lossy.webp	82.1,79.8,79.0,80.8,80.6,79.3,78.3,77.9,
+curve	Dalvik 2.1.0 aot	full	fjord-1080.avif	352.8,322.4,316.9,326.6,319.4,316.7,319.0,318.8,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-base.jpg	86.3,30.3,27.1,24.6,24.8,24.4,24.7,24.4,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-prog.jpg	131.7,64.5,47.2,46.1,45.9,46.2,46.0,45.6,
+curve	Dalvik 2.1.0 jit	full	screen-phone.png	177.0,116.8,144.0,95.7,95.0,94.9,94.2,97.0,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-lossy.webp	188.3,92.7,91.3,80.5,80.2,82.7,78.7,75.7,
+curve	Dalvik 2.1.0 jit	full	fjord-1080.avif	605.4,395.2,319.7,315.5,311.5,315.1,311.9,305.0,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-base.jpg	28.4,26.0,25.1,25.8,26.3,25.8,25.7,25.4,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-prog.jpg	48.7,46.4,45.5,44.0,45.7,46.3,46.5,46.7,
+curve	Dalvik 2.1.0 aot	full	screen-phone.png	106.7,116.4,105.9,105.3,106.0,106.2,105.9,105.4,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-lossy.webp	78.6,77.3,78.6,77.9,78.5,78.2,77.8,78.0,
+curve	Dalvik 2.1.0 aot	full	fjord-1080.avif	363.6,316.4,316.3,313.6,314.3,315.2,314.0,315.2,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-base.jpg	85.8,30.8,27.5,25.1,24.5,24.4,23.6,23.3,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-prog.jpg	118.1,57.5,45.4,44.9,45.2,45.4,44.9,45.6,
+curve	Dalvik 2.1.0 jit	full	screen-phone.png	166.2,117.7,138.3,95.2,92.4,92.8,92.3,92.1,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-lossy.webp	189.8,85.3,90.6,80.0,80.1,79.1,78.1,75.4,
+curve	Dalvik 2.1.0 jit	full	fjord-1080.avif	586.5,334.6,317.2,298.8,309.8,310.9,307.0,304.3,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-base.jpg	27.4,28.2,27.7,25.7,25.8,26.2,27.4,28.1,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-prog.jpg	49.1,48.7,47.3,48.6,46.9,46.8,46.4,46.8,
+curve	Dalvik 2.1.0 aot	full	screen-phone.png	107.9,106.9,103.9,104.3,104.8,102.8,104.8,105.0,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-lossy.webp	80.7,78.6,79.2,78.6,77.6,78.3,78.0,79.1,
+curve	Dalvik 2.1.0 aot	full	fjord-1080.avif	348.1,315.7,317.8,315.9,317.7,315.5,316.5,317.6,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-base.jpg	84.6,29.4,26.2,24.1,23.9,25.5,24.6,24.4,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-prog.jpg	126.2,57.7,45.6,45.9,46.1,45.4,45.8,45.8,
+curve	Dalvik 2.1.0 jit	full	screen-phone.png	181.3,121.8,144.3,95.9,94.8,95.6,96.0,95.1,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-lossy.webp	189.1,89.6,90.4,79.7,79.8,79.1,80.1,78.5,
+curve	Dalvik 2.1.0 jit	full	fjord-1080.avif	586.3,336.6,316.2,311.5,308.7,307.9,306.9,305.4,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-base.jpg	27.3,25.1,24.8,25.6,25.3,25.4,26.0,25.5,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-prog.jpg	49.5,47.0,46.3,46.4,46.7,46.3,46.4,46.4,
+curve	Dalvik 2.1.0 aot	full	screen-phone.png	108.4,103.7,103.7,105.8,106.4,106.6,104.5,106.1,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-lossy.webp	79.9,82.0,81.1,78.2,78.1,77.9,78.4,78.2,
+curve	Dalvik 2.1.0 aot	full	fjord-1080.avif	351.9,319.6,318.0,316.3,315.4,316.3,316.5,314.5,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-base.jpg	85.9,30.2,27.5,25.1,25.3,24.7,24.9,24.5,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-prog.jpg	125.4,56.6,45.3,44.8,45.0,45.2,44.8,45.3,
+curve	Dalvik 2.1.0 jit	full	screen-phone.png	177.7,118.6,145.1,95.1,94.1,96.2,95.2,94.9,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-lossy.webp	188.8,89.7,90.8,79.5,79.8,80.6,79.8,78.5,
+curve	Dalvik 2.1.0 jit	full	fjord-1080.avif	592.2,335.2,317.5,309.9,308.2,424.8,315.8,303.8,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-base.jpg	27.3,25.2,24.7,25.5,25.4,25.8,26.0,25.3,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-prog.jpg	48.4,46.5,46.1,46.4,46.1,45.8,46.5,46.8,
+curve	Dalvik 2.1.0 aot	full	screen-phone.png	108.4,105.8,106.7,110.1,106.9,103.7,105.6,101.6,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-lossy.webp	81.5,78.2,79.0,78.2,77.6,77.9,77.7,78.0,
+curve	Dalvik 2.1.0 aot	full	fjord-1080.avif	350.8,317.9,319.0,310.8,316.2,321.7,322.6,315.5,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-base.jpg	85.3,30.0,27.7,24.6,25.8,24.3,24.6,24.9,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-prog.jpg	127.8,57.9,46.4,45.0,46.0,45.8,46.0,45.4,
+curve	Dalvik 2.1.0 jit	full	screen-phone.png	177.1,116.4,146.4,99.1,97.9,98.2,97.8,97.1,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-lossy.webp	189.1,89.8,91.7,81.0,80.1,78.9,78.1,78.9,
+curve	Dalvik 2.1.0 jit	full	fjord-1080.avif	586.8,339.7,319.5,309.2,312.4,309.6,308.6,307.4,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-base.jpg	27.7,26.0,25.3,26.1,26.3,26.3,25.9,25.9,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-prog.jpg	48.1,46.8,45.9,46.7,47.0,45.9,46.1,46.3,
+curve	Dalvik 2.1.0 aot	full	screen-phone.png	116.9,106.9,106.6,106.9,105.5,108.1,109.0,109.2,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-lossy.webp	79.8,85.8,89.7,86.4,89.5,81.0,80.8,78.4,
+curve	Dalvik 2.1.0 aot	full	fjord-1080.avif	351.2,320.5,317.2,316.8,315.6,316.7,315.5,311.1,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-base.jpg	86.5,31.3,28.7,24.8,25.1,25.8,26.6,27.5,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-prog.jpg	129.6,55.7,44.3,44.1,44.5,44.2,43.8,42.8,
+curve	Dalvik 2.1.0 jit	full	screen-phone.png	179.8,119.3,145.1,97.8,98.3,99.6,95.9,96.6,
+curve	Dalvik 2.1.0 jit	full	fjord-1080-lossy.webp	188.2,88.9,90.4,79.7,79.5,78.9,78.8,78.0,
+curve	Dalvik 2.1.0 jit	full	fjord-1080.avif	587.2,341.1,322.3,313.9,311.5,309.5,308.5,307.5,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-base.jpg	27.5,25.3,25.3,25.7,25.7,25.6,25.6,25.6,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-prog.jpg	47.9,46.6,46.1,46.1,46.3,46.5,46.2,46.2,
+curve	Dalvik 2.1.0 aot	full	screen-phone.png	110.1,107.3,105.2,107.9,104.0,105.6,106.9,106.1,
+curve	Dalvik 2.1.0 aot	full	fjord-1080-lossy.webp	74.1,72.9,80.0,78.1,78.9,79.2,78.1,78.7,
+curve	Dalvik 2.1.0 aot	full	fjord-1080.avif	348.2,321.4,305.7,315.4,307.0,315.8,312.9,315.1,
+curve	Dalvik 2.1.0 int	full	fjord-1080-base.jpg	1733.4,1568.0,
+curve	Dalvik 2.1.0 int	full	screen-phone.png	3861.6,3830.6,
+curve	Dalvik 2.1.0 int	full	fjord-1080-lossy.webp	3518.5,3463.3,
+curve	Dalvik 2.1.0 int	full	fjord-1080-base.jpg	1707.7,1556.9,
+curve	Dalvik 2.1.0 int	full	screen-phone.png	3890.3,3871.1,
+curve	Dalvik 2.1.0 int	full	fjord-1080-lossy.webp	3483.7,3425.1,
+heap	ART	full	fjord12-base.jpg	fits=128
+heap	ART	full	fjord12-prog.jpg	fits=192
+heap	ART	full	fjord12-lossy.webp	fits=128
+heap	ART	full	fjord12.avif	fits=192
+heap	ART	full	fjord12-d1.jxl	fits=384
+heap	ART	full	iphone.heic	fits=192
+heap	ART	w400	fjord12-d1.jxl	fits=384
+heap	ART	w400	iphone.heic	fits=64
+heap	ART	w400	fjord12-base.jpg	fits=64
+heap	ART	full	fjord-1080-d1.jxl	fits=64
+heap	ART	full	fjord-1080.avif	fits=64
+heap	ART	full	fjord-1080-base.jpg	fits=64
+# done Fri Dec 25 06:07:16 UTC 2026
+steady	Dalvik 2.1.0 aot	full	fjord-1080-base.jpg	n=97	med=25.5594	p10=25.1510	p90=27.0736	min=24.8664	max=37.7870
+steady	Dalvik 2.1.0 aot	full	fjord-1080-lossy.webp	n=32	med=77.9587	p10=77.4508	p90=81.8284	min=76.1590	max=107.0915
+steady	Dalvik 2.1.0 aot	full	fjord-1080.avif	n=6	med=473.3935	p10=370.8955	p90=690.6343	min=370.8955	max=690.6343

@@ -1,0 +1,17 @@
+# Fri Dec 25 06:16:33 UTC 2026 Google Chrome for Testing 159.0.8154.112 
+handoff	js	400x500	toBytes=0.85	installPixels(ByteArray)=5.26	installPixelsFromArrayBuffer=0.18
+handoff	js	1080x1350	toBytes=6.17	installPixels(ByteArray)=41.21	installPixelsFromArrayBuffer=1.1
+handoff	js	1920x1080	toBytes=8.43	installPixels(ByteArray)=91.91	installPixelsFromArrayBuffer=1.4
+handoff	js	4000x3000	toBytes=50.83	installPixels(ByteArray)=326	installPixelsFromArrayBuffer=7.22
+skia-wasm-decode	fjord-1080-base.jpg	1080x1350	med=50.5
+skia-wasm-decode	fjord-1080-base.jpg	400x500	med=27.32
+skia-wasm-decode	fjord12-base.jpg	400x300	med=157.48
+skia-wasm-decode	fjord-1080.png	1080x1350	med=82.69
+skia-wasm-decode	screen-phone.png	1080x2400	med=81.82
+skia-wasm-decode	fjord-1080-lossy.webp	1080x1350	med=80.47
+
+handoff	wasmJs	400x500	toBytes=3.03	installPixels(ByteArray)=15.82	toLinearMemory=1.13	installPixelsFromArrayBuffer=0.17
+handoff	wasmJs	1080x1350	toBytes=20.27	installPixels(ByteArray)=93.36	toLinearMemory=7.34	installPixelsFromArrayBuffer=0.9
+handoff	wasmJs	1920x1080	toBytes=29.44	installPixels(ByteArray)=133.83	toLinearMemory=10.33	installPixelsFromArrayBuffer=1.23
+handoff	wasmJs	4000x3000	toBytes=180.56	installPixels(ByteArray)=791.56	toLinearMemory=59.28	installPixelsFromArrayBuffer=7.74
+

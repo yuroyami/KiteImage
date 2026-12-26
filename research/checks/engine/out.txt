@@ -1,0 +1,107 @@
+Probe.java:119: warning: [unchecked] unchecked method invocation: method proceed in interface Chain is applied to given types
+        Interceptor timeout = (chain, cont) -> TimeoutKt.withTimeout(150L, (sc, c2) -> chain.proceed((Continuation) c2), (Continuation) cont);
+                                                                                                    ^
+  required: Continuation<? super ImageResult>
+  found:    Continuation
+Probe.java:119: warning: [unchecked] unchecked conversion
+        Interceptor timeout = (chain, cont) -> TimeoutKt.withTimeout(150L, (sc, c2) -> chain.proceed((Continuation) c2), (Continuation) cont);
+                                                                                                     ^
+  required: Continuation<? super ImageResult>
+  found:    Continuation
+Probe.java:119: warning: [unchecked] unchecked method invocation: method withTimeout in class TimeoutKt is applied to given types
+        Interceptor timeout = (chain, cont) -> TimeoutKt.withTimeout(150L, (sc, c2) -> chain.proceed((Continuation) c2), (Continuation) cont);
+                                                                    ^
+  required: long,Function2<? super CoroutineScope,? super Continuation<? super T>,? extends Object>,Continuation<? super T>
+  found:    long,Function2<CoroutineScope,Continuation<? super Object>,Object>,Continuation
+  where T is a type-variable:
+    T extends Object declared in method <T>withTimeout(long,Function2<? super CoroutineScope,? super Continuation<? super T>,? extends Object>,Continuation<? super T>)
+Probe.java:119: warning: [unchecked] unchecked conversion
+        Interceptor timeout = (chain, cont) -> TimeoutKt.withTimeout(150L, (sc, c2) -> chain.proceed((Continuation) c2), (Continuation) cont);
+                                                                                                                         ^
+  required: Continuation<? super T>
+  found:    Continuation
+  where T is a type-variable:
+    T extends Object declared in method <T>withTimeout(long,Function2<? super CoroutineScope,? super Continuation<? super T>,? extends Object>,Continuation<? super T>)
+Probe.java:120: warning: [unchecked] unchecked method invocation: method delay in class DelayKt is applied to given types
+        Fetcher.Factory<coil3.Uri> slow = (d, o, il) -> cont -> DelayKt.delay(60_000L, (Continuation) cont);
+                                                                             ^
+  required: long,Continuation<? super Unit>
+  found:    long,Continuation
+Probe.java:120: warning: [unchecked] unchecked conversion
+        Fetcher.Factory<coil3.Uri> slow = (d, o, il) -> cont -> DelayKt.delay(60_000L, (Continuation) cont);
+                                                                                       ^
+  required: Continuation<? super Unit>
+  found:    Continuation
+6 warnings
+
+### 1. Uri parsing of raw strings
+   /files/Ünï code.jpg  ->  filePath=/files/Ünï code.jpg
+   /files/Ünï%20code.jpg  ->  filePath=/files/�n� code.jpg
+   /files/日本%20語.jpg  ->  filePath=/files/�, �.jpg
+   /files/50%-10 off.jpg  ->  filePath=/files/50�0 off.jpg
+   /files/a#b.jpg  ->  filePath=/files/a
+   /files/what?.jpg  ->  filePath=/files/what
+   /files/100%25.jpg  ->  filePath=/files/100%.jpg
+   newBuilder().build(): https://e.com/a%2Fb%20c?q=1%262  ->  https://e.com/a/b c?q=1&2
+   toUri("/a.jpg") == toUri("file:///a.jpg"): false
+
+### 2. Event order: miss then hit (enqueue, main = Unconfined)
+   r.target.onStart(placeholder) > ev.onStart > listener.onStart > ev.sizeStart > ev.sizeEnd > ev.mapStart > ev.mapEnd > ev.keyStart > ev.keyEnd > ev.fetchStart > ev.fetchEnd > r.target.onSuccess > ev.onSuccess > listener.onSuccess(NETWORK)
+   hit complete when enqueue() returns: true
+   r.target.onStart(placeholder) > ev.onStart > listener.onStart > ev.sizeStart > ev.sizeEnd > ev.mapStart > ev.mapEnd > ev.keyStart > ev.keyEnd > r.target.onSuccess > ev.onSuccess > listener.onSuccess(MEMORY_CACHE)
+   placeholder factory calls after 1 miss + 1 hit: 2, fetches: 1
+
+### 3. Loader-level extras as seen by Options off Android
+   Options: maxBitmapSize=Size(width=Pixels(px=4096), height=Pixels(px=4096))  custom=key-default
+   Request: maxBitmapSize=Size(width=Pixels(px=100), height=Pixels(px=100))  custom=from-loader
+   Options: maxBitmapSize=Size(width=Pixels(px=4096), height=Pixels(px=4096))  custom=key-default
+   request sets the extra to null, resolved value=from-loader
+   addLastModifiedToFileCacheKey on loader : key ends with ".bin"
+   addLastModifiedToFileCacheKey on request: key ends with ".bin-1798174638174"
+
+### 4. Documented TimeoutInterceptor
+   job.isCancelled=true
+   r.target.onStart(null) > listener.onStart > listener.onCancel
+   execute threw kotlinx.coroutines.TimeoutCancellationException
+
+### 5. A listener that throws in onSuccess
+   r.target.onStart(null) > listener.onStart > r.target.onSuccess > listener.onSuccess(NETWORK) > r.target.onError > listener.onError(IllegalStateException)
+   result: ErrorResult
+
+### 6. An EventListener.Factory that throws
+   callbacks=[] logged=0 job.isCancelled=true
+
+### 7. Eight identical requests at the same time
+   fetches run: 8
+
+### 8. Variant leaks through the memory key (per-request decoderFactory)
+   second, normal request: source=MEMORY_CACHE image=ColorImage(color=0, width=-1, height=-1, size=0, shareable=true)
+
+### 9. User Mapper<Uri, _> with String data and with Uri data
+   String data: mapper calls=0
+   Uri data:    mapper calls=1
+
+### 10. An interceptor that replaces the listener
+   OLD.onStart > NEW.onSuccess(NETWORK)
+
+### 11. After shutdown()
+   execute -> SuccessResult
+   enqueue -> job.isCancelled=true, callbacks=[]
+
+### 12a. Explicit size + EXACT, fetcher returns a ready image of another size
+   10 requests one after another, precision unset (EXACT): fetches=10
+   10 requests one after another, INEXACT:                 fetches=0
+
+### 12b. Bytes allocated per memory cache hit (C1, no escape analysis)
+   build ImageRequest only      376 bytes   best batch 0.24 us
+   build + enqueue (hit)       2088 bytes   best batch 5.35 us
+   build + execute (hit)       1720 bytes   best batch 1.97 us
+   memoryCache[key] only         88 bytes   best batch 0.08 us
+   String.toUri() only          360 bytes   best batch 0.60 us
+   target.onSuccess calls: 14000, execute results from MEMORY_CACHE: 7000, fetches: 0
+
+### 13. Which throwables become results
+   fetcher throws OutOfMemoryError -> java.lang.OutOfMemoryError: simulated
+   error{} factory throws -> execute threw java.lang.IllegalStateException: error factory bug
+   fetcher throws a foreign CancellationException -> execute threw java.util.concurrent.CancellationException: some library cancelled its own work
+   listener.onStart > listener.onCancel

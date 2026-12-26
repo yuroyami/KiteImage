@@ -1,0 +1,14 @@
+timeout
+A installPixels(ByteArray) round=0 ms=218.0
+B toInt8Array ms=86.69999999925494 installPixelsFromArrayBuffer ms=2.200000001117587
+A installPixels(ByteArray) round=1 ms=133.80000000074506
+B toInt8Array ms=71.19999999925494 installPixelsFromArrayBuffer ms=1.5
+A installPixels(ByteArray) round=2 ms=131.89999999850988
+B toInt8Array ms=58.69999999925494 installPixelsFromArrayBuffer ms=1.900000000372529
+A installPixels(ByteArray) round=3 ms=174.09999999962747
+B toInt8Array ms=56.20000000111759 installPixelsFromArrayBuffer ms=1.599999999627471
+A installPixels(ByteArray) round=4 ms=130.0
+B toInt8Array ms=57.30000000074506 installPixelsFromArrayBuffer ms=2.0
+C createImageBitmap wall ms=423.2000000011176
+C in draw: recordingContext=false gl=true
+browser 159.0.8154.112

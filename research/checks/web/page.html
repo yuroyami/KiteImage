@@ -1,0 +1,48 @@
+<!doctype html><html><head><meta charset="utf-8"></head><body><script type="module">
+// What the browser itself offers, without Kotlin: time, and how long the page stands still meanwhile.
+const out = globalThis.__out = [];
+const log = s => out.push(s);
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+/** Runs [work] and reports its wall time and the longest time in which the page's own timer did not run. */
+async function watch(name, work, runs = 7) {
+  const walls = [], gaps = [];
+  for (let i = 0; i < runs; i++) {
+    let last = performance.now(), longest = 0, on = true;
+    const ch = new MessageChannel();
+    ch.port1.onmessage = () => { const n = performance.now(); longest = Math.max(longest, n - last); last = n; if (on) ch.port2.postMessage(0); };
+    ch.port2.postMessage(0); await sleep(5); last = performance.now(); longest = 0;
+    const t = performance.now(); const r = await work(); const wall = performance.now() - t;
+    await sleep(0); on = false; walls.push(wall); gaps.push(longest);
+    if (r && r.close) r.close();
+  }
+  walls.sort((a, b) => a - b); gaps.sort((a, b) => a - b);
+  log(`${name} | wall ${walls[runs >> 1].toFixed(1)} ms | page stands still ${gaps[runs >> 1].toFixed(1)} ms`);
+}
+const get = async n => (await fetch('/images/' + n)).blob();
+const gl = new OffscreenCanvas(16, 16).getContext('webgl2');
+const canvas2d = new OffscreenCanvas(16, 16); const ctx = canvas2d.getContext('2d', { willReadFrequently: true });
+for (const [n, w, h] of [['fjord12-base.jpg', 400, 300], ['fjord12-base.jpg', 1080, 810], ['fjord-1080-lossy.webp', 1080, 1350], ['fjord-1080.avif', 1080, 1350], ['fjord12.avif', 400, 300], ['fjord-1080-d1.jxl', 1080, 1350]]) {
+  const blob = await get(n);
+  try { await watch(`createImageBitmap ${n} -> ${w}x${h}`, () => createImageBitmap(blob, { resizeWidth: w, resizeHeight: h, resizeQuality: 'high' })); }
+  catch (e) { log(`createImageBitmap ${n}: ${e.name}: ${e.message}`); }
+}
+{ // From the browser's bitmap to pixels in memory, and to a texture
+  const bmp = await createImageBitmap(await get('fjord-1080-base.jpg'));
+  await watch('ImageBitmap -> pixels through a 2D canvas, 1080x1350', async () => { canvas2d.width = bmp.width; canvas2d.height = bmp.height; ctx.drawImage(bmp, 0, 0); return ctx.getImageData(0, 0, bmp.width, bmp.height); });
+  await watch('ImageBitmap -> pixels through VideoFrame.copyTo, 1080x1350', async () => { const f = new VideoFrame(bmp, { timestamp: 0 }); const b = new Uint8Array(f.allocationSize({ format: 'RGBA' })); await f.copyTo(b, { format: 'RGBA' }); f.close(); return null; });
+  if (gl) await watch('ImageBitmap -> texture (software GL here), 1080x1350', async () => { const t = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, t); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, gl.RGBA, gl.UNSIGNED_BYTE, bmp); gl.finish(); gl.deleteTexture(t); return null; });
+}
+if (typeof ImageDecoder === 'function') for (const n of ['pan-60f.gif', 'pan-60f.webp', 'pan-60f.avif']) {
+  const blob = await get(n), type = blob.type || ('image/' + n.split('.').pop());
+  if (!await ImageDecoder.isTypeSupported(type)) { log(`ImageDecoder ${type}: not supported`); continue; }
+  const data = await blob.arrayBuffer();
+  let t = performance.now(); const dec = new ImageDecoder({ data, type, preferAnimation: true }); await dec.tracks.ready; await dec.completed;
+  const count = dec.tracks.selectedTrack.frameCount; log(`ImageDecoder ${n}: ${count} frames, repeat ${dec.tracks.selectedTrack.repetitionCount}, ready after ${(performance.now() - t).toFixed(1)} ms`);
+  let i = 0; await watch(`ImageDecoder ${n}: next frame`, async () => (await dec.decode({ frameIndex: i++ % count })).image, 61);
+  await watch(`ImageDecoder ${n}: jump to frame 50, then 10`, async () => { (await dec.decode({ frameIndex: 50 })).image.close(); return (await dec.decode({ frameIndex: 10 })).image; }, 9);
+  let k = 0; await watch(`ImageDecoder ${n}: next frame as pixels`, async () => { const f = (await dec.decode({ frameIndex: k++ % count })).image; const b = new Uint8Array(f.allocationSize({ format: 'RGBA' })); await f.copyTo(b, { format: 'RGBA' }); f.close(); return null; }, 61);
+  dec.close();
+} else log('ImageDecoder: missing');
+log('crossOriginIsolated ' + crossOriginIsolated + ', cores ' + navigator.hardwareConcurrency + ', ' + navigator.userAgent);
+globalThis.__done = true;
+</script></body></html>

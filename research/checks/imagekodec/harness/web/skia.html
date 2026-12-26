@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><title>skia</title>
+<script type="module">
+// ?lib=js|wasm : the hand-off of a frame to Skia, and on js Skia's own decoder on the page's thread
+const lib = new URLSearchParams(location.search).get('lib')
+window.run = async () => {
+  if (lib === 'js') { const s = await import('/skia-js/skiko.mjs'); await s.awaitSkiko; }
+  const m = await import(lib === 'js' ? '/skia-js/bench-skia-js.mjs' : '/skia-wasm/bench-skia-wasm.mjs')
+  for (const [w, h] of [[400, 500], [1080, 1350], [1920, 1080], [4000, 3000]]) console.log(await m.handOff(w, h, w > 3000 ? 7 : 25))
+  if (lib === 'js') for (const [f, w, h] of [['fjord-1080-base.jpg', 1080, 1350], ['fjord-1080-base.jpg', 400, 500], ['fjord12-base.jpg', 400, 300], ['fjord-1080.png', 1080, 1350], ['screen-phone.png', 1080, 2400], ['fjord-1080-lossy.webp', 1080, 1350]]) {
+    const data = new Int8Array(await (await fetch('/images/' + f)).arrayBuffer())
+    console.log(`skia-wasm-decode\t${f}\t${w}x${h}\tmed=${await m.skiaDecode(data, w, h, 15)}`)
+  }
+  return ''
+}
+</script>

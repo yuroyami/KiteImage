@@ -1,0 +1,40 @@
+skia	cutout-lossless.webp	400x267	med=2.5858
+ik	cutout-lossless.webp	400x267	med=10.2901
+skia	cutout-q80.webp	400x267	med=3.4446
+ik	cutout-q80.webp	400x267	med=9.9864
+skia	cutout-q90.webp	400x267	med=4.1133
+ik	cutout-q90.webp	400x267	med=10.0229
+skia	cutout.png	400x267	med=3.3280
+ik	cutout.png	400x267	med=8.5096
+skia	grid-lossless.webp	400x300	med=2.6334
+ik	grid-lossless.webp	400x300	med=9.1204
+skia	grid-q80.webp	400x300	med=1.8781
+ik	grid-q80.webp	400x300	med=5.1718
+skia	grid-q90.jpg	400x300	med=1.0079
+ik	grid-q90.jpg	400x300	med=1.7406
+skia	grid-q90.webp	400x300	med=2.5499
+ik	grid-q90.webp	400x300	med=6.9284
+skia	grid.png	400x300	med=2.6278
+ik	grid.png	400x300	med=6.2048
+skia	sticker-lossless.webp	250x250	med=0.5927
+ik	sticker-lossless.webp	250x250	med=1.2322
+skia	sticker-q80.webp	250x250	med=0.7376
+ik	sticker-q80.webp	250x250	med=1.6590
+skia	sticker-q90.webp	250x250	med=0.8356
+ik	sticker-q90.webp	250x250	med=1.4063
+skia	sticker.png	250x250	med=0.3784
+ik	sticker.png	250x250	med=0.5147
+skia	wide-lossless.webp	1080x810	med=18.9031
+ik	wide-lossless.webp	1080x810	med=82.8253
+skia	wide-q80.webp	1080x810	med=15.7580
+ik	wide-q80.webp	1080x810	med=39.3941
+skia	wide-q90.jpg	1080x810	med=10.8325
+ik	wide-q90.jpg	1080x810	med=11.9219
+skia	wide-q90.webp	1080x810	med=17.2390
+ik	wide-q90.webp	1080x810	med=50.8040
+skia	wide.png	1080x810	med=22.2165
+ik	wide.png	1080x810	med=42.4729
+
+real	2m29.477s
+user	2m47.522s
+sys	0m5.071s

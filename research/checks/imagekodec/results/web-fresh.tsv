@@ -1,0 +1,12 @@
+# Fri Dec 25 06:28:57 UTC 2026 one page for each case
+steady	native	full	fjord-1080-d1.jxl		n=86	med=28.99	p10=26.80	p90=31.50	min=25.15	max=34.81	createImageBitmap=21.92
+steady	native	w400	fjord-1080-d1.jxl		n=81	med=31.20	p10=26.52	p90=35.17	min=25.49	max=39.92	createImageBitmap=29.42
+steady	native	full	fjord12-d1.jxl		n=14	med=193.62	p10=178.24	p90=207.51	min=177.99	max=216.58	createImageBitmap=141.17
+steady	js-chrome	w400	screen-phone.png	400x889	n=3	med=4159.4400	p10=3967.3950	p90=5298.8000	min=3967.3950	max=5298.8000
+steady	js-chrome	w400	fjord-1080-base.jpg	400x500	n=4	med=1073.9250	p10=1037.9900	p90=1142.7700	min=1037.9900	max=1142.7700
+steady	js-chrome	full	fjord-1080-lossless.webp	1080x1350	n=3	med=5257.5200	p10=4612.4650	p90=5273.1250	min=4612.4650	max=5273.1250
+steady	js-chrome	full	fjord-1080.avif	1080x1350	n=3	med=4773.3600	p10=3897.8500	p90=5755.6200	min=3897.8500	max=5755.6200
+steady	js-chrome	animstream	pan-60f.gif	480x270*60	n=4	med=1062.1900	p10=1058.8850	p90=1078.3400	min=1058.8850	max=1078.3400
+steady	js-chrome	full	fjord-1080-d1.jxl	1080x1350	n=4	med=1085.9050	p10=930.0150	p90=1176.9350	min=930.0150	max=1176.9350
+steady	js-chrome	w400	fjord-1080.png	400x500	n=3	med=2509.9600	p10=2355.2650	p90=2558.6200	min=2355.2650	max=2558.6200
+steady	js-chrome	w400	fjord-1080-lossy.webp	400x500	n=3	med=2357.8950	p10=2310.3800	p90=2362.9250	min=2310.3800	max=2362.9250

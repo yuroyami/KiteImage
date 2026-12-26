@@ -1,0 +1,6 @@
+   withTimeout in an interceptor expires
+      outer: TimeoutCancellationException; own job active=true
+   fetcher awaits a shared job that somebody else cancels
+      outer: CancellationException; own job active=true
+   the request itself is disposed
+      outer: JobCancellationException; own job active=false

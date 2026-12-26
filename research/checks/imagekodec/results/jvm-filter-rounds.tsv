@@ -1,0 +1,24 @@
+# The area filter alone on the JVM. Copied from the console output of the runs, which wrote no file at the time.
+# One more round of baseline and columns-first prototype, with longer warm-up, is in jvm-extra.tsv.
+steady	ik	scale400	screen-phone.png	400x889	n=56	med=26.0193	p10=25.6982	p90=29.3929	min=25.6613	max=39.1931	alloc=1422440	# baseline and rows-first prototype, 05:22 UTC
+steady	ik	fastscale400	screen-phone.png	400x889	n=98	med=15.3223	p10=14.9766	p90=16.2250	min=14.2803	max=16.9271	alloc=1459328	# baseline and rows-first prototype, 05:22 UTC
+steady	ik	scale400	flower-alpha.png	400x267	n=71	med=20.3921	p10=19.8475	p90=22.9765	min=19.6502	max=35.0897	alloc=427240	# baseline and rows-first prototype, 05:22 UTC
+steady	ik	fastscale400	flower-alpha.png	400x267	n=66	med=22.9879	p10=22.4876	p90=23.3073	min=22.0506	max=25.5522	alloc=464128	# baseline and rows-first prototype, 05:22 UTC
+steady	ik	scale400	fjord12-lossy.webp	400x300	n=21	med=73.6508	p10=73.4411	p90=74.4922	min=73.4324	max=74.7705	alloc=480040	# baseline and rows-first prototype, 05:22 UTC
+steady	ik	fastscale400	fjord12-lossy.webp	400x300	n=36	med=41.7671	p10=40.4408	p90=44.0797	min=38.5996	max=46.3849	alloc=516928	# baseline and rows-first prototype, 05:22 UTC
+steady	ik	scale540	fjord-1080-base.jpg	540x675	n=86	med=17.4174	p10=13.6160	p90=21.3421	min=13.2170	max=22.8264	alloc=1458040	# baseline and rows-first prototype, 05:22 UTC
+steady	ik	fastscale540	fjord-1080-base.jpg	540x675	n=149	med=9.9048	p10=9.6545	p90=10.9085	min=9.5389	max=11.8883	alloc=1507808	# baseline and rows-first prototype, 05:22 UTC
+steady	ik	scale1000	fjord-1080-base.jpg	1000x1250	n=32	med=47.4469	p10=46.0444	p90=50.8330	min=45.9116	max=56.1494	alloc=5000040	# baseline and rows-first prototype, 05:22 UTC
+steady	ik	fastscale1000	fjord-1080-base.jpg	1000x1250	n=50	med=28.8776	p10=28.6059	p90=36.9104	min=28.4956	max=38.5647	alloc=5092128	# baseline and rows-first prototype, 05:22 UTC
+steady	ik	fastscaleV400	fjord12-lossy.webp	400x300	n=70	med=23.4849	p10=22.0074	p90=42.9740	min=21.4941	max=47.6639	alloc=566560	# columns-first prototype, first version with 64-bit divisions, 05:23 UTC
+steady	ik	fastscaleV400	screen-phone.png	400x889	n=122	med=16.2347	p10=15.4664	p90=17.5291	min=14.8445	max=19.9990	alloc=1450560	# columns-first prototype, first version with 64-bit divisions, 05:23 UTC
+steady	ik	fastscaleV540	fjord-1080-base.jpg	540x675	n=298	med=6.3131	p10=6.0881	p90=8.4670	min=5.8105	max=12.4757	alloc=1488400	# columns-first prototype, first version with 64-bit divisions, 05:23 UTC
+steady	ik	fastscaleV1000	fjord-1080-base.jpg	1000x1250	n=79	med=25.3007	p10=24.9555	p90=25.9125	min=24.8145	max=26.5854	alloc=5037760	# columns-first prototype, first version with 64-bit divisions, 05:23 UTC
+steady	ik	fastscaleV400	fjord12-lossy.webp	400x300	n=61	med=32.4003	p10=31.3653	p90=35.1739	min=30.8087	max=39.4312	alloc=566560	# columns-first prototype as it is in FastBox.java, two rounds, 05:24 UTC
+steady	ik	fastscaleV400	screen-phone.png	400x889	n=184	med=10.0504	p10=9.7504	p90=12.6155	min=9.6569	max=18.8822	alloc=1450560	# columns-first prototype as it is in FastBox.java, two rounds, 05:24 UTC
+steady	ik	fastscaleV540	fjord-1080-base.jpg	540x675	n=303	med=5.8525	p10=5.5604	p90=9.7112	min=5.3809	max=15.7220	alloc=1488400	# columns-first prototype as it is in FastBox.java, two rounds, 05:24 UTC
+steady	ik	fastscaleV1000	fjord-1080-base.jpg	1000x1250	n=109	med=17.2615	p10=16.2864	p90=23.7201	min=16.0669	max=24.9362	alloc=5037760	# columns-first prototype as it is in FastBox.java, two rounds, 05:24 UTC
+steady	ik	fastscaleV400	fjord12-lossy.webp	400x300	n=82	med=23.4405	p10=22.1311	p90=27.1932	min=21.6814	max=39.9894	alloc=566560	# columns-first prototype as it is in FastBox.java, two rounds, 05:24 UTC
+steady	ik	fastscaleV400	screen-phone.png	400x889	n=169	med=10.4847	p10=9.8062	p90=17.5598	min=9.6737	max=20.8759	alloc=1450560	# columns-first prototype as it is in FastBox.java, two rounds, 05:24 UTC
+steady	ik	fastscaleV540	fjord-1080-base.jpg	540x675	n=237	med=8.6695	p10=5.9395	p90=11.5664	min=5.7600	max=16.2428	alloc=1488400	# columns-first prototype as it is in FastBox.java, two rounds, 05:24 UTC
+steady	ik	fastscaleV1000	fjord-1080-base.jpg	1000x1250	n=77	med=26.5904	p10=26.2892	p90=27.0472	min=16.2718	max=34.8909	alloc=5037760	# columns-first prototype as it is in FastBox.java, two rounds, 05:24 UTC

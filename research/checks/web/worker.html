@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"></head><body><script type="module">
+// Is it the reduction that stops the page, and does a worker help?
+const out = globalThis.__out = []; const log = s => out.push(s); const sleep = ms => new Promise(r => setTimeout(r, ms));
+async function watch(name, work, runs = 15) {
+  const walls = [], gaps = [];
+  for (let i = 0; i < runs; i++) {
+    let last = performance.now(), longest = 0, on = true; const ch = new MessageChannel();
+    ch.port1.onmessage = () => { const n = performance.now(); longest = Math.max(longest, n - last); last = n; if (on) ch.port2.postMessage(0); };
+    ch.port2.postMessage(0); await sleep(5); last = performance.now(); longest = 0;
+    const t = performance.now(); const r = await work(); const wall = performance.now() - t;
+    await sleep(0); on = false; walls.push(wall); gaps.push(longest); r?.close?.(); await sleep(30);
+  }
+  walls.sort((a, b) => a - b); gaps.sort((a, b) => a - b); const m = runs >> 1;
+  log(`${name} | wall ${walls[m].toFixed(1)} ms | page stands still ${gaps[m].toFixed(1)} ms (worst ${gaps.at(-1).toFixed(1)})`);
+}
+const code = `let c = new OffscreenCanvas(1, 1), x = c.getContext('2d', { willReadFrequently: true });
+onmessage = async e => { const { blob, w, h, pixels } = e.data;
+  const b = await createImageBitmap(blob, w ? { resizeWidth: w, resizeHeight: h, resizeQuality: 'high' } : {});
+  if (!pixels) return postMessage(b, [b]);
+  c.width = b.width; c.height = b.height; x.drawImage(b, 0, 0); b.close(); const d = x.getImageData(0, 0, c.width, c.height).data.buffer; postMessage(d, [d]); };`;
+const worker = new Worker(URL.createObjectURL(new Blob([code], { type: 'text/javascript' })));
+const ask = m => new Promise(r => { worker.onmessage = e => r(e.data); worker.postMessage(m); });
+const get = async n => (await fetch('/images/' + n)).blob();
+for (const [n, w, h] of [['fjord12-base.jpg', 400, 300], ['fjord12-base.jpg', 1080, 810], ['fjord12-lossy.webp', 400, 300], ['fjord12.avif', 400, 300]]) {
+  const blob = await get(n);
+  await watch(`${n}, full size, on the page`, () => createImageBitmap(blob));
+  for (const q of ['high', 'medium', 'low']) await watch(`${n} -> ${w}x${h}, ${q}, on the page`, () => createImageBitmap(blob, { resizeWidth: w, resizeHeight: h, resizeQuality: q }));
+  await watch(`${n} -> ${w}x${h}, high, in a worker, bitmap handed over`, () => ask({ blob, w, h }));
+  await watch(`${n} -> ${w}x${h}, high, in a worker, pixels handed over`, async () => { await ask({ blob, w, h, pixels: true }); });
+}
+globalThis.__done = true;
+</script></body></html>

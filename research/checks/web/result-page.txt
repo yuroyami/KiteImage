@@ -1,0 +1,27 @@
+createImageBitmap fjord12-base.jpg -> 400x300 | wall 93.9 ms | page stands still 14.9 ms
+createImageBitmap fjord12-base.jpg -> 1080x810 | wall 88.6 ms | page stands still 20.8 ms
+createImageBitmap fjord-1080-lossy.webp -> 1080x1350 | wall 37.0 ms | page stands still 0.5 ms
+createImageBitmap fjord-1080.avif -> 1080x1350 | wall 49.1 ms | page stands still 0.4 ms
+createImageBitmap fjord12.avif -> 400x300 | wall 184.7 ms | page stands still 14.1 ms
+createImageBitmap fjord-1080-d1.jxl -> 1080x1350 | wall 27.9 ms | page stands still 1.2 ms
+ImageBitmap -> pixels through a 2D canvas, 1080x1350 | wall 5.4 ms | page stands still 5.4 ms
+ImageBitmap -> pixels through VideoFrame.copyTo, 1080x1350 | wall 4.7 ms | page stands still 4.7 ms
+ImageBitmap -> texture (software GL here), 1080x1350 | wall 3.5 ms | page stands still 3.5 ms
+ImageDecoder pan-60f.gif: 60 frames, repeat Infinity, ready after 7.1 ms
+ImageDecoder pan-60f.gif: next frame | wall 1.4 ms | page stands still 0.1 ms
+ImageDecoder pan-60f.gif: jump to frame 50, then 10 | wall 0.2 ms | page stands still 0.1 ms
+ImageDecoder pan-60f.gif: next frame as pixels | wall 2.1 ms | page stands still 0.6 ms
+ImageDecoder pan-60f.webp: 60 frames, repeat Infinity, ready after 1.1 ms
+ImageDecoder pan-60f.webp: next frame | wall 4.0 ms | page stands still 0.1 ms
+ImageDecoder pan-60f.webp: jump to frame 50, then 10 | wall 0.3 ms | page stands still 0.1 ms
+ImageDecoder pan-60f.webp: next frame as pixels | wall 4.4 ms | page stands still 0.7 ms
+ImageDecoder pan-60f.avif: 60 frames, repeat Infinity, ready after 4.4 ms
+ImageDecoder pan-60f.avif: next frame | wall 1.8 ms | page stands still 0.1 ms
+ImageDecoder pan-60f.avif: jump to frame 50, then 10 | wall 0.2 ms | page stands still 0.1 ms
+ImageDecoder pan-60f.avif: next frame as pixels | wall 2.4 ms | page stands still 0.5 ms
+crossOriginIsolated false, cores 4, Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.112 Safari/537.36
+browser 159.0.8154.112
+
+real	0m8.175s
+user	0m0.459s
+sys	0m0.315s

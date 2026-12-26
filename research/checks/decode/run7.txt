@@ -1,0 +1,6 @@
+p3.png                   8x8 -> 8x8  ok; pixel (2,2) FFD75D1F, last row alpha FF
+half.jpg                 1080x1350 -> 135x169  IllegalArgumentException: Incomplete input: A partial image was generated.; pixel (2,2) FF5B7A75, last row alpha 00
+half.png                 108x135 -> 108x135  IllegalArgumentException: Incomplete input: A partial image was generated.; pixel (2,2) FF809390, last row alpha 00
+half.webp                1080x1350 -> 1080x1350  IllegalArgumentException: Incomplete input: A partial image was generated.; pixel (2,2) FF89AFA9, last row alpha 00
+flipped.png              108x135 -> 108x135  IllegalArgumentException: Error in input; pixel (2,2) FF809390, last row alpha 00
+normal.jpg               1080x1350 -> 135x169  ok; pixel (2,2) FF5B7A75, last row alpha FF

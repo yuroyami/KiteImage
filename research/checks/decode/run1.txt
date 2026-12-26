@@ -1,0 +1,60 @@
+== 1 nearest neighbour: 256x256, 1 px black/white columns -> 64x64
+   output 64x64 histogram {FFFFFFFF=4096}
+== 2 photo at 1/4 (written for comparison)
+   coil output 270x337
+== 3 Display P3 image
+   png has iCCP chunk: true
+   SUCCESS 3x1 BGRA_8888 PREMUL colorSpace=null isSampled=false source=MEMORY
+   stored P3 value FFFF0000  Coil FFFF0000  converted to sRGB FFFF0000
+   stored P3 value FF00FF00  Coil FF00FF00  converted to sRGB FF00FF00
+   stored P3 value FFC86432  Coil FFC86432  converted to sRGB FFD75D1F
+== 4 damaged files
+   half.jpg: SUCCESS 1080x1350 BGRA_8888 PREMUL colorSpace=null isSampled=false source=DISK; transparent pixels 57.5%, first fully empty row 574 of 1350, bottom-left pixel 00000000
+      second request: SUCCESS 1080x1350 BGRA_8888 PREMUL colorSpace=null isSampled=false source=MEMORY_CACHE
+   half.png: SUCCESS 108x135 BGRA_8888 PREMUL colorSpace=null isSampled=false source=DISK; transparent pixels 56.3%, first fully empty row 59 of 135, bottom-left pixel 00000000
+      second request: SUCCESS 108x135 BGRA_8888 PREMUL colorSpace=null isSampled=false source=MEMORY_CACHE
+   half.webp: SUCCESS 1080x1350 BGRA_8888 PREMUL colorSpace=null isSampled=false source=DISK; transparent pixels 65.1%, first fully empty row 471 of 1350, bottom-left pixel 00000000
+      second request: SUCCESS 1080x1350 BGRA_8888 PREMUL colorSpace=null isSampled=false source=MEMORY_CACHE
+   flipped.png: SUCCESS 108x135 BGRA_8888 PREMUL colorSpace=null isSampled=false source=DISK; transparent pixels 55.6%, first fully empty row 60 of 135, bottom-left pixel 00000000
+      second request: SUCCESS 108x135 BGRA_8888 PREMUL colorSpace=null isSampled=false source=MEMORY_CACHE
+   malformed.jpg: ERROR java.lang.IllegalArgumentException: Failed to Image::makeFromEncoded
+== 5 formats
+   animated.gif: SUCCESS 240x152 BGRA_8888 PREMUL colorSpace=null isSampled=false source=MEMORY
+   animated.webp: SUCCESS 400x400 BGRA_8888 PREMUL colorSpace=null isSampled=false source=MEMORY
+   anim.png: SUCCESS 64x48 BGRA_8888 PREMUL colorSpace=null isSampled=false source=MEMORY
+   16_bit.png: SUCCESS 600x600 BGRA_8888 PREMUL colorSpace=null isSampled=false source=MEMORY
+   kimono.avif: ERROR java.lang.IllegalArgumentException: Failed to Image::makeFromEncoded
+   anim.avif: ERROR java.lang.IllegalArgumentException: Failed to Image::makeFromEncoded
+   basic.heic: ERROR java.lang.IllegalArgumentException: Failed to Image::makeFromEncoded
+   static.heif: ERROR java.lang.IllegalArgumentException: Failed to Image::makeFromEncoded
+   baseline.jxl: ERROR java.lang.IllegalArgumentException: Failed to Image::makeFromEncoded
+   fmt.bmp: SUCCESS 64x48 BGRA_8888 PREMUL colorSpace=null isSampled=false source=MEMORY
+   fmt.ico: SUCCESS 48x36 BGRA_8888 PREMUL colorSpace=null isSampled=false source=MEMORY
+   fmt.tiff: ERROR java.lang.IllegalArgumentException: Failed to Image::makeFromEncoded
+   fmt.jp2: ERROR java.lang.IllegalArgumentException: Failed to Image::makeFromEncoded
+   fmt.ppm: ERROR java.lang.IllegalArgumentException: Failed to Image::makeFromEncoded
+   thin.png: SUCCESS 2000x1 BGRA_8888 PREMUL colorSpace=null isSampled=false source=MEMORY
+   thin.png (2000x1) fitted into 100x100: SUCCESS 100x0 BGRA_8888 PREMUL colorSpace=null isSampled=true source=MEMORY
+   exif 1-8 .jpg: 108x135/FF86A59F 108x135/FF86A59F 108x135/FF7B9C95 108x135/FF7C9D96 108x135/FF85A49E 108x135/FF85A49E 108x135/FF7E9F98 108x135/FF7FA099
+   exif 1-8 .png: 108x135/FF52716B 108x135/FF7A8F8C 108x135/FF3A4644 108x135/FF1E2223 108x86/FF364946 108x86/FF4C5C59 108x86/FF3B4142 108x86/FF19201E
+== 6 SVG
+   plain rect: painted 10000 of 10000 pixels, centre FFFF0000
+   inline style: painted 10000 of 10000 pixels, centre FFFF0000
+   <style> class: painted 10000 of 10000 pixels, centre FF000000
+   <text>: painted 0 of 10000 pixels, centre 00000000
+   <image> data URI: painted 0 of 10000 pixels, centre 00000000
+   <symbol>+<use>: painted 0 of 10000 pixels, centre 00000000
+   <defs>+<use>: painted 10000 of 10000 pixels, centre FFFF0000
+   gradient: painted 10000 of 10000 pixels, centre FFFF0000
+== 7 Image.draw and toBitmap
+   10x10 image drawn after translate(10,10) scale(2): painted x 0..9, y 0..9 (expected 10..29)
+   toBitmap(20, 20) of a 10x10 image: 100 of 400 pixels painted
+== 8 decodes in flight (each decoder sleeps 150 ms, 200 requests)
+   highest number at once: 64
+== 9 native memory: 12 MP JPEG to 200x200
+   rot1.jpg: SUCCESS 200x150 BGRA_8888 PREMUL colorSpace=null isSampled=true source=MEMORY
+      peak above the start 46.5 MB; Skia raster cache 0.0 MB before, 45.8 MB after the result was returned
+      raster cache after one more small request 0.3 MB (limit 32.0 MB)
+   rot6.jpg: SUCCESS 150x200 BGRA_8888 PREMUL colorSpace=null isSampled=true source=MEMORY
+      peak above the start 137.9 MB; Skia raster cache 0.0 MB before, 45.8 MB after the result was returned
+      raster cache after one more small request 0.3 MB (limit 32.0 MB)

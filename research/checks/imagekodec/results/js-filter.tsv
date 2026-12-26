@@ -1,0 +1,4 @@
+# The area filter on Kotlin/JS in Node 22 (harness/web/fastbox-bench.mjs), copied from the console output of the run at 06:28 UTC. Milliseconds.
+jsfilter	screen-phone.png	400x889	decode=98.2	decodeAndFilter=1088.3	prototypeFilter=14.6	samePixels=true
+jsfilter	fjord-1080.png	400x500	decode=119.7	decodeAndFilter=577.4	prototypeFilter=8.3	samePixels=true
+jsfilter	fjord12-lossy.webp	400x300	decode=1145.2	decodeAndFilter=2940.8	prototypeFilter=29.7	samePixels=true

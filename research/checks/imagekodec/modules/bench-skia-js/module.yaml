@@ -1,0 +1,17 @@
+# Skia in the browser: the pixel hand-off and Skia's own decoder. Only in this working copy.
+product: js/app
+
+repositories:
+  - https://maven-central.storage-download.googleapis.com/maven2
+
+dependencies:
+  - org.jetbrains.skiko:skiko:0.156.1
+  - org.jetbrains.kotlinx:kotlinx-coroutines-core:1.10.2
+
+settings:
+  kotlin:
+    version: 2.5.0
+  jvm:
+    jdk:
+      version: 25
+    release: 25

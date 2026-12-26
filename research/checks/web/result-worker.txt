@@ -1,0 +1,29 @@
+fjord12-base.jpg, full size, on the page | wall 72.7 ms | page stands still 1.1 ms (worst 13.8)
+fjord12-base.jpg -> 400x300, high, on the page | wall 86.0 ms | page stands still 13.8 ms (worst 27.0)
+fjord12-base.jpg -> 400x300, medium, on the page | wall 77.0 ms | page stands still 13.0 ms (worst 16.3)
+fjord12-base.jpg -> 400x300, low, on the page | wall 68.6 ms | page stands still 3.0 ms (worst 4.3)
+fjord12-base.jpg -> 400x300, high, in a worker, bitmap handed over | wall 78.0 ms | page stands still 0.3 ms (worst 0.8)
+fjord12-base.jpg -> 400x300, high, in a worker, pixels handed over | wall 82.6 ms | page stands still 0.6 ms (worst 3.1)
+fjord12-base.jpg, full size, on the page | wall 74.5 ms | page stands still 0.9 ms (worst 1.4)
+fjord12-base.jpg -> 1080x810, high, on the page | wall 89.5 ms | page stands still 21.8 ms (worst 31.4)
+fjord12-base.jpg -> 1080x810, medium, on the page | wall 93.5 ms | page stands still 22.2 ms (worst 29.9)
+fjord12-base.jpg -> 1080x810, low, on the page | wall 78.9 ms | page stands still 7.6 ms (worst 9.7)
+fjord12-base.jpg -> 1080x810, high, in a worker, bitmap handed over | wall 91.8 ms | page stands still 0.3 ms (worst 2.1)
+fjord12-base.jpg -> 1080x810, high, in a worker, pixels handed over | wall 96.1 ms | page stands still 0.4 ms (worst 11.3)
+fjord12-lossy.webp, full size, on the page | wall 168.0 ms | page stands still 1.5 ms (worst 39.1)
+fjord12-lossy.webp -> 400x300, high, on the page | wall 197.5 ms | page stands still 15.6 ms (worst 19.6)
+fjord12-lossy.webp -> 400x300, medium, on the page | wall 190.5 ms | page stands still 13.9 ms (worst 16.7)
+fjord12-lossy.webp -> 400x300, low, on the page | wall 156.5 ms | page stands still 3.1 ms (worst 5.7)
+fjord12-lossy.webp -> 400x300, high, in a worker, bitmap handed over | wall 174.8 ms | page stands still 1.2 ms (worst 3.8)
+fjord12-lossy.webp -> 400x300, high, in a worker, pixels handed over | wall 190.8 ms | page stands still 1.9 ms (worst 3.4)
+fjord12.avif, full size, on the page | wall 171.7 ms | page stands still 0.5 ms (worst 46.8)
+fjord12.avif -> 400x300, high, on the page | wall 192.2 ms | page stands still 17.3 ms (worst 26.1)
+fjord12.avif -> 400x300, medium, on the page | wall 201.6 ms | page stands still 17.0 ms (worst 19.2)
+fjord12.avif -> 400x300, low, on the page | wall 178.5 ms | page stands still 4.0 ms (worst 7.9)
+fjord12.avif -> 400x300, high, in a worker, bitmap handed over | wall 194.0 ms | page stands still 0.4 ms (worst 6.1)
+fjord12.avif -> 400x300, high, in a worker, pixels handed over | wall 193.7 ms | page stands still 0.9 ms (worst 4.6)
+browser 159.0.8154.112
+
+real	1m1.705s
+user	0m0.725s
+sys	0m0.766s

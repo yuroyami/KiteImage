@@ -1,0 +1,19 @@
+== A real DecodeUtils, Size(1080, Undefined), maxBitmapSize 4096x4096, INEXACT
+   4032x3024 FILL: dst=1080,-2147483648 inSampleSize=1 decoded 4032x3024 = 46.5 MB, final about 1080x810 = 3.3 MB
+   4032x3024 FIT: dst=1080,2147483647 inSampleSize=2 decoded 2016x1512 = 11.6 MB, final about 1080x810 = 3.3 MB
+   8064x6048 FILL: dst=1080,-2147483648 inSampleSize=1 decoded 8064x6048 = 186.0 MB, final about 1080x810 = 3.3 MB
+   8064x6048 FIT: dst=1080,2147483647 inSampleSize=4 decoded 2016x1512 = 11.6 MB, final about 1080x810 = 3.3 MB
+   9052x4965 FILL: dst=1080,-2147483648 inSampleSize=1 decoded 9052x4965 = 171.4 MB, final about 1080x592 = 2.4 MB
+   9052x4965 FIT: dst=1080,2147483647 inSampleSize=8 decoded 1131x620 = 2.7 MB, final about 1080x592 = 2.4 MB
+   3024x4032 FILL: dst=1080,-2147483648 inSampleSize=1 decoded 3024x4032 = 46.5 MB, final about 1080x1440 = 5.9 MB
+   3024x4032 FIT: dst=1080,2147483647 inSampleSize=2 decoded 1512x2016 = 11.6 MB, final about 1080x1440 = 5.9 MB
+== B real FrameDelayRewritingSource: zero delay marker at each offset
+   offsets where a delay of 0 was left unchanged: [8189, 8190, 8191]
+== C orientation and CMYK off Android
+   o6.jpg: java.lang.NoClassDefFoundError: android/os/Build$VERSION
+   o6.webp: java.lang.NoClassDefFoundError: android/os/Build$VERSION
+   cmyk.jpg: java.lang.NoClassDefFoundError: android/os/Build$VERSION
+== C orientation and CMYK off Android
+   o6.jpg: 48x64 pixel FFE2E2E2
+   o6.webp: 48x64 pixel FFE2E2E2
+   cmyk.jpg: 32x32 pixel FFFF0000
