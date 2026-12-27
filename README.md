@@ -1,63 +1,34 @@
 # KiteImage
 
-An image loader for Compose Multiplatform. One call shows a picture from the network, a file or a resource. It works the
-same on Android, iOS, macOS, the desktop and the web.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="art/readme/hero-dark.svg">
+    <img src="art/readme/hero-light.svg" width="960" alt="KiteImage, an image loader for Compose Multiplatform. Five pictures in different formats load one after the other, and the GIF plays.">
+  </picture>
+</p>
+
+An image loader for Compose Multiplatform. It shows a picture from the network, a file or a resource with one call. [ImageKodec](https://github.com/yuroyami/ImageKodec) powers it, so formats that a system cannot read work too, and animations play.
 
 <sub>AI tools write much of the code, tests and documentation in this project, under the
 direction and review of its author.</sub>
 
-[![Kotlin](https://img.shields.io/badge/Kotlin-2.5.0-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org)
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+## Install
 
-![The sample app with a grid of photos](docs/images/sample.webp)
+```kotlin
+implementation("io.github.yuroyami:kiteimage:0.2.0")
+```
+
+You need Kotlin 2.5.0 or later in Gradle, or Kotlin Toolchain 0.15.0 or later. Android needs API 24 or later.
+
+## Show a picture
 
 ```kotlin
 KiteImage("https://example.com/cat.jpg", contentDescription = "My cat")
 ```
 
-That is all. There is no setup, no HTTP library to add and no context to pass.
+There is no setup and no HTTP library to add.
 
-## Installation
-
-In Gradle:
-
-```kotlin
-commonMain.dependencies {
-    implementation("io.github.yuroyami:kiteimage:0.2.0")
-}
-```
-
-In the Kotlin Toolchain:
-
-```yaml
-dependencies:
-  - io.github.yuroyami:kiteimage:0.2.0
-```
-
-You need Kotlin 2.5.0 or later in Gradle, or Kotlin Toolchain 0.15.0 or later. KiteImage is published as a Kotlin Archive
-(KAR), and older versions cannot read that format. Android needs API 24 or later.
-
-Version 0.1.0 of `kiteimage` and `kiteimage-compose` is not this library. It is an old version of the image codec that is
-now called [ImageKodec](https://github.com/yuroyami/ImageKodec).
-
-## State
-
-This is an early version, and its API can still change. It is tested on the JVM, on macOS, in a browser (Wasm) and on an
-Android 15 phone. The iOS and JS parts compile, but no test has run on them yet.
-
-## What it does
-
-- **It decodes at the size that you show.** A photo of 12 megapixels in a small avatar takes the memory of a small avatar.
-- **It reads more formats.** JPEG, PNG, WebP, GIF, BMP, TIFF, JPEG 2000 and AVIF work on every platform. HEIC needs one more module.
-- **Animations play everywhere.** GIF, WebP and PNG animations can stop, seek, repeat and change their speed.
-- **Pictures appear at once.** A picture in memory is there in the first frame. A stored picture is shown while the loader asks the server for a newer one.
-- **It follows the HTTP rules.** `Cache-Control`, `ETag` and `Vary` work without extra setup. Two views that need one address share one download.
-- **It says why.** Each result has a trace: where the picture came from, which decoder read it, and why it was not in memory.
-- **You can test it.** `FakeImageLoader` gives fixed pictures to your UI tests.
-
-## Examples
-
-Placeholders, shapes and an alternative picture:
+A round avatar, with a blurred preview while it loads:
 
 ```kotlin
 KiteImage(
@@ -66,12 +37,11 @@ KiteImage(
     modifier = Modifier.size(48.dp),
     contentScale = ContentScale.Crop,
     placeholder = Placeholder.ThumbHash(user.avatarHash),
-    alternative = Res.drawable.nobody, // needs kiteimage-compose-resources
     look = Look { shape = CircleShape },
 )
 ```
 
-Your own content for each phase:
+A button to try again when it fails:
 
 ```kotlin
 KiteImage(url, contentDescription = null) { phase ->
@@ -79,14 +49,33 @@ KiteImage(url, contentDescription = null) { phase ->
 }
 ```
 
-Without any UI:
+## What it does
 
-```kotlin
-val result = ImageLoader.default.execute(ImageRequest(url) { size(256, 256) })
-println(result.trace) // origin, steps and times
-```
+- **Many formats:** JPEG, PNG, WebP, GIF, BMP, TIFF, JPEG 2000 and AVIF work on every platform. HEIC needs one more module.
+- **Animations:** GIF, WebP and PNG animations play, and they can stop, seek, repeat and change their speed.
+- **Small in memory:** a photo of 12 megapixels in a small avatar takes the memory of a small avatar.
+- **Caching:** it keeps pictures in memory and on disk, and follows the HTTP rules of the server.
+- **Clear answers:** each result says where the picture came from and what went wrong.
 
-## Modules
+## Guides
+
+- [Compose](docs/guide/compose.md): sizes, placeholders, animations, lists
+- [Caching](docs/guide/caching.md): memory, disk and freshness
+- [Loader](docs/guide/loader.md): settings, headers, errors, and loading without any UI
+- [Testing](docs/guide/testing.md): fixed pictures in UI tests
+
+To see it run on your computer, clone the repository and start the sample: `./kotlin run -m sample`.
+
+## State
+
+This is an early version, and its API can still change. It is tested on the JVM, on macOS, in a browser (Wasm) and on an
+Android 15 phone. The iOS and JS parts compile, but no test has run on them yet.
+
+Version 0.1.0 of `kiteimage` is a different library, the image codec that is now called
+[ImageKodec](https://github.com/yuroyami/ImageKodec).
+
+<details>
+<summary><b>All modules</b></summary>
 
 | Module | Contents |
 |---|---|
@@ -99,18 +88,9 @@ println(result.trace) // origin, steps and times
 | `kiteimage-ktor` | Loads through your own Ktor client |
 | `kiteimage-test` | `FakeImageLoader` for tests |
 
-Every module except `kiteimage-core` and `kiteimage` connects itself. Add it, and it works. Only `kiteimage-ktor` needs a
-line of code, because it needs your client.
+`kiteimage-ktor` needs one line of code, because it needs your client. The other extra modules work as soon as you add them.
 
-## Documentation
-
-- [Compose](docs/guide/compose.md): sizes, placeholders, animations, lists
-- [Caching](docs/guide/caching.md): memory, disk, freshness and signed addresses
-- [Loader](docs/guide/loader.md): settings, your own types, headers, errors, servers
-- [Testing](docs/guide/testing.md): fixed pictures in UI tests
-
-The desktop app in [`sample`](sample) shows most of it: `./kotlin run -m sample`.
-The Android app in [`sample-android`](sample-android) also has a screen that checks every format on the phone: `./kotlin run -m sample-android -d <serial>`.
+</details>
 
 ## License
 
