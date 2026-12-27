@@ -11,6 +11,7 @@ modules:
   - kiteimage-ktor
   - kiteimage-test
   - sample
+  - sample-android
 
 # build-plugins/kar-publish is an exact copy of that folder in https://github.com/yuroyami/kar-publish (v0.1.0).
 plugins:

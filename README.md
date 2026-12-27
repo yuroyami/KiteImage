@@ -22,7 +22,7 @@ That is all. There is no setup, no HTTP library to add and no context to pass.
 The library works, but it is not published to Maven Central yet. You can try it from source, see
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
-It is tested on the JVM and on macOS. The Android, iOS and web parts compile, but nobody has measured them on a device yet.
+It is tested on the JVM, on macOS, in a browser (Wasm) and on an Android 15 phone. The iOS and JS parts compile, but no test has run on them yet.
 
 The artifact `io.github.yuroyami:kiteimage` 0.1.0 on Maven Central is not this library. It is an old version of the image
 codec that is now called [ImageKodec](https://github.com/yuroyami/ImageKodec). The first version of this library will be
@@ -93,6 +93,7 @@ line of code, because it needs your client.
 - [Testing](docs/guide/testing.md): fixed pictures in UI tests
 
 The desktop app in [`sample`](sample) shows most of it: `./kotlin run -m sample`.
+The Android app in [`sample-android`](sample-android) also has a screen that checks every format on the phone: `./kotlin run -m sample-android -d <serial>`.
 
 ## License
 
