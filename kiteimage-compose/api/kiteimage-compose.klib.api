@@ -1,0 +1,233 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, js, macosArm64, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <io.github.yuroyami:kiteimage-compose>
+abstract interface io.github.yuroyami.kiteimage.compose/ImageTransition { // io.github.yuroyami.kiteimage.compose/ImageTransition|null[0]
+    open val duration // io.github.yuroyami.kiteimage.compose/ImageTransition.duration|{}duration[0]
+        open fun <get-duration>(): kotlin.time/Duration // io.github.yuroyami.kiteimage.compose/ImageTransition.duration.<get-duration>|<get-duration>(){}[0]
+    open val easing // io.github.yuroyami.kiteimage.compose/ImageTransition.easing|{}easing[0]
+        open fun <get-easing>(): androidx.compose.animation.core/Easing // io.github.yuroyami.kiteimage.compose/ImageTransition.easing.<get-easing>|<get-easing>(){}[0]
+
+    abstract fun (androidx.compose.ui.graphics.drawscope/DrawScope).draw(kotlin/Float, io.github.yuroyami.kiteimage.compose/TransitionLayer, io.github.yuroyami.kiteimage.compose/TransitionLayer) // io.github.yuroyami.kiteimage.compose/ImageTransition.draw|draw@androidx.compose.ui.graphics.drawscope.DrawScope(kotlin.Float;io.github.yuroyami.kiteimage.compose.TransitionLayer;io.github.yuroyami.kiteimage.compose.TransitionLayer){}[0]
+
+    final object Companion { // io.github.yuroyami.kiteimage.compose/ImageTransition.Companion|null[0]
+        final val None // io.github.yuroyami.kiteimage.compose/ImageTransition.Companion.None|{}None[0]
+            final fun <get-None>(): io.github.yuroyami.kiteimage.compose/ImageTransition // io.github.yuroyami.kiteimage.compose/ImageTransition.Companion.None.<get-None>|<get-None>(){}[0]
+
+        final fun Crossfade(kotlin.time/Duration = ..., androidx.compose.animation.core/Easing = ...): io.github.yuroyami.kiteimage.compose/ImageTransition // io.github.yuroyami.kiteimage.compose/ImageTransition.Companion.Crossfade|Crossfade(kotlin.time.Duration;androidx.compose.animation.core.Easing){}[0]
+    }
+}
+
+abstract interface io.github.yuroyami.kiteimage.compose/Placeholder { // io.github.yuroyami.kiteimage.compose/Placeholder|null[0]
+    open val aspectRatio // io.github.yuroyami.kiteimage.compose/Placeholder.aspectRatio|{}aspectRatio[0]
+        open fun <get-aspectRatio>(): kotlin/Float? // io.github.yuroyami.kiteimage.compose/Placeholder.aspectRatio.<get-aspectRatio>|<get-aspectRatio>(){}[0]
+    open val isMoving // io.github.yuroyami.kiteimage.compose/Placeholder.isMoving|{}isMoving[0]
+        open fun <get-isMoving>(): kotlin/Boolean // io.github.yuroyami.kiteimage.compose/Placeholder.isMoving.<get-isMoving>|<get-isMoving>(){}[0]
+
+    abstract fun (androidx.compose.ui.graphics.drawscope/DrawScope).draw(kotlin/Float, kotlin.time/Duration) // io.github.yuroyami.kiteimage.compose/Placeholder.draw|draw@androidx.compose.ui.graphics.drawscope.DrawScope(kotlin.Float;kotlin.time.Duration){}[0]
+
+    final object Companion { // io.github.yuroyami.kiteimage.compose/Placeholder.Companion|null[0]
+        final val None // io.github.yuroyami.kiteimage.compose/Placeholder.Companion.None|{}None[0]
+            final fun <get-None>(): io.github.yuroyami.kiteimage.compose/Placeholder // io.github.yuroyami.kiteimage.compose/Placeholder.Companion.None.<get-None>|<get-None>(){}[0]
+        final val Shimmer // io.github.yuroyami.kiteimage.compose/Placeholder.Companion.Shimmer|{}Shimmer[0]
+            final fun <get-Shimmer>(): io.github.yuroyami.kiteimage.compose/Placeholder // io.github.yuroyami.kiteimage.compose/Placeholder.Companion.Shimmer.<get-Shimmer>|<get-Shimmer>(){}[0]
+
+        final fun BlurHash(kotlin/String, kotlin/Float? = ...): io.github.yuroyami.kiteimage.compose/Placeholder // io.github.yuroyami.kiteimage.compose/Placeholder.Companion.BlurHash|BlurHash(kotlin.String;kotlin.Float?){}[0]
+        final fun Color(androidx.compose.ui.graphics/Color): io.github.yuroyami.kiteimage.compose/Placeholder // io.github.yuroyami.kiteimage.compose/Placeholder.Companion.Color|Color(androidx.compose.ui.graphics.Color){}[0]
+        final fun Painter(androidx.compose.ui.graphics.painter/Painter): io.github.yuroyami.kiteimage.compose/Placeholder // io.github.yuroyami.kiteimage.compose/Placeholder.Companion.Painter|Painter(androidx.compose.ui.graphics.painter.Painter){}[0]
+        final fun Shimmer(androidx.compose.ui.graphics/Color, androidx.compose.ui.graphics/Color): io.github.yuroyami.kiteimage.compose/Placeholder // io.github.yuroyami.kiteimage.compose/Placeholder.Companion.Shimmer|Shimmer(androidx.compose.ui.graphics.Color;androidx.compose.ui.graphics.Color){}[0]
+        final fun ThumbHash(kotlin/ByteArray): io.github.yuroyami.kiteimage.compose/Placeholder // io.github.yuroyami.kiteimage.compose/Placeholder.Companion.ThumbHash|ThumbHash(kotlin.ByteArray){}[0]
+    }
+}
+
+abstract interface io.github.yuroyami.kiteimage.compose/TransitionLayer { // io.github.yuroyami.kiteimage.compose/TransitionLayer|null[0]
+    abstract val isOpaque // io.github.yuroyami.kiteimage.compose/TransitionLayer.isOpaque|{}isOpaque[0]
+        abstract fun <get-isOpaque>(): kotlin/Boolean // io.github.yuroyami.kiteimage.compose/TransitionLayer.isOpaque.<get-isOpaque>|<get-isOpaque>(){}[0]
+
+    abstract fun (androidx.compose.ui.graphics.drawscope/DrawScope).draw(kotlin/Float = ...) // io.github.yuroyami.kiteimage.compose/TransitionLayer.draw|draw@androidx.compose.ui.graphics.drawscope.DrawScope(kotlin.Float){}[0]
+}
+
+sealed interface io.github.yuroyami.kiteimage.compose/ImagePhase { // io.github.yuroyami.kiteimage.compose/ImagePhase|null[0]
+    final class Failed : io.github.yuroyami.kiteimage.compose/ImagePhase { // io.github.yuroyami.kiteimage.compose/ImagePhase.Failed|null[0]
+        constructor <init>(io.github.yuroyami.kiteimage/ImageError, kotlin/Function0<kotlin/Unit>) // io.github.yuroyami.kiteimage.compose/ImagePhase.Failed.<init>|<init>(io.github.yuroyami.kiteimage.ImageError;kotlin.Function0<kotlin.Unit>){}[0]
+
+        final val error // io.github.yuroyami.kiteimage.compose/ImagePhase.Failed.error|{}error[0]
+            final fun <get-error>(): io.github.yuroyami.kiteimage/ImageError // io.github.yuroyami.kiteimage.compose/ImagePhase.Failed.error.<get-error>|<get-error>(){}[0]
+        final val retry // io.github.yuroyami.kiteimage.compose/ImagePhase.Failed.retry|{}retry[0]
+            final fun <get-retry>(): kotlin/Function0<kotlin/Unit> // io.github.yuroyami.kiteimage.compose/ImagePhase.Failed.retry.<get-retry>|<get-retry>(){}[0]
+    }
+
+    final class Loading : io.github.yuroyami.kiteimage.compose/ImagePhase { // io.github.yuroyami.kiteimage.compose/ImagePhase.Loading|null[0]
+        final var preview // io.github.yuroyami.kiteimage.compose/ImagePhase.Loading.preview|{}preview[0]
+            final fun <get-preview>(): io.github.yuroyami.kiteimage/LoadedImage? // io.github.yuroyami.kiteimage.compose/ImagePhase.Loading.preview.<get-preview>|<get-preview>(){}[0]
+        final var progress // io.github.yuroyami.kiteimage.compose/ImagePhase.Loading.progress|{}progress[0]
+            final fun <get-progress>(): kotlin/Float? // io.github.yuroyami.kiteimage.compose/ImagePhase.Loading.progress.<get-progress>|<get-progress>(){}[0]
+    }
+
+    final class Showing : io.github.yuroyami.kiteimage.compose/ImagePhase { // io.github.yuroyami.kiteimage.compose/ImagePhase.Showing|null[0]
+        constructor <init>(io.github.yuroyami.kiteimage/LoadedImage) // io.github.yuroyami.kiteimage.compose/ImagePhase.Showing.<init>|<init>(io.github.yuroyami.kiteimage.LoadedImage){}[0]
+
+        final val image // io.github.yuroyami.kiteimage.compose/ImagePhase.Showing.image|{}image[0]
+            final fun <get-image>(): io.github.yuroyami.kiteimage/LoadedImage // io.github.yuroyami.kiteimage.compose/ImagePhase.Showing.image.<get-image>|<get-image>(){}[0]
+    }
+
+    final object Waiting : io.github.yuroyami.kiteimage.compose/ImagePhase { // io.github.yuroyami.kiteimage.compose/ImagePhase.Waiting|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage.compose/ImagePhase.Waiting.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage.compose/ImagePhase.Waiting.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // io.github.yuroyami.kiteimage.compose/ImagePhase.Waiting.toString|toString(){}[0]
+    }
+}
+
+final class io.github.yuroyami.kiteimage.compose/BitmapPicture : io.github.yuroyami.kiteimage/RasterImage { // io.github.yuroyami.kiteimage.compose/BitmapPicture|null[0]
+    constructor <init>(io.github.yuroyami.kiteimage/ImageInfo, androidx.compose.ui.graphics/ImageBitmap) // io.github.yuroyami.kiteimage.compose/BitmapPicture.<init>|<init>(io.github.yuroyami.kiteimage.ImageInfo;androidx.compose.ui.graphics.ImageBitmap){}[0]
+
+    final val bitmap // io.github.yuroyami.kiteimage.compose/BitmapPicture.bitmap|{}bitmap[0]
+        final fun <get-bitmap>(): androidx.compose.ui.graphics/ImageBitmap // io.github.yuroyami.kiteimage.compose/BitmapPicture.bitmap.<get-bitmap>|<get-bitmap>(){}[0]
+    final val byteSize // io.github.yuroyami.kiteimage.compose/BitmapPicture.byteSize|{}byteSize[0]
+        final fun <get-byteSize>(): kotlin/Long // io.github.yuroyami.kiteimage.compose/BitmapPicture.byteSize.<get-byteSize>|<get-byteSize>(){}[0]
+    final val height // io.github.yuroyami.kiteimage.compose/BitmapPicture.height|{}height[0]
+        final fun <get-height>(): kotlin/Int // io.github.yuroyami.kiteimage.compose/BitmapPicture.height.<get-height>|<get-height>(){}[0]
+    final val info // io.github.yuroyami.kiteimage.compose/BitmapPicture.info|{}info[0]
+        final fun <get-info>(): io.github.yuroyami.kiteimage/ImageInfo // io.github.yuroyami.kiteimage.compose/BitmapPicture.info.<get-info>|<get-info>(){}[0]
+    final val width // io.github.yuroyami.kiteimage.compose/BitmapPicture.width|{}width[0]
+        final fun <get-width>(): kotlin/Int // io.github.yuroyami.kiteimage.compose/BitmapPicture.width.<get-width>|<get-width>(){}[0]
+
+    final suspend fun toPixels(): io.github.yuroyami.kitecanvas.pixels/PixelBuffer // io.github.yuroyami.kiteimage.compose/BitmapPicture.toPixels|toPixels(){}[0]
+}
+
+final class io.github.yuroyami.kiteimage.compose/FocalPoint { // io.github.yuroyami.kiteimage.compose/FocalPoint|null[0]
+    constructor <init>(kotlin/Float, kotlin/Float) // io.github.yuroyami.kiteimage.compose/FocalPoint.<init>|<init>(kotlin.Float;kotlin.Float){}[0]
+
+    final val x // io.github.yuroyami.kiteimage.compose/FocalPoint.x|{}x[0]
+        final fun <get-x>(): kotlin/Float // io.github.yuroyami.kiteimage.compose/FocalPoint.x.<get-x>|<get-x>(){}[0]
+    final val y // io.github.yuroyami.kiteimage.compose/FocalPoint.y|{}y[0]
+        final fun <get-y>(): kotlin/Float // io.github.yuroyami.kiteimage.compose/FocalPoint.y.<get-y>|<get-y>(){}[0]
+
+    final fun component1(): kotlin/Float // io.github.yuroyami.kiteimage.compose/FocalPoint.component1|component1(){}[0]
+    final fun component2(): kotlin/Float // io.github.yuroyami.kiteimage.compose/FocalPoint.component2|component2(){}[0]
+    final fun copy(kotlin/Float = ..., kotlin/Float = ...): io.github.yuroyami.kiteimage.compose/FocalPoint // io.github.yuroyami.kiteimage.compose/FocalPoint.copy|copy(kotlin.Float;kotlin.Float){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage.compose/FocalPoint.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage.compose/FocalPoint.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.github.yuroyami.kiteimage.compose/FocalPoint.toString|toString(){}[0]
+
+    final object Companion { // io.github.yuroyami.kiteimage.compose/FocalPoint.Companion|null[0]
+        final val Center // io.github.yuroyami.kiteimage.compose/FocalPoint.Companion.Center|{}Center[0]
+            final fun <get-Center>(): io.github.yuroyami.kiteimage.compose/FocalPoint // io.github.yuroyami.kiteimage.compose/FocalPoint.Companion.Center.<get-Center>|<get-Center>(){}[0]
+    }
+}
+
+final class io.github.yuroyami.kiteimage.compose/ImageDefaults { // io.github.yuroyami.kiteimage.compose/ImageDefaults|null[0]
+    constructor <init>(io.github.yuroyami.kiteimage.compose/Placeholder = ..., io.github.yuroyami.kiteimage.compose/Placeholder? = ..., io.github.yuroyami.kiteimage.compose/Look = ..., io.github.yuroyami.kiteimage.compose/ImageTransition = ...) // io.github.yuroyami.kiteimage.compose/ImageDefaults.<init>|<init>(io.github.yuroyami.kiteimage.compose.Placeholder;io.github.yuroyami.kiteimage.compose.Placeholder?;io.github.yuroyami.kiteimage.compose.Look;io.github.yuroyami.kiteimage.compose.ImageTransition){}[0]
+
+    final val error // io.github.yuroyami.kiteimage.compose/ImageDefaults.error|{}error[0]
+        final fun <get-error>(): io.github.yuroyami.kiteimage.compose/Placeholder? // io.github.yuroyami.kiteimage.compose/ImageDefaults.error.<get-error>|<get-error>(){}[0]
+    final val look // io.github.yuroyami.kiteimage.compose/ImageDefaults.look|{}look[0]
+        final fun <get-look>(): io.github.yuroyami.kiteimage.compose/Look // io.github.yuroyami.kiteimage.compose/ImageDefaults.look.<get-look>|<get-look>(){}[0]
+    final val placeholder // io.github.yuroyami.kiteimage.compose/ImageDefaults.placeholder|{}placeholder[0]
+        final fun <get-placeholder>(): io.github.yuroyami.kiteimage.compose/Placeholder // io.github.yuroyami.kiteimage.compose/ImageDefaults.placeholder.<get-placeholder>|<get-placeholder>(){}[0]
+    final val transition // io.github.yuroyami.kiteimage.compose/ImageDefaults.transition|{}transition[0]
+        final fun <get-transition>(): io.github.yuroyami.kiteimage.compose/ImageTransition // io.github.yuroyami.kiteimage.compose/ImageDefaults.transition.<get-transition>|<get-transition>(){}[0]
+}
+
+final class io.github.yuroyami.kiteimage.compose/ImageState { // io.github.yuroyami.kiteimage.compose/ImageState|null[0]
+    final var image // io.github.yuroyami.kiteimage.compose/ImageState.image|{}image[0]
+        final fun <get-image>(): io.github.yuroyami.kiteimage/LoadedImage? // io.github.yuroyami.kiteimage.compose/ImageState.image.<get-image>|<get-image>(){}[0]
+    final var phase // io.github.yuroyami.kiteimage.compose/ImageState.phase|{}phase[0]
+        final fun <get-phase>(): io.github.yuroyami.kiteimage.compose/ImagePhase // io.github.yuroyami.kiteimage.compose/ImageState.phase.<get-phase>|<get-phase>(){}[0]
+    final var trace // io.github.yuroyami.kiteimage.compose/ImageState.trace|{}trace[0]
+        final fun <get-trace>(): io.github.yuroyami.kiteimage/Trace? // io.github.yuroyami.kiteimage.compose/ImageState.trace.<get-trace>|<get-trace>(){}[0]
+
+    final fun reload() // io.github.yuroyami.kiteimage.compose/ImageState.reload|reload(){}[0]
+}
+
+final class io.github.yuroyami.kiteimage.compose/Look { // io.github.yuroyami.kiteimage.compose/Look|null[0]
+    final fun copy(kotlin/Function1<io.github.yuroyami.kiteimage.compose/LookBuilder, kotlin/Unit>): io.github.yuroyami.kiteimage.compose/Look // io.github.yuroyami.kiteimage.compose/Look.copy|copy(kotlin.Function1<io.github.yuroyami.kiteimage.compose.LookBuilder,kotlin.Unit>){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage.compose/Look.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage.compose/Look.hashCode|hashCode(){}[0]
+
+    final object Companion { // io.github.yuroyami.kiteimage.compose/Look.Companion|null[0]
+        final val None // io.github.yuroyami.kiteimage.compose/Look.Companion.None|{}None[0]
+            final fun <get-None>(): io.github.yuroyami.kiteimage.compose/Look // io.github.yuroyami.kiteimage.compose/Look.Companion.None.<get-None>|<get-None>(){}[0]
+    }
+}
+
+final class io.github.yuroyami.kiteimage.compose/LookBuilder { // io.github.yuroyami.kiteimage.compose/LookBuilder|null[0]
+    final var blur // io.github.yuroyami.kiteimage.compose/LookBuilder.blur|{}blur[0]
+        final fun <get-blur>(): androidx.compose.ui.unit/Dp // io.github.yuroyami.kiteimage.compose/LookBuilder.blur.<get-blur>|<get-blur>(){}[0]
+        final fun <set-blur>(androidx.compose.ui.unit/Dp) // io.github.yuroyami.kiteimage.compose/LookBuilder.blur.<set-blur>|<set-blur>(androidx.compose.ui.unit.Dp){}[0]
+    final var colorFilter // io.github.yuroyami.kiteimage.compose/LookBuilder.colorFilter|{}colorFilter[0]
+        final fun <get-colorFilter>(): androidx.compose.ui.graphics/ColorFilter? // io.github.yuroyami.kiteimage.compose/LookBuilder.colorFilter.<get-colorFilter>|<get-colorFilter>(){}[0]
+        final fun <set-colorFilter>(androidx.compose.ui.graphics/ColorFilter?) // io.github.yuroyami.kiteimage.compose/LookBuilder.colorFilter.<set-colorFilter>|<set-colorFilter>(androidx.compose.ui.graphics.ColorFilter?){}[0]
+    final var focus // io.github.yuroyami.kiteimage.compose/LookBuilder.focus|{}focus[0]
+        final fun <get-focus>(): io.github.yuroyami.kiteimage.compose/FocalPoint? // io.github.yuroyami.kiteimage.compose/LookBuilder.focus.<get-focus>|<get-focus>(){}[0]
+        final fun <set-focus>(io.github.yuroyami.kiteimage.compose/FocalPoint?) // io.github.yuroyami.kiteimage.compose/LookBuilder.focus.<set-focus>|<set-focus>(io.github.yuroyami.kiteimage.compose.FocalPoint?){}[0]
+    final var shape // io.github.yuroyami.kiteimage.compose/LookBuilder.shape|{}shape[0]
+        final fun <get-shape>(): androidx.compose.ui.graphics/Shape? // io.github.yuroyami.kiteimage.compose/LookBuilder.shape.<get-shape>|<get-shape>(){}[0]
+        final fun <set-shape>(androidx.compose.ui.graphics/Shape?) // io.github.yuroyami.kiteimage.compose/LookBuilder.shape.<set-shape>|<set-shape>(androidx.compose.ui.graphics.Shape?){}[0]
+
+    final fun border(androidx.compose.ui.unit/Dp, androidx.compose.ui.graphics/Brush) // io.github.yuroyami.kiteimage.compose/LookBuilder.border|border(androidx.compose.ui.unit.Dp;androidx.compose.ui.graphics.Brush){}[0]
+    final fun border(androidx.compose.ui.unit/Dp, androidx.compose.ui.graphics/Color) // io.github.yuroyami.kiteimage.compose/LookBuilder.border|border(androidx.compose.ui.unit.Dp;androidx.compose.ui.graphics.Color){}[0]
+    final fun overlay(androidx.compose.ui.graphics/Brush) // io.github.yuroyami.kiteimage.compose/LookBuilder.overlay|overlay(androidx.compose.ui.graphics.Brush){}[0]
+}
+
+final class io.github.yuroyami.kiteimage.compose/SkiaModule : io.github.yuroyami.kiteimage/KiteImageModule { // io.github.yuroyami.kiteimage.compose/SkiaModule|null[0]
+    constructor <init>() // io.github.yuroyami.kiteimage.compose/SkiaModule.<init>|<init>(){}[0]
+
+    final fun (io.github.yuroyami.kiteimage/ImageLoaderBuilder).install() // io.github.yuroyami.kiteimage.compose/SkiaModule.install|install@io.github.yuroyami.kiteimage.ImageLoaderBuilder(){}[0]
+}
+
+final object io.github.yuroyami.kiteimage.compose/SkiaEngine : io.github.yuroyami.kiteimage/ImageEngine { // io.github.yuroyami.kiteimage.compose/SkiaEngine|null[0]
+    final val name // io.github.yuroyami.kiteimage.compose/SkiaEngine.name|{}name[0]
+        final fun <get-name>(): kotlin/String // io.github.yuroyami.kiteimage.compose/SkiaEngine.name.<get-name>|<get-name>(){}[0]
+
+    final fun support(io.github.yuroyami.kiteimage/ImageInfo): io.github.yuroyami.kiteimage/Support // io.github.yuroyami.kiteimage.compose/SkiaEngine.support|support(io.github.yuroyami.kiteimage.ImageInfo){}[0]
+    final suspend fun decode(io.github.yuroyami.kiteimage/ByteSource, io.github.yuroyami.kiteimage/ImageInfo, io.github.yuroyami.kiteimage/DecodeSpec): io.github.yuroyami.kiteimage/LoadedImage // io.github.yuroyami.kiteimage.compose/SkiaEngine.decode|decode(io.github.yuroyami.kiteimage.ByteSource;io.github.yuroyami.kiteimage.ImageInfo;io.github.yuroyami.kiteimage.DecodeSpec){}[0]
+}
+
+final val io.github.yuroyami.kiteimage.compose/LocalImageDebug // io.github.yuroyami.kiteimage.compose/LocalImageDebug|{}LocalImageDebug[0]
+    final fun <get-LocalImageDebug>(): androidx.compose.runtime/ProvidableCompositionLocal<kotlin/Boolean> // io.github.yuroyami.kiteimage.compose/LocalImageDebug.<get-LocalImageDebug>|<get-LocalImageDebug>(){}[0]
+final val io.github.yuroyami.kiteimage.compose/LocalImageDefaults // io.github.yuroyami.kiteimage.compose/LocalImageDefaults|{}LocalImageDefaults[0]
+    final fun <get-LocalImageDefaults>(): androidx.compose.runtime/ProvidableCompositionLocal<io.github.yuroyami.kiteimage.compose/ImageDefaults> // io.github.yuroyami.kiteimage.compose/LocalImageDefaults.<get-LocalImageDefaults>|<get-LocalImageDefaults>(){}[0]
+final val io.github.yuroyami.kiteimage.compose/LocalImageLoader // io.github.yuroyami.kiteimage.compose/LocalImageLoader|{}LocalImageLoader[0]
+    final fun <get-LocalImageLoader>(): androidx.compose.runtime/ProvidableCompositionLocal<io.github.yuroyami.kiteimage/ImageLoader> // io.github.yuroyami.kiteimage.compose/LocalImageLoader.<get-LocalImageLoader>|<get-LocalImageLoader>(){}[0]
+final val io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_BitmapPicture$stableprop // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_BitmapPicture$stableprop|#static{}io_github_yuroyami_kiteimage_compose_BitmapPicture$stableprop[0]
+final val io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_FocalPoint$stableprop // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_FocalPoint$stableprop|#static{}io_github_yuroyami_kiteimage_compose_FocalPoint$stableprop[0]
+final val io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImageDefaults$stableprop // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImageDefaults$stableprop|#static{}io_github_yuroyami_kiteimage_compose_ImageDefaults$stableprop[0]
+final val io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImagePhase_Failed$stableprop // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImagePhase_Failed$stableprop|#static{}io_github_yuroyami_kiteimage_compose_ImagePhase_Failed$stableprop[0]
+final val io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImagePhase_Loading$stableprop // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImagePhase_Loading$stableprop|#static{}io_github_yuroyami_kiteimage_compose_ImagePhase_Loading$stableprop[0]
+final val io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImagePhase_Showing$stableprop // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImagePhase_Showing$stableprop|#static{}io_github_yuroyami_kiteimage_compose_ImagePhase_Showing$stableprop[0]
+final val io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImagePhase_Waiting$stableprop // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImagePhase_Waiting$stableprop|#static{}io_github_yuroyami_kiteimage_compose_ImagePhase_Waiting$stableprop[0]
+final val io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImageState$stableprop // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImageState$stableprop|#static{}io_github_yuroyami_kiteimage_compose_ImageState$stableprop[0]
+final val io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_Look$stableprop // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_Look$stableprop|#static{}io_github_yuroyami_kiteimage_compose_Look$stableprop[0]
+final val io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_LookBuilder$stableprop // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_LookBuilder$stableprop|#static{}io_github_yuroyami_kiteimage_compose_LookBuilder$stableprop[0]
+final val io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_SkiaEngine$stableprop // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_SkiaEngine$stableprop|#static{}io_github_yuroyami_kiteimage_compose_SkiaEngine$stableprop[0]
+final val io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_SkiaModule$stableprop // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_SkiaModule$stableprop|#static{}io_github_yuroyami_kiteimage_compose_SkiaModule$stableprop[0]
+
+final fun <#A: kotlin/Any?> io.github.yuroyami.kiteimage.compose/PreloadImages(androidx.compose.foundation.lazy.grid/LazyGridState, kotlin.collections/List<#A>, kotlin/Int, androidx.compose.ui.unit/IntSize?, kotlin/Function1<#A, kotlin/Any?>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // io.github.yuroyami.kiteimage.compose/PreloadImages|PreloadImages(androidx.compose.foundation.lazy.grid.LazyGridState;kotlin.collections.List<0:0>;kotlin.Int;androidx.compose.ui.unit.IntSize?;kotlin.Function1<0:0,kotlin.Any?>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){0§<kotlin.Any?>}[0]
+final fun <#A: kotlin/Any?> io.github.yuroyami.kiteimage.compose/PreloadImages(androidx.compose.foundation.lazy.staggeredgrid/LazyStaggeredGridState, kotlin.collections/List<#A>, kotlin/Int, androidx.compose.ui.unit/IntSize?, kotlin/Function1<#A, kotlin/Any?>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // io.github.yuroyami.kiteimage.compose/PreloadImages|PreloadImages(androidx.compose.foundation.lazy.staggeredgrid.LazyStaggeredGridState;kotlin.collections.List<0:0>;kotlin.Int;androidx.compose.ui.unit.IntSize?;kotlin.Function1<0:0,kotlin.Any?>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){0§<kotlin.Any?>}[0]
+final fun <#A: kotlin/Any?> io.github.yuroyami.kiteimage.compose/PreloadImages(androidx.compose.foundation.lazy/LazyListState, kotlin.collections/List<#A>, kotlin/Int, androidx.compose.ui.unit/IntSize?, kotlin/Function1<#A, kotlin/Any?>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // io.github.yuroyami.kiteimage.compose/PreloadImages|PreloadImages(androidx.compose.foundation.lazy.LazyListState;kotlin.collections.List<0:0>;kotlin.Int;androidx.compose.ui.unit.IntSize?;kotlin.Function1<0:0,kotlin.Any?>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){0§<kotlin.Any?>}[0]
+final fun <#A: kotlin/Any?> io.github.yuroyami.kiteimage.compose/PreloadImages(androidx.compose.foundation.pager/PagerState, kotlin.collections/List<#A>, kotlin/Int, androidx.compose.ui.unit/IntSize?, kotlin/Function1<#A, kotlin/Any?>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // io.github.yuroyami.kiteimage.compose/PreloadImages|PreloadImages(androidx.compose.foundation.pager.PagerState;kotlin.collections.List<0:0>;kotlin.Int;androidx.compose.ui.unit.IntSize?;kotlin.Function1<0:0,kotlin.Any?>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){0§<kotlin.Any?>}[0]
+final fun io.github.yuroyami.kiteimage.compose/KiteImage(kotlin/Any?, kotlin/String?, androidx.compose.ui/Modifier?, io.github.yuroyami.kiteimage.compose/ImageState?, androidx.compose.ui/Alignment?, androidx.compose.ui.layout/ContentScale?, io.github.yuroyami.kiteimage.compose/Look?, kotlin/Float?, io.github.yuroyami.kiteimage.compose/Placeholder?, kotlin/Any?, io.github.yuroyami.kiteimage.compose/ImageTransition?, io.github.yuroyami.kiteimage/WhenModelChanges?, io.github.yuroyami.kiteimage/Playback?, kotlin/Function1<io.github.yuroyami.kiteimage/ImageEvent, kotlin/Unit>?, io.github.yuroyami.kiteimage/ImageLoader?, kotlin/Function4<androidx.compose.foundation.layout/BoxScope, io.github.yuroyami.kiteimage.compose/ImagePhase, androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int, kotlin/Int) // io.github.yuroyami.kiteimage.compose/KiteImage|KiteImage(kotlin.Any?;kotlin.String?;androidx.compose.ui.Modifier?;io.github.yuroyami.kiteimage.compose.ImageState?;androidx.compose.ui.Alignment?;androidx.compose.ui.layout.ContentScale?;io.github.yuroyami.kiteimage.compose.Look?;kotlin.Float?;io.github.yuroyami.kiteimage.compose.Placeholder?;kotlin.Any?;io.github.yuroyami.kiteimage.compose.ImageTransition?;io.github.yuroyami.kiteimage.WhenModelChanges?;io.github.yuroyami.kiteimage.Playback?;kotlin.Function1<io.github.yuroyami.kiteimage.ImageEvent,kotlin.Unit>?;io.github.yuroyami.kiteimage.ImageLoader?;kotlin.Function4<androidx.compose.foundation.layout.BoxScope,io.github.yuroyami.kiteimage.compose.ImagePhase,androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int;kotlin.Int){}[0]
+final fun io.github.yuroyami.kiteimage.compose/KiteImage(kotlin/Any?, kotlin/String?, androidx.compose.ui/Modifier?, io.github.yuroyami.kiteimage.compose/ImageState?, androidx.compose.ui/Alignment?, androidx.compose.ui.layout/ContentScale?, kotlin/Float, androidx.compose.ui.graphics/ColorFilter?, androidx.compose.ui.graphics/FilterQuality, io.github.yuroyami.kiteimage.compose/Look?, kotlin/Float?, io.github.yuroyami.kiteimage.compose/Placeholder?, kotlin/Any?, io.github.yuroyami.kiteimage.compose/Placeholder?, io.github.yuroyami.kiteimage.compose/ImageTransition?, io.github.yuroyami.kiteimage/WhenModelChanges?, io.github.yuroyami.kiteimage/Playback?, kotlin/Function1<io.github.yuroyami.kiteimage/ImageEvent, kotlin/Unit>?, io.github.yuroyami.kiteimage/ImageLoader?, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int, kotlin/Int) // io.github.yuroyami.kiteimage.compose/KiteImage|KiteImage(kotlin.Any?;kotlin.String?;androidx.compose.ui.Modifier?;io.github.yuroyami.kiteimage.compose.ImageState?;androidx.compose.ui.Alignment?;androidx.compose.ui.layout.ContentScale?;kotlin.Float;androidx.compose.ui.graphics.ColorFilter?;androidx.compose.ui.graphics.FilterQuality;io.github.yuroyami.kiteimage.compose.Look?;kotlin.Float?;io.github.yuroyami.kiteimage.compose.Placeholder?;kotlin.Any?;io.github.yuroyami.kiteimage.compose.Placeholder?;io.github.yuroyami.kiteimage.compose.ImageTransition?;io.github.yuroyami.kiteimage.WhenModelChanges?;io.github.yuroyami.kiteimage.Playback?;kotlin.Function1<io.github.yuroyami.kiteimage.ImageEvent,kotlin.Unit>?;io.github.yuroyami.kiteimage.ImageLoader?;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int;kotlin.Int){}[0]
+final fun io.github.yuroyami.kiteimage.compose/KiteImage(kotlin/Any?, kotlin/String?, androidx.compose.ui/Modifier?, io.github.yuroyami.kiteimage.compose/ImageState?, androidx.compose.ui/Alignment?, androidx.compose.ui.layout/ContentScale?, kotlin/Float, androidx.compose.ui.graphics/ColorFilter?, androidx.compose.ui.graphics/FilterQuality?, io.github.yuroyami.kiteimage.compose/Look?, kotlin/Float?, io.github.yuroyami.kiteimage.compose/Placeholder?, kotlin/Any?, io.github.yuroyami.kiteimage.compose/Placeholder?, io.github.yuroyami.kiteimage.compose/ImageTransition?, io.github.yuroyami.kiteimage/WhenModelChanges?, io.github.yuroyami.kiteimage/Playback?, kotlin/Function1<io.github.yuroyami.kiteimage/ImageEvent, kotlin/Unit>?, io.github.yuroyami.kiteimage/ImageLoader?, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int, kotlin/Int) // io.github.yuroyami.kiteimage.compose/KiteImage|KiteImage(kotlin.Any?;kotlin.String?;androidx.compose.ui.Modifier?;io.github.yuroyami.kiteimage.compose.ImageState?;androidx.compose.ui.Alignment?;androidx.compose.ui.layout.ContentScale?;kotlin.Float;androidx.compose.ui.graphics.ColorFilter?;androidx.compose.ui.graphics.FilterQuality?;io.github.yuroyami.kiteimage.compose.Look?;kotlin.Float?;io.github.yuroyami.kiteimage.compose.Placeholder?;kotlin.Any?;io.github.yuroyami.kiteimage.compose.Placeholder?;io.github.yuroyami.kiteimage.compose.ImageTransition?;io.github.yuroyami.kiteimage.WhenModelChanges?;io.github.yuroyami.kiteimage.Playback?;kotlin.Function1<io.github.yuroyami.kiteimage.ImageEvent,kotlin.Unit>?;io.github.yuroyami.kiteimage.ImageLoader?;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int;kotlin.Int){}[0]
+final fun io.github.yuroyami.kiteimage.compose/Look(kotlin/Function1<io.github.yuroyami.kiteimage.compose/LookBuilder, kotlin/Unit>): io.github.yuroyami.kiteimage.compose/Look // io.github.yuroyami.kiteimage.compose/Look|Look(kotlin.Function1<io.github.yuroyami.kiteimage.compose.LookBuilder,kotlin.Unit>){}[0]
+final fun io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_BitmapPicture$stableprop_getter(): kotlin/Int // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_BitmapPicture$stableprop_getter|io_github_yuroyami_kiteimage_compose_BitmapPicture$stableprop_getter(){}[0]
+final fun io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_FocalPoint$stableprop_getter(): kotlin/Int // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_FocalPoint$stableprop_getter|io_github_yuroyami_kiteimage_compose_FocalPoint$stableprop_getter(){}[0]
+final fun io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImageDefaults$stableprop_getter(): kotlin/Int // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImageDefaults$stableprop_getter|io_github_yuroyami_kiteimage_compose_ImageDefaults$stableprop_getter(){}[0]
+final fun io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImagePhase_Failed$stableprop_getter(): kotlin/Int // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImagePhase_Failed$stableprop_getter|io_github_yuroyami_kiteimage_compose_ImagePhase_Failed$stableprop_getter(){}[0]
+final fun io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImagePhase_Loading$stableprop_getter(): kotlin/Int // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImagePhase_Loading$stableprop_getter|io_github_yuroyami_kiteimage_compose_ImagePhase_Loading$stableprop_getter(){}[0]
+final fun io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImagePhase_Showing$stableprop_getter(): kotlin/Int // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImagePhase_Showing$stableprop_getter|io_github_yuroyami_kiteimage_compose_ImagePhase_Showing$stableprop_getter(){}[0]
+final fun io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImagePhase_Waiting$stableprop_getter(): kotlin/Int // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImagePhase_Waiting$stableprop_getter|io_github_yuroyami_kiteimage_compose_ImagePhase_Waiting$stableprop_getter(){}[0]
+final fun io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImageState$stableprop_getter(): kotlin/Int // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_ImageState$stableprop_getter|io_github_yuroyami_kiteimage_compose_ImageState$stableprop_getter(){}[0]
+final fun io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_Look$stableprop_getter(): kotlin/Int // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_Look$stableprop_getter|io_github_yuroyami_kiteimage_compose_Look$stableprop_getter(){}[0]
+final fun io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_LookBuilder$stableprop_getter(): kotlin/Int // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_LookBuilder$stableprop_getter|io_github_yuroyami_kiteimage_compose_LookBuilder$stableprop_getter(){}[0]
+final fun io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_SkiaEngine$stableprop_getter(): kotlin/Int // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_SkiaEngine$stableprop_getter|io_github_yuroyami_kiteimage_compose_SkiaEngine$stableprop_getter(){}[0]
+final fun io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_SkiaModule$stableprop_getter(): kotlin/Int // io.github.yuroyami.kiteimage.compose/io_github_yuroyami_kiteimage_compose_SkiaModule$stableprop_getter|io_github_yuroyami_kiteimage_compose_SkiaModule$stableprop_getter(){}[0]
+final fun io.github.yuroyami.kiteimage.compose/rememberImageState(androidx.compose.runtime/Composer?, kotlin/Int): io.github.yuroyami.kiteimage.compose/ImageState // io.github.yuroyami.kiteimage.compose/rememberImageState|rememberImageState(androidx.compose.runtime.Composer?;kotlin.Int){}[0]
+final fun io.github.yuroyami.kiteimage.compose/rememberKiteImagePainter(kotlin/Any?, androidx.compose.ui.unit/IntSize, io.github.yuroyami.kiteimage.compose/ImageState?, io.github.yuroyami.kiteimage/Scale?, io.github.yuroyami.kiteimage/ImageLoader?, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int): androidx.compose.ui.graphics.painter/Painter // io.github.yuroyami.kiteimage.compose/rememberKiteImagePainter|rememberKiteImagePainter(kotlin.Any?;androidx.compose.ui.unit.IntSize;io.github.yuroyami.kiteimage.compose.ImageState?;io.github.yuroyami.kiteimage.Scale?;io.github.yuroyami.kiteimage.ImageLoader?;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun io.github.yuroyami.kiteimage.compose/rememberPlayback(kotlin/Boolean, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int): io.github.yuroyami.kiteimage/Playback // io.github.yuroyami.kiteimage.compose/rememberPlayback|rememberPlayback(kotlin.Boolean;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final suspend fun (io.github.yuroyami.kiteimage/LoadedImage).io.github.yuroyami.kiteimage.compose/toImageBitmap(): androidx.compose.ui.graphics/ImageBitmap // io.github.yuroyami.kiteimage.compose/toImageBitmap|toImageBitmap@io.github.yuroyami.kiteimage.LoadedImage(){}[0]

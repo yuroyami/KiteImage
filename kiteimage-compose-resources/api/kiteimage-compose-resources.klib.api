@@ -1,0 +1,18 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, js, macosArm64, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <io.github.yuroyami:kiteimage-compose-resources>
+final class io.github.yuroyami.kiteimage.compose.resources/ComposeResourcesModule : io.github.yuroyami.kiteimage/KiteImageModule { // io.github.yuroyami.kiteimage.compose.resources/ComposeResourcesModule|null[0]
+    constructor <init>() // io.github.yuroyami.kiteimage.compose.resources/ComposeResourcesModule.<init>|<init>(){}[0]
+
+    final fun (io.github.yuroyami.kiteimage/ImageLoaderBuilder).install() // io.github.yuroyami.kiteimage.compose.resources/ComposeResourcesModule.install|install@io.github.yuroyami.kiteimage.ImageLoaderBuilder(){}[0]
+}
+
+final val io.github.yuroyami.kiteimage.compose.resources/io_github_yuroyami_kiteimage_compose_resources_ComposeResourcesModule$stableprop // io.github.yuroyami.kiteimage.compose.resources/io_github_yuroyami_kiteimage_compose_resources_ComposeResourcesModule$stableprop|#static{}io_github_yuroyami_kiteimage_compose_resources_ComposeResourcesModule$stableprop[0]
+
+final fun (io.github.yuroyami.kiteimage/ImageLoaderBuilder).io.github.yuroyami.kiteimage.compose.resources/composeResources() // io.github.yuroyami.kiteimage.compose.resources/composeResources|composeResources@io.github.yuroyami.kiteimage.ImageLoaderBuilder(){}[0]
+final fun io.github.yuroyami.kiteimage.compose.resources/io_github_yuroyami_kiteimage_compose_resources_ComposeResourcesModule$stableprop_getter(): kotlin/Int // io.github.yuroyami.kiteimage.compose.resources/io_github_yuroyami_kiteimage_compose_resources_ComposeResourcesModule$stableprop_getter|io_github_yuroyami_kiteimage_compose_resources_ComposeResourcesModule$stableprop_getter(){}[0]

@@ -1,0 +1,48 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, js, macosArm64, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <io.github.yuroyami:kiteimage-test>
+final class io.github.yuroyami.kiteimage.test/FakeImageLoader : io.github.yuroyami.kiteimage/ImageLoader { // io.github.yuroyami.kiteimage.test/FakeImageLoader|null[0]
+    constructor <init>(kotlin/Function1<io.github.yuroyami.kiteimage.test/FakeRules, kotlin/Unit> = ...) // io.github.yuroyami.kiteimage.test/FakeImageLoader.<init>|<init>(kotlin.Function1<io.github.yuroyami.kiteimage.test.FakeRules,kotlin.Unit>){}[0]
+
+    final val memory // io.github.yuroyami.kiteimage.test/FakeImageLoader.memory|{}memory[0]
+        final fun <get-memory>(): io.github.yuroyami.kiteimage/MemoryStore // io.github.yuroyami.kiteimage.test/FakeImageLoader.memory.<get-memory>|<get-memory>(){}[0]
+    final val requests // io.github.yuroyami.kiteimage.test/FakeImageLoader.requests|{}requests[0]
+        final fun <get-requests>(): kotlin.collections/List<kotlin/Any?> // io.github.yuroyami.kiteimage.test/FakeImageLoader.requests.<get-requests>|<get-requests>(){}[0]
+    final val stats // io.github.yuroyami.kiteimage.test/FakeImageLoader.stats|{}stats[0]
+        final fun <get-stats>(): io.github.yuroyami.kiteimage/LoaderStats // io.github.yuroyami.kiteimage.test/FakeImageLoader.stats.<get-stats>|<get-stats>(){}[0]
+    final val store // io.github.yuroyami.kiteimage.test/FakeImageLoader.store|{}store[0]
+        final fun <get-store>(): io.github.yuroyami.kiteimage/DiskStore? // io.github.yuroyami.kiteimage.test/FakeImageLoader.store.<get-store>|<get-store>(){}[0]
+
+    final fun close() // io.github.yuroyami.kiteimage.test/FakeImageLoader.close|close(){}[0]
+    final fun copy(kotlin/Function1<io.github.yuroyami.kiteimage/ImageLoaderBuilder, kotlin/Unit>): io.github.yuroyami.kiteimage/ImageLoader // io.github.yuroyami.kiteimage.test/FakeImageLoader.copy|copy(kotlin.Function1<io.github.yuroyami.kiteimage.ImageLoaderBuilder,kotlin.Unit>){}[0]
+    final fun enqueue(kotlin/Any?, kotlin.coroutines/CoroutineContext, io.github.yuroyami.kiteimage/ImageTarget): io.github.yuroyami.kiteimage/LoadHandle // io.github.yuroyami.kiteimage.test/FakeImageLoader.enqueue|enqueue(kotlin.Any?;kotlin.coroutines.CoroutineContext;io.github.yuroyami.kiteimage.ImageTarget){}[0]
+    final fun load(kotlin/Any?): kotlinx.coroutines.flow/Flow<io.github.yuroyami.kiteimage/ImageEvent> // io.github.yuroyami.kiteimage.test/FakeImageLoader.load|load(kotlin.Any?){}[0]
+    final fun peek(kotlin/Any?, io.github.yuroyami.kiteimage/PixelSize?): io.github.yuroyami.kiteimage/MemoryAnswer // io.github.yuroyami.kiteimage.test/FakeImageLoader.peek|peek(kotlin.Any?;io.github.yuroyami.kiteimage.PixelSize?){}[0]
+    final fun prefetch(kotlin/Any?, io.github.yuroyami.kiteimage/CacheLevel): io.github.yuroyami.kiteimage/LoadHandle // io.github.yuroyami.kiteimage.test/FakeImageLoader.prefetch|prefetch(kotlin.Any?;io.github.yuroyami.kiteimage.CacheLevel){}[0]
+    final suspend fun awaitIdle() // io.github.yuroyami.kiteimage.test/FakeImageLoader.awaitIdle|awaitIdle(){}[0]
+    final suspend fun clear(kotlin/String) // io.github.yuroyami.kiteimage.test/FakeImageLoader.clear|clear(kotlin.String){}[0]
+    final suspend fun download(kotlin/Any?): io.github.yuroyami.kiteimage/ImageFile // io.github.yuroyami.kiteimage.test/FakeImageLoader.download|download(kotlin.Any?){}[0]
+    final suspend fun execute(kotlin/Any?): io.github.yuroyami.kiteimage/ImageResult // io.github.yuroyami.kiteimage.test/FakeImageLoader.execute|execute(kotlin.Any?){}[0]
+    final suspend fun explain(kotlin/Any?, io.github.yuroyami.kiteimage/PixelSize?): io.github.yuroyami.kiteimage/Plan // io.github.yuroyami.kiteimage.test/FakeImageLoader.explain|explain(kotlin.Any?;io.github.yuroyami.kiteimage.PixelSize?){}[0]
+    final suspend fun image(kotlin/Any?): io.github.yuroyami.kiteimage/LoadedImage // io.github.yuroyami.kiteimage.test/FakeImageLoader.image|image(kotlin.Any?){}[0]
+}
+
+final class io.github.yuroyami.kiteimage.test/FakeRules { // io.github.yuroyami.kiteimage.test/FakeRules|null[0]
+    final val otherwise // io.github.yuroyami.kiteimage.test/FakeRules.otherwise|{}otherwise[0]
+        final fun <get-otherwise>(): io.github.yuroyami.kiteimage.test/FakeRules.Answer // io.github.yuroyami.kiteimage.test/FakeRules.otherwise.<get-otherwise>|<get-otherwise>(){}[0]
+
+    final fun on(kotlin/Any?): io.github.yuroyami.kiteimage.test/FakeRules.Answer // io.github.yuroyami.kiteimage.test/FakeRules.on|on(kotlin.Any?){}[0]
+    final fun on(kotlin/Function1<kotlin/Any?, kotlin/Boolean>): io.github.yuroyami.kiteimage.test/FakeRules.Answer // io.github.yuroyami.kiteimage.test/FakeRules.on|on(kotlin.Function1<kotlin.Any?,kotlin.Boolean>){}[0]
+    final fun solid(kotlin/Long, kotlin/Int, kotlin/Int): io.github.yuroyami.kiteimage/LoadedImage // io.github.yuroyami.kiteimage.test/FakeRules.solid|solid(kotlin.Long;kotlin.Int;kotlin.Int){}[0]
+
+    final class Answer { // io.github.yuroyami.kiteimage.test/FakeRules.Answer|null[0]
+        final fun fails(io.github.yuroyami.kiteimage/ImageError) // io.github.yuroyami.kiteimage.test/FakeRules.Answer.fails|fails(io.github.yuroyami.kiteimage.ImageError){}[0]
+        final fun returns(io.github.yuroyami.kiteimage/LoadedImage) // io.github.yuroyami.kiteimage.test/FakeRules.Answer.returns|returns(io.github.yuroyami.kiteimage.LoadedImage){}[0]
+        final fun staysLoading() // io.github.yuroyami.kiteimage.test/FakeRules.Answer.staysLoading|staysLoading(){}[0]
+    }
+}

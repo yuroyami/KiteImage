@@ -17,16 +17,33 @@ KiteImage("https://example.com/cat.jpg", contentDescription = "My cat")
 
 That is all. There is no setup, no HTTP library to add and no context to pass.
 
+## Installation
+
+In Gradle:
+
+```kotlin
+commonMain.dependencies {
+    implementation("io.github.yuroyami:kiteimage:0.2.0")
+}
+```
+
+In the Kotlin Toolchain:
+
+```yaml
+dependencies:
+  - io.github.yuroyami:kiteimage:0.2.0
+```
+
+You need Kotlin 2.5.0 or later in Gradle, or Kotlin Toolchain 0.15.0 or later. KiteImage is published as a Kotlin Archive
+(KAR), and older versions cannot read that format. Android needs API 24 or later.
+
+Version 0.1.0 of `kiteimage` and `kiteimage-compose` is not this library. It is an old version of the image codec that is
+now called [ImageKodec](https://github.com/yuroyami/ImageKodec).
+
 ## State
 
-The library works, but it is not published to Maven Central yet. You can try it from source, see
-[CONTRIBUTING.md](CONTRIBUTING.md).
-
-It is tested on the JVM, on macOS, in a browser (Wasm) and on an Android 15 phone. The iOS and JS parts compile, but no test has run on them yet.
-
-The artifact `io.github.yuroyami:kiteimage` 0.1.0 on Maven Central is not this library. It is an old version of the image
-codec that is now called [ImageKodec](https://github.com/yuroyami/ImageKodec). The first version of this library will be
-0.2.0.
+This is an early version, and its API can still change. It is tested on the JVM, on macOS, in a browser (Wasm) and on an
+Android 15 phone. The iOS and JS parts compile, but no test has run on them yet.
 
 ## What it does
 

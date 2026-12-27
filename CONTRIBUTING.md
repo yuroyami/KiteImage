@@ -41,6 +41,12 @@ The klib dump covers the native and web platforms. Compile each platform first, 
 Every library module is published as a Kotlin Archive (KAR), one file that holds all targets except the JVM and Android.
 The [kar-publish](https://github.com/yuroyami/kar-publish) plugin does this.
 
+1. Set `settings.publishing.version` in `library.module-template.yaml`, and add the version to `CHANGELOG.md`.
+2. Publish a GitHub release with the tag `v<version>`.
+
+`.github/workflows/publish.yml` then tests and builds every module, and uploads them to Maven Central in one deployment.
+Started by hand, the workflow does everything except the upload.
+
 ## Versions
 
 - Kotlin: `settings.kotlin.version` in `library.module-template.yaml` and in each `build-plugins/*/module.yaml`.

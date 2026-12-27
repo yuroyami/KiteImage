@@ -1,0 +1,24 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, js, macosArm64, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <io.github.yuroyami:kiteimage-codecs>
+final class io.github.yuroyami.kiteimage.codecs/CodecsModule : io.github.yuroyami.kiteimage/KiteImageModule { // io.github.yuroyami.kiteimage.codecs/CodecsModule|null[0]
+    constructor <init>() // io.github.yuroyami.kiteimage.codecs/CodecsModule.<init>|<init>(){}[0]
+
+    final fun (io.github.yuroyami.kiteimage/ImageLoaderBuilder).install() // io.github.yuroyami.kiteimage.codecs/CodecsModule.install|install@io.github.yuroyami.kiteimage.ImageLoaderBuilder(){}[0]
+}
+
+final object io.github.yuroyami.kiteimage.codecs/ImageKodecEngine : io.github.yuroyami.kiteimage/ImageEngine { // io.github.yuroyami.kiteimage.codecs/ImageKodecEngine|null[0]
+    final val isMemorySafe // io.github.yuroyami.kiteimage.codecs/ImageKodecEngine.isMemorySafe|{}isMemorySafe[0]
+        final fun <get-isMemorySafe>(): kotlin/Boolean // io.github.yuroyami.kiteimage.codecs/ImageKodecEngine.isMemorySafe.<get-isMemorySafe>|<get-isMemorySafe>(){}[0]
+    final val name // io.github.yuroyami.kiteimage.codecs/ImageKodecEngine.name|{}name[0]
+        final fun <get-name>(): kotlin/String // io.github.yuroyami.kiteimage.codecs/ImageKodecEngine.name.<get-name>|<get-name>(){}[0]
+
+    final fun support(io.github.yuroyami.kiteimage/ImageInfo): io.github.yuroyami.kiteimage/Support // io.github.yuroyami.kiteimage.codecs/ImageKodecEngine.support|support(io.github.yuroyami.kiteimage.ImageInfo){}[0]
+    final suspend fun decode(io.github.yuroyami.kiteimage/ByteSource, io.github.yuroyami.kiteimage/ImageInfo, io.github.yuroyami.kiteimage/DecodeSpec): io.github.yuroyami.kiteimage/LoadedImage // io.github.yuroyami.kiteimage.codecs/ImageKodecEngine.decode|decode(io.github.yuroyami.kiteimage.ByteSource;io.github.yuroyami.kiteimage.ImageInfo;io.github.yuroyami.kiteimage.DecodeSpec){}[0]
+    final suspend fun probe(kotlin/ByteArray, io.github.yuroyami.kiteimage/ImageFormat): io.github.yuroyami.kiteimage/ImageInfo? // io.github.yuroyami.kiteimage.codecs/ImageKodecEngine.probe|probe(kotlin.ByteArray;io.github.yuroyami.kiteimage.ImageFormat){}[0]
+}

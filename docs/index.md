@@ -8,7 +8,7 @@ KiteImage("https://example.com/cat.jpg", contentDescription = "My cat")
 
 ![The sample app with a grid of photos](images/sample.webp)
 
-The library is not published to Maven Central yet. Version 0.2.0 will be the first one.
+Add `io.github.yuroyami:kiteimage:0.2.0` to your dependencies. The library is on Maven Central. You need Kotlin 2.5.0 or later in Gradle, or Kotlin Toolchain 0.15.0 or later.
 
 ## Where to go next
 

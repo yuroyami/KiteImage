@@ -1,0 +1,1355 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, js, macosArm64, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <io.github.yuroyami:kiteimage-core>
+open annotation class io.github.yuroyami.kiteimage/InternalKiteImageApi : kotlin/Annotation { // io.github.yuroyami.kiteimage/InternalKiteImageApi|null[0]
+    constructor <init>() // io.github.yuroyami.kiteimage/InternalKiteImageApi.<init>|<init>(){}[0]
+}
+
+open annotation class io.github.yuroyami.kiteimage/KiteImageDsl : kotlin/Annotation { // io.github.yuroyami.kiteimage/KiteImageDsl|null[0]
+    constructor <init>() // io.github.yuroyami.kiteimage/KiteImageDsl.<init>|<init>(){}[0]
+}
+
+final enum class io.github.yuroyami.kiteimage/Affects : kotlin/Enum<io.github.yuroyami.kiteimage/Affects> { // io.github.yuroyami.kiteimage/Affects|null[0]
+    enum entry Bytes // io.github.yuroyami.kiteimage/Affects.Bytes|null[0]
+    enum entry Nothing // io.github.yuroyami.kiteimage/Affects.Nothing|null[0]
+    enum entry Pixels // io.github.yuroyami.kiteimage/Affects.Pixels|null[0]
+
+    final val entries // io.github.yuroyami.kiteimage/Affects.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<io.github.yuroyami.kiteimage/Affects> // io.github.yuroyami.kiteimage/Affects.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): io.github.yuroyami.kiteimage/Affects // io.github.yuroyami.kiteimage/Affects.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<io.github.yuroyami.kiteimage/Affects> // io.github.yuroyami.kiteimage/Affects.values|values#static(){}[0]
+}
+
+final enum class io.github.yuroyami.kiteimage/AfterRefresh : kotlin/Enum<io.github.yuroyami.kiteimage/AfterRefresh> { // io.github.yuroyami.kiteimage/AfterRefresh|null[0]
+    enum entry Replace // io.github.yuroyami.kiteimage/AfterRefresh.Replace|null[0]
+    enum entry ShowNextTime // io.github.yuroyami.kiteimage/AfterRefresh.ShowNextTime|null[0]
+
+    final val entries // io.github.yuroyami.kiteimage/AfterRefresh.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<io.github.yuroyami.kiteimage/AfterRefresh> // io.github.yuroyami.kiteimage/AfterRefresh.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): io.github.yuroyami.kiteimage/AfterRefresh // io.github.yuroyami.kiteimage/AfterRefresh.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<io.github.yuroyami.kiteimage/AfterRefresh> // io.github.yuroyami.kiteimage/AfterRefresh.values|values#static(){}[0]
+}
+
+final enum class io.github.yuroyami.kiteimage/CacheLevel : kotlin/Enum<io.github.yuroyami.kiteimage/CacheLevel> { // io.github.yuroyami.kiteimage/CacheLevel|null[0]
+    enum entry Disk // io.github.yuroyami.kiteimage/CacheLevel.Disk|null[0]
+    enum entry Memory // io.github.yuroyami.kiteimage/CacheLevel.Memory|null[0]
+
+    final val entries // io.github.yuroyami.kiteimage/CacheLevel.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<io.github.yuroyami.kiteimage/CacheLevel> // io.github.yuroyami.kiteimage/CacheLevel.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): io.github.yuroyami.kiteimage/CacheLevel // io.github.yuroyami.kiteimage/CacheLevel.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<io.github.yuroyami.kiteimage/CacheLevel> // io.github.yuroyami.kiteimage/CacheLevel.values|values#static(){}[0]
+}
+
+final enum class io.github.yuroyami.kiteimage/CacheUse : kotlin/Enum<io.github.yuroyami.kiteimage/CacheUse> { // io.github.yuroyami.kiteimage/CacheUse|null[0]
+    enum entry Off // io.github.yuroyami.kiteimage/CacheUse.Off|null[0]
+    enum entry On // io.github.yuroyami.kiteimage/CacheUse.On|null[0]
+    enum entry ReadOnly // io.github.yuroyami.kiteimage/CacheUse.ReadOnly|null[0]
+    enum entry WriteOnly // io.github.yuroyami.kiteimage/CacheUse.WriteOnly|null[0]
+
+    final val entries // io.github.yuroyami.kiteimage/CacheUse.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<io.github.yuroyami.kiteimage/CacheUse> // io.github.yuroyami.kiteimage/CacheUse.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): io.github.yuroyami.kiteimage/CacheUse // io.github.yuroyami.kiteimage/CacheUse.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<io.github.yuroyami.kiteimage/CacheUse> // io.github.yuroyami.kiteimage/CacheUse.values|values#static(){}[0]
+}
+
+final enum class io.github.yuroyami.kiteimage/Priority : kotlin/Enum<io.github.yuroyami.kiteimage/Priority> { // io.github.yuroyami.kiteimage/Priority|null[0]
+    enum entry High // io.github.yuroyami.kiteimage/Priority.High|null[0]
+    enum entry Idle // io.github.yuroyami.kiteimage/Priority.Idle|null[0]
+    enum entry Normal // io.github.yuroyami.kiteimage/Priority.Normal|null[0]
+    enum entry Soon // io.github.yuroyami.kiteimage/Priority.Soon|null[0]
+
+    final val entries // io.github.yuroyami.kiteimage/Priority.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<io.github.yuroyami.kiteimage/Priority> // io.github.yuroyami.kiteimage/Priority.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): io.github.yuroyami.kiteimage/Priority // io.github.yuroyami.kiteimage/Priority.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<io.github.yuroyami.kiteimage/Priority> // io.github.yuroyami.kiteimage/Priority.values|values#static(){}[0]
+}
+
+final enum class io.github.yuroyami.kiteimage/Scale : kotlin/Enum<io.github.yuroyami.kiteimage/Scale> { // io.github.yuroyami.kiteimage/Scale|null[0]
+    enum entry Fill // io.github.yuroyami.kiteimage/Scale.Fill|null[0]
+    enum entry Fit // io.github.yuroyami.kiteimage/Scale.Fit|null[0]
+
+    final val entries // io.github.yuroyami.kiteimage/Scale.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<io.github.yuroyami.kiteimage/Scale> // io.github.yuroyami.kiteimage/Scale.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): io.github.yuroyami.kiteimage/Scale // io.github.yuroyami.kiteimage/Scale.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<io.github.yuroyami.kiteimage/Scale> // io.github.yuroyami.kiteimage/Scale.values|values#static(){}[0]
+}
+
+final enum class io.github.yuroyami.kiteimage/Support : kotlin/Enum<io.github.yuroyami.kiteimage/Support> { // io.github.yuroyami.kiteimage/Support|null[0]
+    enum entry Full // io.github.yuroyami.kiteimage/Support.Full|null[0]
+    enum entry IfNobodyElse // io.github.yuroyami.kiteimage/Support.IfNobodyElse|null[0]
+    enum entry No // io.github.yuroyami.kiteimage/Support.No|null[0]
+    enum entry Still // io.github.yuroyami.kiteimage/Support.Still|null[0]
+
+    final val entries // io.github.yuroyami.kiteimage/Support.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<io.github.yuroyami.kiteimage/Support> // io.github.yuroyami.kiteimage/Support.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): io.github.yuroyami.kiteimage/Support // io.github.yuroyami.kiteimage/Support.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<io.github.yuroyami.kiteimage/Support> // io.github.yuroyami.kiteimage/Support.values|values#static(){}[0]
+}
+
+final enum class io.github.yuroyami.kiteimage/WhenModelChanges : kotlin/Enum<io.github.yuroyami.kiteimage/WhenModelChanges> { // io.github.yuroyami.kiteimage/WhenModelChanges|null[0]
+    enum entry KeepOld // io.github.yuroyami.kiteimage/WhenModelChanges.KeepOld|null[0]
+    enum entry StartOver // io.github.yuroyami.kiteimage/WhenModelChanges.StartOver|null[0]
+
+    final val entries // io.github.yuroyami.kiteimage/WhenModelChanges.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<io.github.yuroyami.kiteimage/WhenModelChanges> // io.github.yuroyami.kiteimage/WhenModelChanges.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): io.github.yuroyami.kiteimage/WhenModelChanges // io.github.yuroyami.kiteimage/WhenModelChanges.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<io.github.yuroyami.kiteimage/WhenModelChanges> // io.github.yuroyami.kiteimage/WhenModelChanges.values|values#static(){}[0]
+}
+
+abstract fun interface io.github.yuroyami.kiteimage/FetchInterceptor { // io.github.yuroyami.kiteimage/FetchInterceptor|null[0]
+    abstract suspend fun intercept(io.github.yuroyami.kiteimage/HttpRequest, kotlin.coroutines/SuspendFunction1<io.github.yuroyami.kiteimage/HttpRequest, io.github.yuroyami.kiteimage/FetchedBytes>): io.github.yuroyami.kiteimage/FetchedBytes // io.github.yuroyami.kiteimage/FetchInterceptor.intercept|intercept(io.github.yuroyami.kiteimage.HttpRequest;kotlin.coroutines.SuspendFunction1<io.github.yuroyami.kiteimage.HttpRequest,io.github.yuroyami.kiteimage.FetchedBytes>){}[0]
+}
+
+abstract fun interface io.github.yuroyami.kiteimage/ImageTarget { // io.github.yuroyami.kiteimage/ImageTarget|null[0]
+    abstract fun onEvent(io.github.yuroyami.kiteimage/ImageEvent) // io.github.yuroyami.kiteimage/ImageTarget.onEvent|onEvent(io.github.yuroyami.kiteimage.ImageEvent){}[0]
+}
+
+abstract fun interface io.github.yuroyami.kiteimage/KiteImageModule { // io.github.yuroyami.kiteimage/KiteImageModule|null[0]
+    abstract fun (io.github.yuroyami.kiteimage/ImageLoaderBuilder).install() // io.github.yuroyami.kiteimage/KiteImageModule.install|install@io.github.yuroyami.kiteimage.ImageLoaderBuilder(){}[0]
+}
+
+abstract fun interface io.github.yuroyami.kiteimage/RequestRewriter { // io.github.yuroyami.kiteimage/RequestRewriter|null[0]
+    abstract fun rewrite(io.github.yuroyami.kiteimage/ImageRequest): io.github.yuroyami.kiteimage/ImageRequest // io.github.yuroyami.kiteimage/RequestRewriter.rewrite|rewrite(io.github.yuroyami.kiteimage.ImageRequest){}[0]
+}
+
+abstract fun interface io.github.yuroyami.kiteimage/SizeSource { // io.github.yuroyami.kiteimage/SizeSource|null[0]
+    abstract suspend fun size(): io.github.yuroyami.kiteimage/PixelSize // io.github.yuroyami.kiteimage/SizeSource.size|size(){}[0]
+}
+
+abstract interface <#A: kotlin/Any> io.github.yuroyami.kiteimage/ImageAnalyzer { // io.github.yuroyami.kiteimage/ImageAnalyzer|null[0]
+    abstract val key // io.github.yuroyami.kiteimage/ImageAnalyzer.key|{}key[0]
+        abstract fun <get-key>(): kotlin/String // io.github.yuroyami.kiteimage/ImageAnalyzer.key.<get-key>|<get-key>(){}[0]
+
+    abstract suspend fun analyze(io.github.yuroyami.kitecanvas.pixels/PixelBuffer): #A // io.github.yuroyami.kiteimage/ImageAnalyzer.analyze|analyze(io.github.yuroyami.kitecanvas.pixels.PixelBuffer){}[0]
+}
+
+abstract interface io.github.yuroyami.kiteimage/AnimatedImage : io.github.yuroyami.kiteimage/LoadedImage { // io.github.yuroyami.kiteimage/AnimatedImage|null[0]
+    abstract val duration // io.github.yuroyami.kiteimage/AnimatedImage.duration|{}duration[0]
+        abstract fun <get-duration>(): kotlin.time/Duration // io.github.yuroyami.kiteimage/AnimatedImage.duration.<get-duration>|<get-duration>(){}[0]
+    abstract val frameCount // io.github.yuroyami.kiteimage/AnimatedImage.frameCount|{}frameCount[0]
+        abstract fun <get-frameCount>(): kotlin/Int // io.github.yuroyami.kiteimage/AnimatedImage.frameCount.<get-frameCount>|<get-frameCount>(){}[0]
+    abstract val repeat // io.github.yuroyami.kiteimage/AnimatedImage.repeat|{}repeat[0]
+        abstract fun <get-repeat>(): io.github.yuroyami.kiteimage/Repeat // io.github.yuroyami.kiteimage/AnimatedImage.repeat.<get-repeat>|<get-repeat>(){}[0]
+
+    abstract fun delayOf(kotlin/Int): kotlin.time/Duration // io.github.yuroyami.kiteimage/AnimatedImage.delayOf|delayOf(kotlin.Int){}[0]
+    abstract fun frame(kotlin/Int): io.github.yuroyami.kiteimage/RasterImage // io.github.yuroyami.kiteimage/AnimatedImage.frame|frame(kotlin.Int){}[0]
+}
+
+abstract interface io.github.yuroyami.kiteimage/ByteSource { // io.github.yuroyami.kiteimage/ByteSource|null[0]
+    abstract val size // io.github.yuroyami.kiteimage/ByteSource.size|{}size[0]
+        abstract fun <get-size>(): kotlin/Long? // io.github.yuroyami.kiteimage/ByteSource.size.<get-size>|<get-size>(){}[0]
+    open val path // io.github.yuroyami.kiteimage/ByteSource.path|{}path[0]
+        open fun <get-path>(): kotlin/String? // io.github.yuroyami.kiteimage/ByteSource.path.<get-path>|<get-path>(){}[0]
+
+    abstract suspend fun readAll(): kotlin/ByteArray // io.github.yuroyami.kiteimage/ByteSource.readAll|readAll(){}[0]
+}
+
+abstract interface io.github.yuroyami.kiteimage/DiskStore { // io.github.yuroyami.kiteimage/DiskStore|null[0]
+    abstract val byteSize // io.github.yuroyami.kiteimage/DiskStore.byteSize|{}byteSize[0]
+        abstract fun <get-byteSize>(): kotlin/Long // io.github.yuroyami.kiteimage/DiskStore.byteSize.<get-byteSize>|<get-byteSize>(){}[0]
+    abstract val maxBytes // io.github.yuroyami.kiteimage/DiskStore.maxBytes|{}maxBytes[0]
+        abstract fun <get-maxBytes>(): kotlin/Long // io.github.yuroyami.kiteimage/DiskStore.maxBytes.<get-maxBytes>|<get-maxBytes>(){}[0]
+
+    abstract fun entries(): kotlin.collections/List<io.github.yuroyami.kiteimage/StoredInfo> // io.github.yuroyami.kiteimage/DiskStore.entries|entries(){}[0]
+    abstract fun info(kotlin/Any?): io.github.yuroyami.kiteimage/StoredInfo? // io.github.yuroyami.kiteimage/DiskStore.info|info(kotlin.Any?){}[0]
+    abstract fun pinned(): kotlin.collections/List<io.github.yuroyami.kiteimage/StoredInfo> // io.github.yuroyami.kiteimage/DiskStore.pinned|pinned(){}[0]
+    abstract suspend fun clear() // io.github.yuroyami.kiteimage/DiskStore.clear|clear(){}[0]
+    abstract suspend fun file(kotlin/Any?): io.github.yuroyami.kiteimage/ImageFile? // io.github.yuroyami.kiteimage/DiskStore.file|file(kotlin.Any?){}[0]
+    abstract suspend fun pin(kotlin/Any?) // io.github.yuroyami.kiteimage/DiskStore.pin|pin(kotlin.Any?){}[0]
+    abstract suspend fun put(kotlin/Any?, kotlin/ByteArray) // io.github.yuroyami.kiteimage/DiskStore.put|put(kotlin.Any?;kotlin.ByteArray){}[0]
+    abstract suspend fun remove(kotlin/Function1<io.github.yuroyami.kiteimage/StoredInfo, kotlin/Boolean>): kotlin/Int // io.github.yuroyami.kiteimage/DiskStore.remove|remove(kotlin.Function1<io.github.yuroyami.kiteimage.StoredInfo,kotlin.Boolean>){}[0]
+    abstract suspend fun unpin(kotlin/Any?) // io.github.yuroyami.kiteimage/DiskStore.unpin|unpin(kotlin.Any?){}[0]
+}
+
+abstract interface io.github.yuroyami.kiteimage/HttpResponse { // io.github.yuroyami.kiteimage/HttpResponse|null[0]
+    abstract val headers // io.github.yuroyami.kiteimage/HttpResponse.headers|{}headers[0]
+        abstract fun <get-headers>(): io.github.yuroyami.kiteimage/HttpHeaders // io.github.yuroyami.kiteimage/HttpResponse.headers.<get-headers>|<get-headers>(){}[0]
+    abstract val status // io.github.yuroyami.kiteimage/HttpResponse.status|{}status[0]
+        abstract fun <get-status>(): kotlin/Int // io.github.yuroyami.kiteimage/HttpResponse.status.<get-status>|<get-status>(){}[0]
+    abstract val url // io.github.yuroyami.kiteimage/HttpResponse.url|{}url[0]
+        abstract fun <get-url>(): kotlin/String // io.github.yuroyami.kiteimage/HttpResponse.url.<get-url>|<get-url>(){}[0]
+
+    abstract suspend fun read(kotlin/ByteArray, kotlin/Int, kotlin/Int): kotlin/Int // io.github.yuroyami.kiteimage/HttpResponse.read|read(kotlin.ByteArray;kotlin.Int;kotlin.Int){}[0]
+}
+
+abstract interface io.github.yuroyami.kiteimage/HttpTransport { // io.github.yuroyami.kiteimage/HttpTransport|null[0]
+    abstract suspend fun <#A1: kotlin/Any?> execute(io.github.yuroyami.kiteimage/HttpRequest, kotlin.coroutines/SuspendFunction1<io.github.yuroyami.kiteimage/HttpResponse, #A1>): #A1 // io.github.yuroyami.kiteimage/HttpTransport.execute|execute(io.github.yuroyami.kiteimage.HttpRequest;kotlin.coroutines.SuspendFunction1<io.github.yuroyami.kiteimage.HttpResponse,0:0>){0§<kotlin.Any?>}[0]
+}
+
+abstract interface io.github.yuroyami.kiteimage/ImageEngine { // io.github.yuroyami.kiteimage/ImageEngine|null[0]
+    abstract val name // io.github.yuroyami.kiteimage/ImageEngine.name|{}name[0]
+        abstract fun <get-name>(): kotlin/String // io.github.yuroyami.kiteimage/ImageEngine.name.<get-name>|<get-name>(){}[0]
+    open val isMemorySafe // io.github.yuroyami.kiteimage/ImageEngine.isMemorySafe|{}isMemorySafe[0]
+        open fun <get-isMemorySafe>(): kotlin/Boolean // io.github.yuroyami.kiteimage/ImageEngine.isMemorySafe.<get-isMemorySafe>|<get-isMemorySafe>(){}[0]
+
+    abstract fun support(io.github.yuroyami.kiteimage/ImageInfo): io.github.yuroyami.kiteimage/Support // io.github.yuroyami.kiteimage/ImageEngine.support|support(io.github.yuroyami.kiteimage.ImageInfo){}[0]
+    abstract suspend fun decode(io.github.yuroyami.kiteimage/ByteSource, io.github.yuroyami.kiteimage/ImageInfo, io.github.yuroyami.kiteimage/DecodeSpec): io.github.yuroyami.kiteimage/LoadedImage // io.github.yuroyami.kiteimage/ImageEngine.decode|decode(io.github.yuroyami.kiteimage.ByteSource;io.github.yuroyami.kiteimage.ImageInfo;io.github.yuroyami.kiteimage.DecodeSpec){}[0]
+    open suspend fun probe(kotlin/ByteArray, io.github.yuroyami.kiteimage/ImageFormat): io.github.yuroyami.kiteimage/ImageInfo? // io.github.yuroyami.kiteimage/ImageEngine.probe|probe(kotlin.ByteArray;io.github.yuroyami.kiteimage.ImageFormat){}[0]
+}
+
+abstract interface io.github.yuroyami.kiteimage/ImageLoader : kotlin/AutoCloseable { // io.github.yuroyami.kiteimage/ImageLoader|null[0]
+    abstract val memory // io.github.yuroyami.kiteimage/ImageLoader.memory|{}memory[0]
+        abstract fun <get-memory>(): io.github.yuroyami.kiteimage/MemoryStore // io.github.yuroyami.kiteimage/ImageLoader.memory.<get-memory>|<get-memory>(){}[0]
+    abstract val stats // io.github.yuroyami.kiteimage/ImageLoader.stats|{}stats[0]
+        abstract fun <get-stats>(): io.github.yuroyami.kiteimage/LoaderStats // io.github.yuroyami.kiteimage/ImageLoader.stats.<get-stats>|<get-stats>(){}[0]
+    abstract val store // io.github.yuroyami.kiteimage/ImageLoader.store|{}store[0]
+        abstract fun <get-store>(): io.github.yuroyami.kiteimage/DiskStore? // io.github.yuroyami.kiteimage/ImageLoader.store.<get-store>|<get-store>(){}[0]
+
+    abstract fun copy(kotlin/Function1<io.github.yuroyami.kiteimage/ImageLoaderBuilder, kotlin/Unit>): io.github.yuroyami.kiteimage/ImageLoader // io.github.yuroyami.kiteimage/ImageLoader.copy|copy(kotlin.Function1<io.github.yuroyami.kiteimage.ImageLoaderBuilder,kotlin.Unit>){}[0]
+    abstract fun enqueue(kotlin/Any?, kotlin.coroutines/CoroutineContext = ..., io.github.yuroyami.kiteimage/ImageTarget): io.github.yuroyami.kiteimage/LoadHandle // io.github.yuroyami.kiteimage/ImageLoader.enqueue|enqueue(kotlin.Any?;kotlin.coroutines.CoroutineContext;io.github.yuroyami.kiteimage.ImageTarget){}[0]
+    abstract fun load(kotlin/Any?): kotlinx.coroutines.flow/Flow<io.github.yuroyami.kiteimage/ImageEvent> // io.github.yuroyami.kiteimage/ImageLoader.load|load(kotlin.Any?){}[0]
+    abstract fun peek(kotlin/Any?, io.github.yuroyami.kiteimage/PixelSize? = ...): io.github.yuroyami.kiteimage/MemoryAnswer // io.github.yuroyami.kiteimage/ImageLoader.peek|peek(kotlin.Any?;io.github.yuroyami.kiteimage.PixelSize?){}[0]
+    abstract fun prefetch(kotlin/Any?, io.github.yuroyami.kiteimage/CacheLevel = ...): io.github.yuroyami.kiteimage/LoadHandle // io.github.yuroyami.kiteimage/ImageLoader.prefetch|prefetch(kotlin.Any?;io.github.yuroyami.kiteimage.CacheLevel){}[0]
+    abstract suspend fun awaitIdle() // io.github.yuroyami.kiteimage/ImageLoader.awaitIdle|awaitIdle(){}[0]
+    abstract suspend fun clear(kotlin/String) // io.github.yuroyami.kiteimage/ImageLoader.clear|clear(kotlin.String){}[0]
+    abstract suspend fun download(kotlin/Any?): io.github.yuroyami.kiteimage/ImageFile // io.github.yuroyami.kiteimage/ImageLoader.download|download(kotlin.Any?){}[0]
+    abstract suspend fun execute(kotlin/Any?): io.github.yuroyami.kiteimage/ImageResult // io.github.yuroyami.kiteimage/ImageLoader.execute|execute(kotlin.Any?){}[0]
+    abstract suspend fun explain(kotlin/Any?, io.github.yuroyami.kiteimage/PixelSize? = ...): io.github.yuroyami.kiteimage/Plan // io.github.yuroyami.kiteimage/ImageLoader.explain|explain(kotlin.Any?;io.github.yuroyami.kiteimage.PixelSize?){}[0]
+    abstract suspend fun image(kotlin/Any?): io.github.yuroyami.kiteimage/LoadedImage // io.github.yuroyami.kiteimage/ImageLoader.image|image(kotlin.Any?){}[0]
+
+    final object Companion { // io.github.yuroyami.kiteimage/ImageLoader.Companion|null[0]
+        final var default // io.github.yuroyami.kiteimage/ImageLoader.Companion.default|{}default[0]
+            final fun <get-default>(): io.github.yuroyami.kiteimage/ImageLoader // io.github.yuroyami.kiteimage/ImageLoader.Companion.default.<get-default>|<get-default>(){}[0]
+            final fun <set-default>(io.github.yuroyami.kiteimage/ImageLoader) // io.github.yuroyami.kiteimage/ImageLoader.Companion.default.<set-default>|<set-default>(io.github.yuroyami.kiteimage.ImageLoader){}[0]
+
+        final fun configure(kotlin/Function1<io.github.yuroyami.kiteimage/ImageLoaderBuilder, kotlin/Unit>) // io.github.yuroyami.kiteimage/ImageLoader.Companion.configure|configure(kotlin.Function1<io.github.yuroyami.kiteimage.ImageLoaderBuilder,kotlin.Unit>){}[0]
+    }
+}
+
+abstract interface io.github.yuroyami.kiteimage/LoadHandle { // io.github.yuroyami.kiteimage/LoadHandle|null[0]
+    abstract val job // io.github.yuroyami.kiteimage/LoadHandle.job|{}job[0]
+        abstract fun <get-job>(): kotlinx.coroutines/Job // io.github.yuroyami.kiteimage/LoadHandle.job.<get-job>|<get-job>(){}[0]
+    open val isActive // io.github.yuroyami.kiteimage/LoadHandle.isActive|{}isActive[0]
+        open fun <get-isActive>(): kotlin/Boolean // io.github.yuroyami.kiteimage/LoadHandle.isActive.<get-isActive>|<get-isActive>(){}[0]
+
+    abstract var priority // io.github.yuroyami.kiteimage/LoadHandle.priority|{}priority[0]
+        abstract fun <get-priority>(): io.github.yuroyami.kiteimage/Priority // io.github.yuroyami.kiteimage/LoadHandle.priority.<get-priority>|<get-priority>(){}[0]
+        abstract fun <set-priority>(io.github.yuroyami.kiteimage/Priority) // io.github.yuroyami.kiteimage/LoadHandle.priority.<set-priority>|<set-priority>(io.github.yuroyami.kiteimage.Priority){}[0]
+
+    open fun cancel() // io.github.yuroyami.kiteimage/LoadHandle.cancel|cancel(){}[0]
+}
+
+abstract interface io.github.yuroyami.kiteimage/LoadObserver { // io.github.yuroyami.kiteimage/LoadObserver|null[0]
+    open fun onEvent(io.github.yuroyami.kiteimage/ImageRequest, io.github.yuroyami.kiteimage/ImageEvent) // io.github.yuroyami.kiteimage/LoadObserver.onEvent|onEvent(io.github.yuroyami.kiteimage.ImageRequest;io.github.yuroyami.kiteimage.ImageEvent){}[0]
+    open fun onEvicted(kotlin/String, kotlin/Long) // io.github.yuroyami.kiteimage/LoadObserver.onEvicted|onEvicted(kotlin.String;kotlin.Long){}[0]
+}
+
+abstract interface io.github.yuroyami.kiteimage/LoadedImage { // io.github.yuroyami.kiteimage/LoadedImage|null[0]
+    abstract val byteSize // io.github.yuroyami.kiteimage/LoadedImage.byteSize|{}byteSize[0]
+        abstract fun <get-byteSize>(): kotlin/Long // io.github.yuroyami.kiteimage/LoadedImage.byteSize.<get-byteSize>|<get-byteSize>(){}[0]
+    abstract val height // io.github.yuroyami.kiteimage/LoadedImage.height|{}height[0]
+        abstract fun <get-height>(): kotlin/Int // io.github.yuroyami.kiteimage/LoadedImage.height.<get-height>|<get-height>(){}[0]
+    abstract val info // io.github.yuroyami.kiteimage/LoadedImage.info|{}info[0]
+        abstract fun <get-info>(): io.github.yuroyami.kiteimage/ImageInfo // io.github.yuroyami.kiteimage/LoadedImage.info.<get-info>|<get-info>(){}[0]
+    abstract val width // io.github.yuroyami.kiteimage/LoadedImage.width|{}width[0]
+        abstract fun <get-width>(): kotlin/Int // io.github.yuroyami.kiteimage/LoadedImage.width.<get-width>|<get-width>(){}[0]
+}
+
+abstract interface io.github.yuroyami.kiteimage/LoaderStats { // io.github.yuroyami.kiteimage/LoaderStats|null[0]
+    abstract val decodes // io.github.yuroyami.kiteimage/LoaderStats.decodes|{}decodes[0]
+        abstract fun <get-decodes>(): kotlin/Long // io.github.yuroyami.kiteimage/LoaderStats.decodes.<get-decodes>|<get-decodes>(){}[0]
+    abstract val diskHits // io.github.yuroyami.kiteimage/LoaderStats.diskHits|{}diskHits[0]
+        abstract fun <get-diskHits>(): kotlin/Long // io.github.yuroyami.kiteimage/LoaderStats.diskHits.<get-diskHits>|<get-diskHits>(){}[0]
+    abstract val downloadedBytes // io.github.yuroyami.kiteimage/LoaderStats.downloadedBytes|{}downloadedBytes[0]
+        abstract fun <get-downloadedBytes>(): kotlin/Long // io.github.yuroyami.kiteimage/LoaderStats.downloadedBytes.<get-downloadedBytes>|<get-downloadedBytes>(){}[0]
+    abstract val downloads // io.github.yuroyami.kiteimage/LoaderStats.downloads|{}downloads[0]
+        abstract fun <get-downloads>(): kotlin/Long // io.github.yuroyami.kiteimage/LoaderStats.downloads.<get-downloads>|<get-downloads>(){}[0]
+    abstract val errors // io.github.yuroyami.kiteimage/LoaderStats.errors|{}errors[0]
+        abstract fun <get-errors>(): kotlin.collections/Map<kotlin/String, kotlin/Long> // io.github.yuroyami.kiteimage/LoaderStats.errors.<get-errors>|<get-errors>(){}[0]
+    abstract val memoryHits // io.github.yuroyami.kiteimage/LoaderStats.memoryHits|{}memoryHits[0]
+        abstract fun <get-memoryHits>(): kotlin/Long // io.github.yuroyami.kiteimage/LoaderStats.memoryHits.<get-memoryHits>|<get-memoryHits>(){}[0]
+}
+
+abstract interface io.github.yuroyami.kiteimage/MemoryStore { // io.github.yuroyami.kiteimage/MemoryStore|null[0]
+    abstract val byteSize // io.github.yuroyami.kiteimage/MemoryStore.byteSize|{}byteSize[0]
+        abstract fun <get-byteSize>(): kotlin/Long // io.github.yuroyami.kiteimage/MemoryStore.byteSize.<get-byteSize>|<get-byteSize>(){}[0]
+    abstract val entries // io.github.yuroyami.kiteimage/MemoryStore.entries|{}entries[0]
+        abstract fun <get-entries>(): kotlin.collections/List<io.github.yuroyami.kiteimage/MemoryStore.Entry> // io.github.yuroyami.kiteimage/MemoryStore.entries.<get-entries>|<get-entries>(){}[0]
+
+    abstract var maxBytes // io.github.yuroyami.kiteimage/MemoryStore.maxBytes|{}maxBytes[0]
+        abstract fun <get-maxBytes>(): kotlin/Long // io.github.yuroyami.kiteimage/MemoryStore.maxBytes.<get-maxBytes>|<get-maxBytes>(){}[0]
+        abstract fun <set-maxBytes>(kotlin/Long) // io.github.yuroyami.kiteimage/MemoryStore.maxBytes.<set-maxBytes>|<set-maxBytes>(kotlin.Long){}[0]
+
+    abstract fun clear() // io.github.yuroyami.kiteimage/MemoryStore.clear|clear(){}[0]
+    abstract fun put(io.github.yuroyami.kiteimage/ImageRequest, io.github.yuroyami.kiteimage/LoadedImage) // io.github.yuroyami.kiteimage/MemoryStore.put|put(io.github.yuroyami.kiteimage.ImageRequest;io.github.yuroyami.kiteimage.LoadedImage){}[0]
+    abstract fun remove(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/MemoryStore.remove|remove(kotlin.Any?){}[0]
+    abstract fun sizes(kotlin/Any?): kotlin.collections/List<io.github.yuroyami.kiteimage/LoadedImage> // io.github.yuroyami.kiteimage/MemoryStore.sizes|sizes(kotlin.Any?){}[0]
+    abstract fun trimTo(kotlin/Long) // io.github.yuroyami.kiteimage/MemoryStore.trimTo|trimTo(kotlin.Long){}[0]
+
+    final class Entry { // io.github.yuroyami.kiteimage/MemoryStore.Entry|null[0]
+        constructor <init>(kotlin/String, io.github.yuroyami.kiteimage/PixelSize, kotlin/Long) // io.github.yuroyami.kiteimage/MemoryStore.Entry.<init>|<init>(kotlin.String;io.github.yuroyami.kiteimage.PixelSize;kotlin.Long){}[0]
+
+        final val byteSize // io.github.yuroyami.kiteimage/MemoryStore.Entry.byteSize|{}byteSize[0]
+            final fun <get-byteSize>(): kotlin/Long // io.github.yuroyami.kiteimage/MemoryStore.Entry.byteSize.<get-byteSize>|<get-byteSize>(){}[0]
+        final val key // io.github.yuroyami.kiteimage/MemoryStore.Entry.key|{}key[0]
+            final fun <get-key>(): kotlin/String // io.github.yuroyami.kiteimage/MemoryStore.Entry.key.<get-key>|<get-key>(){}[0]
+        final val size // io.github.yuroyami.kiteimage/MemoryStore.Entry.size|{}size[0]
+            final fun <get-size>(): io.github.yuroyami.kiteimage/PixelSize // io.github.yuroyami.kiteimage/MemoryStore.Entry.size.<get-size>|<get-size>(){}[0]
+    }
+}
+
+abstract interface io.github.yuroyami.kiteimage/RasterImage : io.github.yuroyami.kiteimage/LoadedImage { // io.github.yuroyami.kiteimage/RasterImage|null[0]
+    abstract suspend fun toPixels(): io.github.yuroyami.kitecanvas.pixels/PixelBuffer // io.github.yuroyami.kiteimage/RasterImage.toPixels|toPixels(){}[0]
+}
+
+abstract interface io.github.yuroyami.kiteimage/StoreCipher { // io.github.yuroyami.kiteimage/StoreCipher|null[0]
+    abstract fun decrypt(kotlin/ByteArray): kotlin/ByteArray // io.github.yuroyami.kiteimage/StoreCipher.decrypt|decrypt(kotlin.ByteArray){}[0]
+    abstract fun encrypt(kotlin/ByteArray): kotlin/ByteArray // io.github.yuroyami.kiteimage/StoreCipher.encrypt|encrypt(kotlin.ByteArray){}[0]
+}
+
+sealed interface io.github.yuroyami.kiteimage/CacheRule { // io.github.yuroyami.kiteimage/CacheRule|null[0]
+    final class AtLeast : io.github.yuroyami.kiteimage/CacheRule { // io.github.yuroyami.kiteimage/CacheRule.AtLeast|null[0]
+        constructor <init>(kotlin.time/Duration) // io.github.yuroyami.kiteimage/CacheRule.AtLeast.<init>|<init>(kotlin.time.Duration){}[0]
+
+        final val time // io.github.yuroyami.kiteimage/CacheRule.AtLeast.time|{}time[0]
+            final fun <get-time>(): kotlin.time/Duration // io.github.yuroyami.kiteimage/CacheRule.AtLeast.time.<get-time>|<get-time>(){}[0]
+
+        final fun component1(): kotlin.time/Duration // io.github.yuroyami.kiteimage/CacheRule.AtLeast.component1|component1(){}[0]
+        final fun copy(kotlin.time/Duration = ...): io.github.yuroyami.kiteimage/CacheRule.AtLeast // io.github.yuroyami.kiteimage/CacheRule.AtLeast.copy|copy(kotlin.time.Duration){}[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/CacheRule.AtLeast.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage/CacheRule.AtLeast.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/CacheRule.AtLeast.toString|toString(){}[0]
+    }
+
+    final class Fixed : io.github.yuroyami.kiteimage/CacheRule { // io.github.yuroyami.kiteimage/CacheRule.Fixed|null[0]
+        constructor <init>(kotlin.time/Duration) // io.github.yuroyami.kiteimage/CacheRule.Fixed.<init>|<init>(kotlin.time.Duration){}[0]
+
+        final val time // io.github.yuroyami.kiteimage/CacheRule.Fixed.time|{}time[0]
+            final fun <get-time>(): kotlin.time/Duration // io.github.yuroyami.kiteimage/CacheRule.Fixed.time.<get-time>|<get-time>(){}[0]
+
+        final fun component1(): kotlin.time/Duration // io.github.yuroyami.kiteimage/CacheRule.Fixed.component1|component1(){}[0]
+        final fun copy(kotlin.time/Duration = ...): io.github.yuroyami.kiteimage/CacheRule.Fixed // io.github.yuroyami.kiteimage/CacheRule.Fixed.copy|copy(kotlin.time.Duration){}[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/CacheRule.Fixed.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage/CacheRule.Fixed.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/CacheRule.Fixed.toString|toString(){}[0]
+    }
+
+    final object Forever : io.github.yuroyami.kiteimage/CacheRule { // io.github.yuroyami.kiteimage/CacheRule.Forever|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/CacheRule.Forever.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage/CacheRule.Forever.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/CacheRule.Forever.toString|toString(){}[0]
+    }
+
+    final object Http : io.github.yuroyami.kiteimage/CacheRule { // io.github.yuroyami.kiteimage/CacheRule.Http|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/CacheRule.Http.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage/CacheRule.Http.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/CacheRule.Http.toString|toString(){}[0]
+    }
+}
+
+sealed interface io.github.yuroyami.kiteimage/ImageEvent { // io.github.yuroyami.kiteimage/ImageEvent|null[0]
+    final class Failure : io.github.yuroyami.kiteimage/ImageEvent { // io.github.yuroyami.kiteimage/ImageEvent.Failure|null[0]
+        constructor <init>(io.github.yuroyami.kiteimage/ImageError, io.github.yuroyami.kiteimage/LoadedImage?, io.github.yuroyami.kiteimage/Trace) // io.github.yuroyami.kiteimage/ImageEvent.Failure.<init>|<init>(io.github.yuroyami.kiteimage.ImageError;io.github.yuroyami.kiteimage.LoadedImage?;io.github.yuroyami.kiteimage.Trace){}[0]
+
+        final val error // io.github.yuroyami.kiteimage/ImageEvent.Failure.error|{}error[0]
+            final fun <get-error>(): io.github.yuroyami.kiteimage/ImageError // io.github.yuroyami.kiteimage/ImageEvent.Failure.error.<get-error>|<get-error>(){}[0]
+        final val stillShown // io.github.yuroyami.kiteimage/ImageEvent.Failure.stillShown|{}stillShown[0]
+            final fun <get-stillShown>(): io.github.yuroyami.kiteimage/LoadedImage? // io.github.yuroyami.kiteimage/ImageEvent.Failure.stillShown.<get-stillShown>|<get-stillShown>(){}[0]
+        final val trace // io.github.yuroyami.kiteimage/ImageEvent.Failure.trace|{}trace[0]
+            final fun <get-trace>(): io.github.yuroyami.kiteimage/Trace // io.github.yuroyami.kiteimage/ImageEvent.Failure.trace.<get-trace>|<get-trace>(){}[0]
+    }
+
+    final class Preview : io.github.yuroyami.kiteimage/ImageEvent { // io.github.yuroyami.kiteimage/ImageEvent.Preview|null[0]
+        constructor <init>(io.github.yuroyami.kiteimage/LoadedImage) // io.github.yuroyami.kiteimage/ImageEvent.Preview.<init>|<init>(io.github.yuroyami.kiteimage.LoadedImage){}[0]
+
+        final val image // io.github.yuroyami.kiteimage/ImageEvent.Preview.image|{}image[0]
+            final fun <get-image>(): io.github.yuroyami.kiteimage/LoadedImage // io.github.yuroyami.kiteimage/ImageEvent.Preview.image.<get-image>|<get-image>(){}[0]
+    }
+
+    final class Progress : io.github.yuroyami.kiteimage/ImageEvent { // io.github.yuroyami.kiteimage/ImageEvent.Progress|null[0]
+        constructor <init>(kotlin/Long, kotlin/Long?) // io.github.yuroyami.kiteimage/ImageEvent.Progress.<init>|<init>(kotlin.Long;kotlin.Long?){}[0]
+
+        final val received // io.github.yuroyami.kiteimage/ImageEvent.Progress.received|{}received[0]
+            final fun <get-received>(): kotlin/Long // io.github.yuroyami.kiteimage/ImageEvent.Progress.received.<get-received>|<get-received>(){}[0]
+        final val total // io.github.yuroyami.kiteimage/ImageEvent.Progress.total|{}total[0]
+            final fun <get-total>(): kotlin/Long? // io.github.yuroyami.kiteimage/ImageEvent.Progress.total.<get-total>|<get-total>(){}[0]
+    }
+
+    final class Success : io.github.yuroyami.kiteimage/ImageEvent { // io.github.yuroyami.kiteimage/ImageEvent.Success|null[0]
+        constructor <init>(io.github.yuroyami.kiteimage/LoadedImage, kotlin/Boolean, io.github.yuroyami.kiteimage/Trace) // io.github.yuroyami.kiteimage/ImageEvent.Success.<init>|<init>(io.github.yuroyami.kiteimage.LoadedImage;kotlin.Boolean;io.github.yuroyami.kiteimage.Trace){}[0]
+
+        final val image // io.github.yuroyami.kiteimage/ImageEvent.Success.image|{}image[0]
+            final fun <get-image>(): io.github.yuroyami.kiteimage/LoadedImage // io.github.yuroyami.kiteimage/ImageEvent.Success.image.<get-image>|<get-image>(){}[0]
+        final val isStale // io.github.yuroyami.kiteimage/ImageEvent.Success.isStale|{}isStale[0]
+            final fun <get-isStale>(): kotlin/Boolean // io.github.yuroyami.kiteimage/ImageEvent.Success.isStale.<get-isStale>|<get-isStale>(){}[0]
+        final val trace // io.github.yuroyami.kiteimage/ImageEvent.Success.trace|{}trace[0]
+            final fun <get-trace>(): io.github.yuroyami.kiteimage/Trace // io.github.yuroyami.kiteimage/ImageEvent.Success.trace.<get-trace>|<get-trace>(){}[0]
+    }
+}
+
+sealed interface io.github.yuroyami.kiteimage/ImageSource { // io.github.yuroyami.kiteimage/ImageSource|null[0]
+    abstract val key // io.github.yuroyami.kiteimage/ImageSource.key|{}key[0]
+        abstract fun <get-key>(): kotlin/String // io.github.yuroyami.kiteimage/ImageSource.key.<get-key>|<get-key>(){}[0]
+    open val host // io.github.yuroyami.kiteimage/ImageSource.host|{}host[0]
+        open fun <get-host>(): kotlin/String? // io.github.yuroyami.kiteimage/ImageSource.host.<get-host>|<get-host>(){}[0]
+
+    abstract interface Custom : io.github.yuroyami.kiteimage/ImageSource { // io.github.yuroyami.kiteimage/ImageSource.Custom|null[0]
+        abstract suspend fun open(): io.github.yuroyami.kiteimage/ByteSource // io.github.yuroyami.kiteimage/ImageSource.Custom.open|open(){}[0]
+    }
+
+    final class Bytes : io.github.yuroyami.kiteimage/ImageSource { // io.github.yuroyami.kiteimage/ImageSource.Bytes|null[0]
+        constructor <init>(kotlin/ByteArray) // io.github.yuroyami.kiteimage/ImageSource.Bytes.<init>|<init>(kotlin.ByteArray){}[0]
+        constructor <init>(kotlin/String, kotlin.coroutines/SuspendFunction0<kotlin/ByteArray>) // io.github.yuroyami.kiteimage/ImageSource.Bytes.<init>|<init>(kotlin.String;kotlin.coroutines.SuspendFunction0<kotlin.ByteArray>){}[0]
+
+        final val key // io.github.yuroyami.kiteimage/ImageSource.Bytes.key|{}key[0]
+            final fun <get-key>(): kotlin/String // io.github.yuroyami.kiteimage/ImageSource.Bytes.key.<get-key>|<get-key>(){}[0]
+        final val read // io.github.yuroyami.kiteimage/ImageSource.Bytes.read|{}read[0]
+            final fun <get-read>(): kotlin.coroutines/SuspendFunction0<kotlin/ByteArray> // io.github.yuroyami.kiteimage/ImageSource.Bytes.read.<get-read>|<get-read>(){}[0]
+
+        final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/ImageSource.Bytes.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage/ImageSource.Bytes.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/ImageSource.Bytes.toString|toString(){}[0]
+    }
+
+    final class File : io.github.yuroyami.kiteimage/ImageSource { // io.github.yuroyami.kiteimage/ImageSource.File|null[0]
+        constructor <init>(kotlin/String) // io.github.yuroyami.kiteimage/ImageSource.File.<init>|<init>(kotlin.String){}[0]
+
+        final val key // io.github.yuroyami.kiteimage/ImageSource.File.key|{}key[0]
+            final fun <get-key>(): kotlin/String // io.github.yuroyami.kiteimage/ImageSource.File.key.<get-key>|<get-key>(){}[0]
+        final val path // io.github.yuroyami.kiteimage/ImageSource.File.path|{}path[0]
+            final fun <get-path>(): kotlin/String // io.github.yuroyami.kiteimage/ImageSource.File.path.<get-path>|<get-path>(){}[0]
+
+        final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/ImageSource.File.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage/ImageSource.File.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/ImageSource.File.toString|toString(){}[0]
+    }
+
+    final class Responsive : io.github.yuroyami.kiteimage/ImageSource { // io.github.yuroyami.kiteimage/ImageSource.Responsive|null[0]
+        constructor <init>(kotlin.collections/List<kotlin/Pair<kotlin/String, kotlin/Int>>) // io.github.yuroyami.kiteimage/ImageSource.Responsive.<init>|<init>(kotlin.collections.List<kotlin.Pair<kotlin.String,kotlin.Int>>){}[0]
+
+        final val host // io.github.yuroyami.kiteimage/ImageSource.Responsive.host|{}host[0]
+            final fun <get-host>(): kotlin/String? // io.github.yuroyami.kiteimage/ImageSource.Responsive.host.<get-host>|<get-host>(){}[0]
+        final val key // io.github.yuroyami.kiteimage/ImageSource.Responsive.key|{}key[0]
+            final fun <get-key>(): kotlin/String // io.github.yuroyami.kiteimage/ImageSource.Responsive.key.<get-key>|<get-key>(){}[0]
+        final val widths // io.github.yuroyami.kiteimage/ImageSource.Responsive.widths|{}widths[0]
+            final fun <get-widths>(): kotlin.collections/List<kotlin/Pair<kotlin/String, kotlin/Int>> // io.github.yuroyami.kiteimage/ImageSource.Responsive.widths.<get-widths>|<get-widths>(){}[0]
+
+        final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/ImageSource.Responsive.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage/ImageSource.Responsive.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/ImageSource.Responsive.toString|toString(){}[0]
+    }
+
+    final class Url : io.github.yuroyami.kiteimage/ImageSource { // io.github.yuroyami.kiteimage/ImageSource.Url|null[0]
+        constructor <init>(kotlin/String) // io.github.yuroyami.kiteimage/ImageSource.Url.<init>|<init>(kotlin.String){}[0]
+
+        final val host // io.github.yuroyami.kiteimage/ImageSource.Url.host|{}host[0]
+            final fun <get-host>(): kotlin/String? // io.github.yuroyami.kiteimage/ImageSource.Url.host.<get-host>|<get-host>(){}[0]
+        final val key // io.github.yuroyami.kiteimage/ImageSource.Url.key|{}key[0]
+            final fun <get-key>(): kotlin/String // io.github.yuroyami.kiteimage/ImageSource.Url.key.<get-key>|<get-key>(){}[0]
+        final val url // io.github.yuroyami.kiteimage/ImageSource.Url.url|{}url[0]
+            final fun <get-url>(): kotlin/String // io.github.yuroyami.kiteimage/ImageSource.Url.url.<get-url>|<get-url>(){}[0]
+
+        final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/ImageSource.Url.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage/ImageSource.Url.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/ImageSource.Url.toString|toString(){}[0]
+    }
+}
+
+sealed interface io.github.yuroyami.kiteimage/MemoryAnswer { // io.github.yuroyami.kiteimage/MemoryAnswer|null[0]
+    final class Preview : io.github.yuroyami.kiteimage/MemoryAnswer { // io.github.yuroyami.kiteimage/MemoryAnswer.Preview|null[0]
+        constructor <init>(io.github.yuroyami.kiteimage/LoadedImage) // io.github.yuroyami.kiteimage/MemoryAnswer.Preview.<init>|<init>(io.github.yuroyami.kiteimage.LoadedImage){}[0]
+
+        final val image // io.github.yuroyami.kiteimage/MemoryAnswer.Preview.image|{}image[0]
+            final fun <get-image>(): io.github.yuroyami.kiteimage/LoadedImage // io.github.yuroyami.kiteimage/MemoryAnswer.Preview.image.<get-image>|<get-image>(){}[0]
+    }
+
+    final class Ready : io.github.yuroyami.kiteimage/MemoryAnswer { // io.github.yuroyami.kiteimage/MemoryAnswer.Ready|null[0]
+        constructor <init>(io.github.yuroyami.kiteimage/LoadedImage) // io.github.yuroyami.kiteimage/MemoryAnswer.Ready.<init>|<init>(io.github.yuroyami.kiteimage.LoadedImage){}[0]
+
+        final val image // io.github.yuroyami.kiteimage/MemoryAnswer.Ready.image|{}image[0]
+            final fun <get-image>(): io.github.yuroyami.kiteimage/LoadedImage // io.github.yuroyami.kiteimage/MemoryAnswer.Ready.image.<get-image>|<get-image>(){}[0]
+    }
+
+    final object None : io.github.yuroyami.kiteimage/MemoryAnswer { // io.github.yuroyami.kiteimage/MemoryAnswer.None|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/MemoryAnswer.None.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage/MemoryAnswer.None.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/MemoryAnswer.None.toString|toString(){}[0]
+    }
+}
+
+sealed interface io.github.yuroyami.kiteimage/MemoryMiss { // io.github.yuroyami.kiteimage/MemoryMiss|null[0]
+    final class WrongSize : io.github.yuroyami.kiteimage/MemoryMiss { // io.github.yuroyami.kiteimage/MemoryMiss.WrongSize|null[0]
+        constructor <init>(io.github.yuroyami.kiteimage/PixelSize, io.github.yuroyami.kiteimage/PixelTarget) // io.github.yuroyami.kiteimage/MemoryMiss.WrongSize.<init>|<init>(io.github.yuroyami.kiteimage.PixelSize;io.github.yuroyami.kiteimage.PixelTarget){}[0]
+
+        final val had // io.github.yuroyami.kiteimage/MemoryMiss.WrongSize.had|{}had[0]
+            final fun <get-had>(): io.github.yuroyami.kiteimage/PixelSize // io.github.yuroyami.kiteimage/MemoryMiss.WrongSize.had.<get-had>|<get-had>(){}[0]
+        final val wanted // io.github.yuroyami.kiteimage/MemoryMiss.WrongSize.wanted|{}wanted[0]
+            final fun <get-wanted>(): io.github.yuroyami.kiteimage/PixelTarget // io.github.yuroyami.kiteimage/MemoryMiss.WrongSize.wanted.<get-wanted>|<get-wanted>(){}[0]
+
+        final fun component1(): io.github.yuroyami.kiteimage/PixelSize // io.github.yuroyami.kiteimage/MemoryMiss.WrongSize.component1|component1(){}[0]
+        final fun component2(): io.github.yuroyami.kiteimage/PixelTarget // io.github.yuroyami.kiteimage/MemoryMiss.WrongSize.component2|component2(){}[0]
+        final fun copy(io.github.yuroyami.kiteimage/PixelSize = ..., io.github.yuroyami.kiteimage/PixelTarget = ...): io.github.yuroyami.kiteimage/MemoryMiss.WrongSize // io.github.yuroyami.kiteimage/MemoryMiss.WrongSize.copy|copy(io.github.yuroyami.kiteimage.PixelSize;io.github.yuroyami.kiteimage.PixelTarget){}[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/MemoryMiss.WrongSize.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage/MemoryMiss.WrongSize.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/MemoryMiss.WrongSize.toString|toString(){}[0]
+    }
+
+    final object ForbiddenByRequest : io.github.yuroyami.kiteimage/MemoryMiss { // io.github.yuroyami.kiteimage/MemoryMiss.ForbiddenByRequest|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/MemoryMiss.ForbiddenByRequest.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage/MemoryMiss.ForbiddenByRequest.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/MemoryMiss.ForbiddenByRequest.toString|toString(){}[0]
+    }
+
+    final object NotThere : io.github.yuroyami.kiteimage/MemoryMiss { // io.github.yuroyami.kiteimage/MemoryMiss.NotThere|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/MemoryMiss.NotThere.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage/MemoryMiss.NotThere.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/MemoryMiss.NotThere.toString|toString(){}[0]
+    }
+}
+
+sealed interface io.github.yuroyami.kiteimage/Repeat { // io.github.yuroyami.kiteimage/Repeat|null[0]
+    final class Times : io.github.yuroyami.kiteimage/Repeat { // io.github.yuroyami.kiteimage/Repeat.Times|null[0]
+        constructor <init>(kotlin/Int) // io.github.yuroyami.kiteimage/Repeat.Times.<init>|<init>(kotlin.Int){}[0]
+
+        final val count // io.github.yuroyami.kiteimage/Repeat.Times.count|{}count[0]
+            final fun <get-count>(): kotlin/Int // io.github.yuroyami.kiteimage/Repeat.Times.count.<get-count>|<get-count>(){}[0]
+
+        final fun component1(): kotlin/Int // io.github.yuroyami.kiteimage/Repeat.Times.component1|component1(){}[0]
+        final fun copy(kotlin/Int = ...): io.github.yuroyami.kiteimage/Repeat.Times // io.github.yuroyami.kiteimage/Repeat.Times.copy|copy(kotlin.Int){}[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/Repeat.Times.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage/Repeat.Times.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/Repeat.Times.toString|toString(){}[0]
+    }
+
+    final object Forever : io.github.yuroyami.kiteimage/Repeat { // io.github.yuroyami.kiteimage/Repeat.Forever|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/Repeat.Forever.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage/Repeat.Forever.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/Repeat.Forever.toString|toString(){}[0]
+    }
+
+    final object FromFile : io.github.yuroyami.kiteimage/Repeat { // io.github.yuroyami.kiteimage/Repeat.FromFile|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/Repeat.FromFile.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage/Repeat.FromFile.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/Repeat.FromFile.toString|toString(){}[0]
+    }
+}
+
+sealed interface io.github.yuroyami.kiteimage/SlotState { // io.github.yuroyami.kiteimage/SlotState|null[0]
+    final class Failed : io.github.yuroyami.kiteimage/SlotState { // io.github.yuroyami.kiteimage/SlotState.Failed|null[0]
+        constructor <init>(io.github.yuroyami.kiteimage/ImageError) // io.github.yuroyami.kiteimage/SlotState.Failed.<init>|<init>(io.github.yuroyami.kiteimage.ImageError){}[0]
+
+        final val error // io.github.yuroyami.kiteimage/SlotState.Failed.error|{}error[0]
+            final fun <get-error>(): io.github.yuroyami.kiteimage/ImageError // io.github.yuroyami.kiteimage/SlotState.Failed.error.<get-error>|<get-error>(){}[0]
+    }
+
+    final class Loading : io.github.yuroyami.kiteimage/SlotState { // io.github.yuroyami.kiteimage/SlotState.Loading|null[0]
+        constructor <init>(kotlin/Long, kotlin/Long?) // io.github.yuroyami.kiteimage/SlotState.Loading.<init>|<init>(kotlin.Long;kotlin.Long?){}[0]
+
+        final val received // io.github.yuroyami.kiteimage/SlotState.Loading.received|{}received[0]
+            final fun <get-received>(): kotlin/Long // io.github.yuroyami.kiteimage/SlotState.Loading.received.<get-received>|<get-received>(){}[0]
+        final val total // io.github.yuroyami.kiteimage/SlotState.Loading.total|{}total[0]
+            final fun <get-total>(): kotlin/Long? // io.github.yuroyami.kiteimage/SlotState.Loading.total.<get-total>|<get-total>(){}[0]
+    }
+
+    final class Showing : io.github.yuroyami.kiteimage/SlotState { // io.github.yuroyami.kiteimage/SlotState.Showing|null[0]
+        constructor <init>(kotlin/Boolean, io.github.yuroyami.kiteimage/Trace) // io.github.yuroyami.kiteimage/SlotState.Showing.<init>|<init>(kotlin.Boolean;io.github.yuroyami.kiteimage.Trace){}[0]
+
+        final val isStale // io.github.yuroyami.kiteimage/SlotState.Showing.isStale|{}isStale[0]
+            final fun <get-isStale>(): kotlin/Boolean // io.github.yuroyami.kiteimage/SlotState.Showing.isStale.<get-isStale>|<get-isStale>(){}[0]
+        final val trace // io.github.yuroyami.kiteimage/SlotState.Showing.trace|{}trace[0]
+            final fun <get-trace>(): io.github.yuroyami.kiteimage/Trace // io.github.yuroyami.kiteimage/SlotState.Showing.trace.<get-trace>|<get-trace>(){}[0]
+    }
+
+    final object Waiting : io.github.yuroyami.kiteimage/SlotState { // io.github.yuroyami.kiteimage/SlotState.Waiting|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/SlotState.Waiting.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage/SlotState.Waiting.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/SlotState.Waiting.toString|toString(){}[0]
+    }
+}
+
+abstract class io.github.yuroyami.kiteimage/ImageTransform { // io.github.yuroyami.kiteimage/ImageTransform|null[0]
+    constructor <init>() // io.github.yuroyami.kiteimage/ImageTransform.<init>|<init>(){}[0]
+
+    abstract val key // io.github.yuroyami.kiteimage/ImageTransform.key|{}key[0]
+        abstract fun <get-key>(): kotlin/String // io.github.yuroyami.kiteimage/ImageTransform.key.<get-key>|<get-key>(){}[0]
+    open val sizeIndependent // io.github.yuroyami.kiteimage/ImageTransform.sizeIndependent|{}sizeIndependent[0]
+        open fun <get-sizeIndependent>(): kotlin/Boolean // io.github.yuroyami.kiteimage/ImageTransform.sizeIndependent.<get-sizeIndependent>|<get-sizeIndependent>(){}[0]
+
+    abstract fun (io.github.yuroyami.kiteimage/PixelScope).transform() // io.github.yuroyami.kiteimage/ImageTransform.transform|transform@io.github.yuroyami.kiteimage.PixelScope(){}[0]
+    open fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/ImageTransform.equals|equals(kotlin.Any?){}[0]
+    open fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage/ImageTransform.hashCode|hashCode(){}[0]
+    open fun toString(): kotlin/String // io.github.yuroyami.kiteimage/ImageTransform.toString|toString(){}[0]
+}
+
+final class <#A: kotlin/Any?> io.github.yuroyami.kiteimage/ImageOption { // io.github.yuroyami.kiteimage/ImageOption|null[0]
+    constructor <init>(kotlin/String, #A, io.github.yuroyami.kiteimage/Affects) // io.github.yuroyami.kiteimage/ImageOption.<init>|<init>(kotlin.String;1:0;io.github.yuroyami.kiteimage.Affects){}[0]
+
+    final val affects // io.github.yuroyami.kiteimage/ImageOption.affects|{}affects[0]
+        final fun <get-affects>(): io.github.yuroyami.kiteimage/Affects // io.github.yuroyami.kiteimage/ImageOption.affects.<get-affects>|<get-affects>(){}[0]
+    final val default // io.github.yuroyami.kiteimage/ImageOption.default|{}default[0]
+        final fun <get-default>(): #A // io.github.yuroyami.kiteimage/ImageOption.default.<get-default>|<get-default>(){}[0]
+    final val name // io.github.yuroyami.kiteimage/ImageOption.name|{}name[0]
+        final fun <get-name>(): kotlin/String // io.github.yuroyami.kiteimage/ImageOption.name.<get-name>|<get-name>(){}[0]
+
+    final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/ImageOption.toString|toString(){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/Blur : io.github.yuroyami.kiteimage/ImageTransform { // io.github.yuroyami.kiteimage/Blur|null[0]
+    constructor <init>(kotlin/Int) // io.github.yuroyami.kiteimage/Blur.<init>|<init>(kotlin.Int){}[0]
+
+    final val key // io.github.yuroyami.kiteimage/Blur.key|{}key[0]
+        final fun <get-key>(): kotlin/String // io.github.yuroyami.kiteimage/Blur.key.<get-key>|<get-key>(){}[0]
+    final val radius // io.github.yuroyami.kiteimage/Blur.radius|{}radius[0]
+        final fun <get-radius>(): kotlin/Int // io.github.yuroyami.kiteimage/Blur.radius.<get-radius>|<get-radius>(){}[0]
+    final val sizeIndependent // io.github.yuroyami.kiteimage/Blur.sizeIndependent|{}sizeIndependent[0]
+        final fun <get-sizeIndependent>(): kotlin/Boolean // io.github.yuroyami.kiteimage/Blur.sizeIndependent.<get-sizeIndependent>|<get-sizeIndependent>(){}[0]
+
+    final fun (io.github.yuroyami.kiteimage/PixelScope).transform() // io.github.yuroyami.kiteimage/Blur.transform|transform@io.github.yuroyami.kiteimage.PixelScope(){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/DecodeAttempt { // io.github.yuroyami.kiteimage/DecodeAttempt|null[0]
+    constructor <init>(kotlin/String, kotlin/Throwable) // io.github.yuroyami.kiteimage/DecodeAttempt.<init>|<init>(kotlin.String;kotlin.Throwable){}[0]
+
+    final val cause // io.github.yuroyami.kiteimage/DecodeAttempt.cause|{}cause[0]
+        final fun <get-cause>(): kotlin/Throwable // io.github.yuroyami.kiteimage/DecodeAttempt.cause.<get-cause>|<get-cause>(){}[0]
+    final val engine // io.github.yuroyami.kiteimage/DecodeAttempt.engine|{}engine[0]
+        final fun <get-engine>(): kotlin/String // io.github.yuroyami.kiteimage/DecodeAttempt.engine.<get-engine>|<get-engine>(){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/DecodeSpec { // io.github.yuroyami.kiteimage/DecodeSpec|null[0]
+    final val allowPartial // io.github.yuroyami.kiteimage/DecodeSpec.allowPartial|{}allowPartial[0]
+        final fun <get-allowPartial>(): kotlin/Boolean // io.github.yuroyami.kiteimage/DecodeSpec.allowPartial.<get-allowPartial>|<get-allowPartial>(){}[0]
+    final val animate // io.github.yuroyami.kiteimage/DecodeSpec.animate|{}animate[0]
+        final fun <get-animate>(): kotlin/Boolean // io.github.yuroyami.kiteimage/DecodeSpec.animate.<get-animate>|<get-animate>(){}[0]
+    final val isNeeded // io.github.yuroyami.kiteimage/DecodeSpec.isNeeded|{}isNeeded[0]
+        final fun <get-isNeeded>(): kotlin/Boolean // io.github.yuroyami.kiteimage/DecodeSpec.isNeeded.<get-isNeeded>|<get-isNeeded>(){}[0]
+    final val maxAnimationBytes // io.github.yuroyami.kiteimage/DecodeSpec.maxAnimationBytes|{}maxAnimationBytes[0]
+        final fun <get-maxAnimationBytes>(): kotlin/Long // io.github.yuroyami.kiteimage/DecodeSpec.maxAnimationBytes.<get-maxAnimationBytes>|<get-maxAnimationBytes>(){}[0]
+    final val target // io.github.yuroyami.kiteimage/DecodeSpec.target|{}target[0]
+        final fun <get-target>(): io.github.yuroyami.kiteimage/PixelSize // io.github.yuroyami.kiteimage/DecodeSpec.target.<get-target>|<get-target>(){}[0]
+
+    final fun <#A1: kotlin/Any?> get(io.github.yuroyami.kiteimage/ImageOption<#A1>): #A1 // io.github.yuroyami.kiteimage/DecodeSpec.get|get(io.github.yuroyami.kiteimage.ImageOption<0:0>){0§<kotlin.Any?>}[0]
+    final fun checkNeeded() // io.github.yuroyami.kiteimage/DecodeSpec.checkNeeded|checkNeeded(){}[0]
+    final fun frameSize(kotlin/Int): io.github.yuroyami.kiteimage/PixelSize // io.github.yuroyami.kiteimage/DecodeSpec.frameSize|frameSize(kotlin.Int){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/DecoderOptions { // io.github.yuroyami.kiteimage/DecoderOptions|null[0]
+    final var maxPixels // io.github.yuroyami.kiteimage/DecoderOptions.maxPixels|{}maxPixels[0]
+        final fun <get-maxPixels>(): kotlin/Long // io.github.yuroyami.kiteimage/DecoderOptions.maxPixels.<get-maxPixels>|<get-maxPixels>(){}[0]
+        final fun <set-maxPixels>(kotlin/Long) // io.github.yuroyami.kiteimage/DecoderOptions.maxPixels.<set-maxPixels>|<set-maxPixels>(kotlin.Long){}[0]
+
+    final fun add(io.github.yuroyami.kiteimage/ImageEngine) // io.github.yuroyami.kiteimage/DecoderOptions.add|add(io.github.yuroyami.kiteimage.ImageEngine){}[0]
+    final fun only(io.github.yuroyami.kiteimage/ImageEngine) // io.github.yuroyami.kiteimage/DecoderOptions.only|only(io.github.yuroyami.kiteimage.ImageEngine){}[0]
+    final fun prefer(io.github.yuroyami.kiteimage/ImageEngine, kotlin/Array<out io.github.yuroyami.kiteimage/ImageFormat>...) // io.github.yuroyami.kiteimage/DecoderOptions.prefer|prefer(io.github.yuroyami.kiteimage.ImageEngine;kotlin.Array<out|io.github.yuroyami.kiteimage.ImageFormat>...){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/DispatcherOptions { // io.github.yuroyami.kiteimage/DispatcherOptions|null[0]
+    final var cpu // io.github.yuroyami.kiteimage/DispatcherOptions.cpu|{}cpu[0]
+        final fun <get-cpu>(): kotlin.coroutines/CoroutineContext // io.github.yuroyami.kiteimage/DispatcherOptions.cpu.<get-cpu>|<get-cpu>(){}[0]
+        final fun <set-cpu>(kotlin.coroutines/CoroutineContext) // io.github.yuroyami.kiteimage/DispatcherOptions.cpu.<set-cpu>|<set-cpu>(kotlin.coroutines.CoroutineContext){}[0]
+    final var io // io.github.yuroyami.kiteimage/DispatcherOptions.io|{}io[0]
+        final fun <get-io>(): kotlin.coroutines/CoroutineContext? // io.github.yuroyami.kiteimage/DispatcherOptions.io.<get-io>|<get-io>(){}[0]
+        final fun <set-io>(kotlin.coroutines/CoroutineContext?) // io.github.yuroyami.kiteimage/DispatcherOptions.io.<set-io>|<set-io>(kotlin.coroutines.CoroutineContext?){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/FetchedBytes { // io.github.yuroyami.kiteimage/FetchedBytes|null[0]
+    constructor <init>(kotlin/Int, io.github.yuroyami.kiteimage/HttpHeaders, kotlin/ByteArray) // io.github.yuroyami.kiteimage/FetchedBytes.<init>|<init>(kotlin.Int;io.github.yuroyami.kiteimage.HttpHeaders;kotlin.ByteArray){}[0]
+
+    final val body // io.github.yuroyami.kiteimage/FetchedBytes.body|{}body[0]
+        final fun <get-body>(): kotlin/ByteArray // io.github.yuroyami.kiteimage/FetchedBytes.body.<get-body>|<get-body>(){}[0]
+    final val headers // io.github.yuroyami.kiteimage/FetchedBytes.headers|{}headers[0]
+        final fun <get-headers>(): io.github.yuroyami.kiteimage/HttpHeaders // io.github.yuroyami.kiteimage/FetchedBytes.headers.<get-headers>|<get-headers>(){}[0]
+    final val status // io.github.yuroyami.kiteimage/FetchedBytes.status|{}status[0]
+        final fun <get-status>(): kotlin/Int // io.github.yuroyami.kiteimage/FetchedBytes.status.<get-status>|<get-status>(){}[0]
+
+    final fun copy(kotlin/Int = ..., io.github.yuroyami.kiteimage/HttpHeaders = ..., kotlin/ByteArray = ...): io.github.yuroyami.kiteimage/FetchedBytes // io.github.yuroyami.kiteimage/FetchedBytes.copy|copy(kotlin.Int;io.github.yuroyami.kiteimage.HttpHeaders;kotlin.ByteArray){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/FrameAnimation : io.github.yuroyami.kiteimage/AnimatedImage { // io.github.yuroyami.kiteimage/FrameAnimation|null[0]
+    constructor <init>(io.github.yuroyami.kiteimage/ImageInfo, kotlin.collections/List<io.github.yuroyami.kiteimage/RasterImage>, kotlin.collections/List<kotlin.time/Duration>, io.github.yuroyami.kiteimage/Repeat) // io.github.yuroyami.kiteimage/FrameAnimation.<init>|<init>(io.github.yuroyami.kiteimage.ImageInfo;kotlin.collections.List<io.github.yuroyami.kiteimage.RasterImage>;kotlin.collections.List<kotlin.time.Duration>;io.github.yuroyami.kiteimage.Repeat){}[0]
+
+    final val byteSize // io.github.yuroyami.kiteimage/FrameAnimation.byteSize|{}byteSize[0]
+        final fun <get-byteSize>(): kotlin/Long // io.github.yuroyami.kiteimage/FrameAnimation.byteSize.<get-byteSize>|<get-byteSize>(){}[0]
+    final val duration // io.github.yuroyami.kiteimage/FrameAnimation.duration|{}duration[0]
+        final fun <get-duration>(): kotlin.time/Duration // io.github.yuroyami.kiteimage/FrameAnimation.duration.<get-duration>|<get-duration>(){}[0]
+    final val frameCount // io.github.yuroyami.kiteimage/FrameAnimation.frameCount|{}frameCount[0]
+        final fun <get-frameCount>(): kotlin/Int // io.github.yuroyami.kiteimage/FrameAnimation.frameCount.<get-frameCount>|<get-frameCount>(){}[0]
+    final val height // io.github.yuroyami.kiteimage/FrameAnimation.height|{}height[0]
+        final fun <get-height>(): kotlin/Int // io.github.yuroyami.kiteimage/FrameAnimation.height.<get-height>|<get-height>(){}[0]
+    final val info // io.github.yuroyami.kiteimage/FrameAnimation.info|{}info[0]
+        final fun <get-info>(): io.github.yuroyami.kiteimage/ImageInfo // io.github.yuroyami.kiteimage/FrameAnimation.info.<get-info>|<get-info>(){}[0]
+    final val repeat // io.github.yuroyami.kiteimage/FrameAnimation.repeat|{}repeat[0]
+        final fun <get-repeat>(): io.github.yuroyami.kiteimage/Repeat // io.github.yuroyami.kiteimage/FrameAnimation.repeat.<get-repeat>|<get-repeat>(){}[0]
+    final val width // io.github.yuroyami.kiteimage/FrameAnimation.width|{}width[0]
+        final fun <get-width>(): kotlin/Int // io.github.yuroyami.kiteimage/FrameAnimation.width.<get-width>|<get-width>(){}[0]
+
+    final fun delayOf(kotlin/Int): kotlin.time/Duration // io.github.yuroyami.kiteimage/FrameAnimation.delayOf|delayOf(kotlin.Int){}[0]
+    final fun frame(kotlin/Int): io.github.yuroyami.kiteimage/RasterImage // io.github.yuroyami.kiteimage/FrameAnimation.frame|frame(kotlin.Int){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/HttpHeaders { // io.github.yuroyami.kiteimage/HttpHeaders|null[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/HttpHeaders.equals|equals(kotlin.Any?){}[0]
+    final fun get(kotlin/String): kotlin/String? // io.github.yuroyami.kiteimage/HttpHeaders.get|get(kotlin.String){}[0]
+    final fun getAll(kotlin/String): kotlin.collections/List<kotlin/String> // io.github.yuroyami.kiteimage/HttpHeaders.getAll|getAll(kotlin.String){}[0]
+    final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage/HttpHeaders.hashCode|hashCode(){}[0]
+    final fun toList(): kotlin.collections/List<kotlin/Pair<kotlin/String, kotlin/String>> // io.github.yuroyami.kiteimage/HttpHeaders.toList|toList(){}[0]
+    final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/HttpHeaders.toString|toString(){}[0]
+    final fun with(kotlin/String, kotlin/String): io.github.yuroyami.kiteimage/HttpHeaders // io.github.yuroyami.kiteimage/HttpHeaders.with|with(kotlin.String;kotlin.String){}[0]
+    final fun without(kotlin/String): io.github.yuroyami.kiteimage/HttpHeaders // io.github.yuroyami.kiteimage/HttpHeaders.without|without(kotlin.String){}[0]
+
+    final object Companion { // io.github.yuroyami.kiteimage/HttpHeaders.Companion|null[0]
+        final val Empty // io.github.yuroyami.kiteimage/HttpHeaders.Companion.Empty|{}Empty[0]
+            final fun <get-Empty>(): io.github.yuroyami.kiteimage/HttpHeaders // io.github.yuroyami.kiteimage/HttpHeaders.Companion.Empty.<get-Empty>|<get-Empty>(){}[0]
+
+        final fun of(kotlin.collections/List<kotlin/Pair<kotlin/String, kotlin/String>>): io.github.yuroyami.kiteimage/HttpHeaders // io.github.yuroyami.kiteimage/HttpHeaders.Companion.of|of(kotlin.collections.List<kotlin.Pair<kotlin.String,kotlin.String>>){}[0]
+        final fun of(kotlin/Array<out kotlin/Pair<kotlin/String, kotlin/String>>...): io.github.yuroyami.kiteimage/HttpHeaders // io.github.yuroyami.kiteimage/HttpHeaders.Companion.of|of(kotlin.Array<out|kotlin.Pair<kotlin.String,kotlin.String>>...){}[0]
+    }
+}
+
+final class io.github.yuroyami.kiteimage/HttpRequest { // io.github.yuroyami.kiteimage/HttpRequest|null[0]
+    constructor <init>(kotlin/String, kotlin/String = ..., io.github.yuroyami.kiteimage/HttpHeaders = ..., io.github.yuroyami.kiteimage/Priority = ..., kotlin/ByteArray? = ...) // io.github.yuroyami.kiteimage/HttpRequest.<init>|<init>(kotlin.String;kotlin.String;io.github.yuroyami.kiteimage.HttpHeaders;io.github.yuroyami.kiteimage.Priority;kotlin.ByteArray?){}[0]
+
+    final val body // io.github.yuroyami.kiteimage/HttpRequest.body|{}body[0]
+        final fun <get-body>(): kotlin/ByteArray? // io.github.yuroyami.kiteimage/HttpRequest.body.<get-body>|<get-body>(){}[0]
+    final val headers // io.github.yuroyami.kiteimage/HttpRequest.headers|{}headers[0]
+        final fun <get-headers>(): io.github.yuroyami.kiteimage/HttpHeaders // io.github.yuroyami.kiteimage/HttpRequest.headers.<get-headers>|<get-headers>(){}[0]
+    final val method // io.github.yuroyami.kiteimage/HttpRequest.method|{}method[0]
+        final fun <get-method>(): kotlin/String // io.github.yuroyami.kiteimage/HttpRequest.method.<get-method>|<get-method>(){}[0]
+    final val priority // io.github.yuroyami.kiteimage/HttpRequest.priority|{}priority[0]
+        final fun <get-priority>(): io.github.yuroyami.kiteimage/Priority // io.github.yuroyami.kiteimage/HttpRequest.priority.<get-priority>|<get-priority>(){}[0]
+    final val url // io.github.yuroyami.kiteimage/HttpRequest.url|{}url[0]
+        final fun <get-url>(): kotlin/String // io.github.yuroyami.kiteimage/HttpRequest.url.<get-url>|<get-url>(){}[0]
+
+    final fun copy(kotlin/String = ..., io.github.yuroyami.kiteimage/HttpHeaders = ...): io.github.yuroyami.kiteimage/HttpRequest // io.github.yuroyami.kiteimage/HttpRequest.copy|copy(kotlin.String;io.github.yuroyami.kiteimage.HttpHeaders){}[0]
+    final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/HttpRequest.toString|toString(){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/ImageFile { // io.github.yuroyami.kiteimage/ImageFile|null[0]
+    final val format // io.github.yuroyami.kiteimage/ImageFile.format|{}format[0]
+        final fun <get-format>(): io.github.yuroyami.kiteimage/ImageFormat? // io.github.yuroyami.kiteimage/ImageFile.format.<get-format>|<get-format>(){}[0]
+    final val path // io.github.yuroyami.kiteimage/ImageFile.path|{}path[0]
+        final fun <get-path>(): kotlin/String? // io.github.yuroyami.kiteimage/ImageFile.path.<get-path>|<get-path>(){}[0]
+    final val size // io.github.yuroyami.kiteimage/ImageFile.size|{}size[0]
+        final fun <get-size>(): kotlin/Int // io.github.yuroyami.kiteimage/ImageFile.size.<get-size>|<get-size>(){}[0]
+
+    final fun readBytes(): kotlin/ByteArray // io.github.yuroyami.kiteimage/ImageFile.readBytes|readBytes(){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/ImageFormat { // io.github.yuroyami.kiteimage/ImageFormat|null[0]
+    constructor <init>(kotlin/String, kotlin/String) // io.github.yuroyami.kiteimage/ImageFormat.<init>|<init>(kotlin.String;kotlin.String){}[0]
+
+    final val mimeType // io.github.yuroyami.kiteimage/ImageFormat.mimeType|{}mimeType[0]
+        final fun <get-mimeType>(): kotlin/String // io.github.yuroyami.kiteimage/ImageFormat.mimeType.<get-mimeType>|<get-mimeType>(){}[0]
+    final val name // io.github.yuroyami.kiteimage/ImageFormat.name|{}name[0]
+        final fun <get-name>(): kotlin/String // io.github.yuroyami.kiteimage/ImageFormat.name.<get-name>|<get-name>(){}[0]
+
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/ImageFormat.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage/ImageFormat.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/ImageFormat.toString|toString(){}[0]
+
+    final object Companion { // io.github.yuroyami.kiteimage/ImageFormat.Companion|null[0]
+        final val Avif // io.github.yuroyami.kiteimage/ImageFormat.Companion.Avif|{}Avif[0]
+            final fun <get-Avif>(): io.github.yuroyami.kiteimage/ImageFormat // io.github.yuroyami.kiteimage/ImageFormat.Companion.Avif.<get-Avif>|<get-Avif>(){}[0]
+        final val Bmp // io.github.yuroyami.kiteimage/ImageFormat.Companion.Bmp|{}Bmp[0]
+            final fun <get-Bmp>(): io.github.yuroyami.kiteimage/ImageFormat // io.github.yuroyami.kiteimage/ImageFormat.Companion.Bmp.<get-Bmp>|<get-Bmp>(){}[0]
+        final val Gif // io.github.yuroyami.kiteimage/ImageFormat.Companion.Gif|{}Gif[0]
+            final fun <get-Gif>(): io.github.yuroyami.kiteimage/ImageFormat // io.github.yuroyami.kiteimage/ImageFormat.Companion.Gif.<get-Gif>|<get-Gif>(){}[0]
+        final val Heic // io.github.yuroyami.kiteimage/ImageFormat.Companion.Heic|{}Heic[0]
+            final fun <get-Heic>(): io.github.yuroyami.kiteimage/ImageFormat // io.github.yuroyami.kiteimage/ImageFormat.Companion.Heic.<get-Heic>|<get-Heic>(){}[0]
+        final val Ico // io.github.yuroyami.kiteimage/ImageFormat.Companion.Ico|{}Ico[0]
+            final fun <get-Ico>(): io.github.yuroyami.kiteimage/ImageFormat // io.github.yuroyami.kiteimage/ImageFormat.Companion.Ico.<get-Ico>|<get-Ico>(){}[0]
+        final val Jpeg // io.github.yuroyami.kiteimage/ImageFormat.Companion.Jpeg|{}Jpeg[0]
+            final fun <get-Jpeg>(): io.github.yuroyami.kiteimage/ImageFormat // io.github.yuroyami.kiteimage/ImageFormat.Companion.Jpeg.<get-Jpeg>|<get-Jpeg>(){}[0]
+        final val Jpeg2000 // io.github.yuroyami.kiteimage/ImageFormat.Companion.Jpeg2000|{}Jpeg2000[0]
+            final fun <get-Jpeg2000>(): io.github.yuroyami.kiteimage/ImageFormat // io.github.yuroyami.kiteimage/ImageFormat.Companion.Jpeg2000.<get-Jpeg2000>|<get-Jpeg2000>(){}[0]
+        final val JpegXl // io.github.yuroyami.kiteimage/ImageFormat.Companion.JpegXl|{}JpegXl[0]
+            final fun <get-JpegXl>(): io.github.yuroyami.kiteimage/ImageFormat // io.github.yuroyami.kiteimage/ImageFormat.Companion.JpegXl.<get-JpegXl>|<get-JpegXl>(){}[0]
+        final val JpegXr // io.github.yuroyami.kiteimage/ImageFormat.Companion.JpegXr|{}JpegXr[0]
+            final fun <get-JpegXr>(): io.github.yuroyami.kiteimage/ImageFormat // io.github.yuroyami.kiteimage/ImageFormat.Companion.JpegXr.<get-JpegXr>|<get-JpegXr>(){}[0]
+        final val Png // io.github.yuroyami.kiteimage/ImageFormat.Companion.Png|{}Png[0]
+            final fun <get-Png>(): io.github.yuroyami.kiteimage/ImageFormat // io.github.yuroyami.kiteimage/ImageFormat.Companion.Png.<get-Png>|<get-Png>(){}[0]
+        final val Tiff // io.github.yuroyami.kiteimage/ImageFormat.Companion.Tiff|{}Tiff[0]
+            final fun <get-Tiff>(): io.github.yuroyami.kiteimage/ImageFormat // io.github.yuroyami.kiteimage/ImageFormat.Companion.Tiff.<get-Tiff>|<get-Tiff>(){}[0]
+        final val WebP // io.github.yuroyami.kiteimage/ImageFormat.Companion.WebP|{}WebP[0]
+            final fun <get-WebP>(): io.github.yuroyami.kiteimage/ImageFormat // io.github.yuroyami.kiteimage/ImageFormat.Companion.WebP.<get-WebP>|<get-WebP>(){}[0]
+
+        final fun sniff(kotlin/ByteArray): io.github.yuroyami.kiteimage/ImageFormat? // io.github.yuroyami.kiteimage/ImageFormat.Companion.sniff|sniff(kotlin.ByteArray){}[0]
+    }
+}
+
+final class io.github.yuroyami.kiteimage/ImageInfo { // io.github.yuroyami.kiteimage/ImageInfo|null[0]
+    constructor <init>(io.github.yuroyami.kiteimage/ImageFormat, kotlin/Int, kotlin/Int, kotlin/Int = ..., kotlin/Boolean = ..., kotlin/Int = ..., kotlin/Int = ...) // io.github.yuroyami.kiteimage/ImageInfo.<init>|<init>(io.github.yuroyami.kiteimage.ImageFormat;kotlin.Int;kotlin.Int;kotlin.Int;kotlin.Boolean;kotlin.Int;kotlin.Int){}[0]
+
+    final val bitsPerChannel // io.github.yuroyami.kiteimage/ImageInfo.bitsPerChannel|{}bitsPerChannel[0]
+        final fun <get-bitsPerChannel>(): kotlin/Int // io.github.yuroyami.kiteimage/ImageInfo.bitsPerChannel.<get-bitsPerChannel>|<get-bitsPerChannel>(){}[0]
+    final val format // io.github.yuroyami.kiteimage/ImageInfo.format|{}format[0]
+        final fun <get-format>(): io.github.yuroyami.kiteimage/ImageFormat // io.github.yuroyami.kiteimage/ImageInfo.format.<get-format>|<get-format>(){}[0]
+    final val frameCount // io.github.yuroyami.kiteimage/ImageInfo.frameCount|{}frameCount[0]
+        final fun <get-frameCount>(): kotlin/Int // io.github.yuroyami.kiteimage/ImageInfo.frameCount.<get-frameCount>|<get-frameCount>(){}[0]
+    final val hasAlpha // io.github.yuroyami.kiteimage/ImageInfo.hasAlpha|{}hasAlpha[0]
+        final fun <get-hasAlpha>(): kotlin/Boolean // io.github.yuroyami.kiteimage/ImageInfo.hasAlpha.<get-hasAlpha>|<get-hasAlpha>(){}[0]
+    final val height // io.github.yuroyami.kiteimage/ImageInfo.height|{}height[0]
+        final fun <get-height>(): kotlin/Int // io.github.yuroyami.kiteimage/ImageInfo.height.<get-height>|<get-height>(){}[0]
+    final val isAnimated // io.github.yuroyami.kiteimage/ImageInfo.isAnimated|{}isAnimated[0]
+        final fun <get-isAnimated>(): kotlin/Boolean // io.github.yuroyami.kiteimage/ImageInfo.isAnimated.<get-isAnimated>|<get-isAnimated>(){}[0]
+    final val orientation // io.github.yuroyami.kiteimage/ImageInfo.orientation|{}orientation[0]
+        final fun <get-orientation>(): kotlin/Int // io.github.yuroyami.kiteimage/ImageInfo.orientation.<get-orientation>|<get-orientation>(){}[0]
+    final val size // io.github.yuroyami.kiteimage/ImageInfo.size|{}size[0]
+        final fun <get-size>(): io.github.yuroyami.kiteimage/PixelSize // io.github.yuroyami.kiteimage/ImageInfo.size.<get-size>|<get-size>(){}[0]
+    final val width // io.github.yuroyami.kiteimage/ImageInfo.width|{}width[0]
+        final fun <get-width>(): kotlin/Int // io.github.yuroyami.kiteimage/ImageInfo.width.<get-width>|<get-width>(){}[0]
+
+    final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/ImageInfo.toString|toString(){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/ImageLoaderBuilder { // io.github.yuroyami.kiteimage/ImageLoaderBuilder|null[0]
+    final var discover // io.github.yuroyami.kiteimage/ImageLoaderBuilder.discover|{}discover[0]
+        final fun <get-discover>(): kotlin/Boolean // io.github.yuroyami.kiteimage/ImageLoaderBuilder.discover.<get-discover>|<get-discover>(){}[0]
+        final fun <set-discover>(kotlin/Boolean) // io.github.yuroyami.kiteimage/ImageLoaderBuilder.discover.<set-discover>|<set-discover>(kotlin.Boolean){}[0]
+    final var finish // io.github.yuroyami.kiteimage/ImageLoaderBuilder.finish|{}finish[0]
+        final fun <get-finish>(): kotlin.coroutines/SuspendFunction1<io.github.yuroyami.kiteimage/RasterImage, io.github.yuroyami.kiteimage/RasterImage>? // io.github.yuroyami.kiteimage/ImageLoaderBuilder.finish.<get-finish>|<get-finish>(){}[0]
+        final fun <set-finish>(kotlin.coroutines/SuspendFunction1<io.github.yuroyami.kiteimage/RasterImage, io.github.yuroyami.kiteimage/RasterImage>?) // io.github.yuroyami.kiteimage/ImageLoaderBuilder.finish.<set-finish>|<set-finish>(kotlin.coroutines.SuspendFunction1<io.github.yuroyami.kiteimage.RasterImage,io.github.yuroyami.kiteimage.RasterImage>?){}[0]
+
+    final fun <#A1: kotlin/Any> source(kotlin.reflect/KClass<#A1>, kotlin/Function1<#A1, kotlin/Any?>) // io.github.yuroyami.kiteimage/ImageLoaderBuilder.source|source(kotlin.reflect.KClass<0:0>;kotlin.Function1<0:0,kotlin.Any?>){0§<kotlin.Any>}[0]
+    final fun add(io.github.yuroyami.kiteimage/FetchInterceptor) // io.github.yuroyami.kiteimage/ImageLoaderBuilder.add|add(io.github.yuroyami.kiteimage.FetchInterceptor){}[0]
+    final fun add(io.github.yuroyami.kiteimage/LoadObserver) // io.github.yuroyami.kiteimage/ImageLoaderBuilder.add|add(io.github.yuroyami.kiteimage.LoadObserver){}[0]
+    final fun add(io.github.yuroyami.kiteimage/RequestRewriter) // io.github.yuroyami.kiteimage/ImageLoaderBuilder.add|add(io.github.yuroyami.kiteimage.RequestRewriter){}[0]
+    final fun cacheRule(io.github.yuroyami.kiteimage/CacheRule) // io.github.yuroyami.kiteimage/ImageLoaderBuilder.cacheRule|cacheRule(io.github.yuroyami.kiteimage.CacheRule){}[0]
+    final fun cacheRule(kotlin/String, io.github.yuroyami.kiteimage/CacheRule) // io.github.yuroyami.kiteimage/ImageLoaderBuilder.cacheRule|cacheRule(kotlin.String;io.github.yuroyami.kiteimage.CacheRule){}[0]
+    final fun decoders(kotlin/Function1<io.github.yuroyami.kiteimage/DecoderOptions, kotlin/Unit>) // io.github.yuroyami.kiteimage/ImageLoaderBuilder.decoders|decoders(kotlin.Function1<io.github.yuroyami.kiteimage.DecoderOptions,kotlin.Unit>){}[0]
+    final fun defaults(kotlin/Function1<io.github.yuroyami.kiteimage/ImageRequestBuilder, kotlin/Unit>) // io.github.yuroyami.kiteimage/ImageLoaderBuilder.defaults|defaults(kotlin.Function1<io.github.yuroyami.kiteimage.ImageRequestBuilder,kotlin.Unit>){}[0]
+    final fun dispatchers(kotlin/Function1<io.github.yuroyami.kiteimage/DispatcherOptions, kotlin/Unit>) // io.github.yuroyami.kiteimage/ImageLoaderBuilder.dispatchers|dispatchers(kotlin.Function1<io.github.yuroyami.kiteimage.DispatcherOptions,kotlin.Unit>){}[0]
+    final fun ignoreQuery(kotlin/Array<out kotlin/String>...) // io.github.yuroyami.kiteimage/ImageLoaderBuilder.ignoreQuery|ignoreQuery(kotlin.Array<out|kotlin.String>...){}[0]
+    final fun memory(kotlin/Function1<io.github.yuroyami.kiteimage/MemoryOptions, kotlin/Unit>) // io.github.yuroyami.kiteimage/ImageLoaderBuilder.memory|memory(kotlin.Function1<io.github.yuroyami.kiteimage.MemoryOptions,kotlin.Unit>){}[0]
+    final fun memorySafe(kotlin/Function1<io.github.yuroyami.kiteimage/ImageSource, kotlin/Boolean> = ...) // io.github.yuroyami.kiteimage/ImageLoaderBuilder.memorySafe|memorySafe(kotlin.Function1<io.github.yuroyami.kiteimage.ImageSource,kotlin.Boolean>){}[0]
+    final fun network(kotlin/Function1<io.github.yuroyami.kiteimage/NetworkOptions, kotlin/Unit>) // io.github.yuroyami.kiteimage/ImageLoaderBuilder.network|network(kotlin.Function1<io.github.yuroyami.kiteimage.NetworkOptions,kotlin.Unit>){}[0]
+    final fun responsive(kotlin/String, kotlin/Function2<kotlin/String, io.github.yuroyami.kiteimage/NeededSize, kotlin/String>) // io.github.yuroyami.kiteimage/ImageLoaderBuilder.responsive|responsive(kotlin.String;kotlin.Function2<kotlin.String,io.github.yuroyami.kiteimage.NeededSize,kotlin.String>){}[0]
+    final fun store(kotlin/Function1<io.github.yuroyami.kiteimage/StoreOptions, kotlin/Unit>) // io.github.yuroyami.kiteimage/ImageLoaderBuilder.store|store(kotlin.Function1<io.github.yuroyami.kiteimage.StoreOptions,kotlin.Unit>){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/ImageRequest { // io.github.yuroyami.kiteimage/ImageRequest|null[0]
+    final val model // io.github.yuroyami.kiteimage/ImageRequest.model|{}model[0]
+        final fun <get-model>(): kotlin/Any? // io.github.yuroyami.kiteimage/ImageRequest.model.<get-model>|<get-model>(){}[0]
+
+    final fun <#A1: kotlin/Any?> get(io.github.yuroyami.kiteimage/ImageOption<#A1>): #A1 // io.github.yuroyami.kiteimage/ImageRequest.get|get(io.github.yuroyami.kiteimage.ImageOption<0:0>){0§<kotlin.Any?>}[0]
+    final fun copy(kotlin/Function1<io.github.yuroyami.kiteimage/ImageRequestBuilder, kotlin/Unit>): io.github.yuroyami.kiteimage/ImageRequest // io.github.yuroyami.kiteimage/ImageRequest.copy|copy(kotlin.Function1<io.github.yuroyami.kiteimage.ImageRequestBuilder,kotlin.Unit>){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/ImageRequest.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage/ImageRequest.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/ImageRequest.toString|toString(){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/ImageRequestBuilder { // io.github.yuroyami.kiteimage/ImageRequestBuilder|null[0]
+    final fun <#A1: kotlin/Any?> set(io.github.yuroyami.kiteimage/ImageOption<#A1>, #A1) // io.github.yuroyami.kiteimage/ImageRequestBuilder.set|set(io.github.yuroyami.kiteimage.ImageOption<0:0>;0:0){0§<kotlin.Any?>}[0]
+    final fun <#A1: kotlin/Any?> unset(io.github.yuroyami.kiteimage/ImageOption<#A1>) // io.github.yuroyami.kiteimage/ImageRequestBuilder.unset|unset(io.github.yuroyami.kiteimage.ImageOption<0:0>){0§<kotlin.Any?>}[0]
+    final fun account(kotlin/String?) // io.github.yuroyami.kiteimage/ImageRequestBuilder.account|account(kotlin.String?){}[0]
+    final fun afterRefresh(io.github.yuroyami.kiteimage/AfterRefresh) // io.github.yuroyami.kiteimage/ImageRequestBuilder.afterRefresh|afterRefresh(io.github.yuroyami.kiteimage.AfterRefresh){}[0]
+    final fun allowPartial(kotlin/Boolean = ...) // io.github.yuroyami.kiteimage/ImageRequestBuilder.allowPartial|allowPartial(kotlin.Boolean){}[0]
+    final fun alternatives(kotlin/Array<out kotlin/Any?>...) // io.github.yuroyami.kiteimage/ImageRequestBuilder.alternatives|alternatives(kotlin.Array<out|kotlin.Any?>...){}[0]
+    final fun analyze(kotlin/Array<out io.github.yuroyami.kiteimage/ImageAnalyzer<*>>...) // io.github.yuroyami.kiteimage/ImageRequestBuilder.analyze|analyze(kotlin.Array<out|io.github.yuroyami.kiteimage.ImageAnalyzer<*>>...){}[0]
+    final fun animated(kotlin/Boolean) // io.github.yuroyami.kiteimage/ImageRequestBuilder.animated|animated(kotlin.Boolean){}[0]
+    final fun cacheRule(io.github.yuroyami.kiteimage/CacheRule) // io.github.yuroyami.kiteimage/ImageRequestBuilder.cacheRule|cacheRule(io.github.yuroyami.kiteimage.CacheRule){}[0]
+    final fun engine(io.github.yuroyami.kiteimage/ImageEngine) // io.github.yuroyami.kiteimage/ImageRequestBuilder.engine|engine(io.github.yuroyami.kiteimage.ImageEngine){}[0]
+    final fun exactSize(kotlin/Boolean = ...) // io.github.yuroyami.kiteimage/ImageRequestBuilder.exactSize|exactSize(kotlin.Boolean){}[0]
+    final fun header(kotlin/String, kotlin/String, kotlin/Boolean = ...) // io.github.yuroyami.kiteimage/ImageRequestBuilder.header|header(kotlin.String;kotlin.String;kotlin.Boolean){}[0]
+    final fun key(kotlin/String) // io.github.yuroyami.kiteimage/ImageRequestBuilder.key|key(kotlin.String){}[0]
+    final fun method(kotlin/String, kotlin/ByteArray? = ...) // io.github.yuroyami.kiteimage/ImageRequestBuilder.method|method(kotlin.String;kotlin.ByteArray?){}[0]
+    final fun originalSize() // io.github.yuroyami.kiteimage/ImageRequestBuilder.originalSize|originalSize(){}[0]
+    final fun preview(kotlin/Any?) // io.github.yuroyami.kiteimage/ImageRequestBuilder.preview|preview(kotlin.Any?){}[0]
+    final fun priority(io.github.yuroyami.kiteimage/Priority) // io.github.yuroyami.kiteimage/ImageRequestBuilder.priority|priority(io.github.yuroyami.kiteimage.Priority){}[0]
+    final fun refresh(kotlin/Boolean = ...) // io.github.yuroyami.kiteimage/ImageRequestBuilder.refresh|refresh(kotlin.Boolean){}[0]
+    final fun sameAs(kotlin/Any?) // io.github.yuroyami.kiteimage/ImageRequestBuilder.sameAs|sameAs(kotlin.Any?){}[0]
+    final fun size(io.github.yuroyami.kiteimage/SizeSource, io.github.yuroyami.kiteimage/Scale = ...) // io.github.yuroyami.kiteimage/ImageRequestBuilder.size|size(io.github.yuroyami.kiteimage.SizeSource;io.github.yuroyami.kiteimage.Scale){}[0]
+    final fun size(kotlin/Int?, kotlin/Int?, io.github.yuroyami.kiteimage/Scale = ...) // io.github.yuroyami.kiteimage/ImageRequestBuilder.size|size(kotlin.Int?;kotlin.Int?;io.github.yuroyami.kiteimage.Scale){}[0]
+    final fun sourceSize(kotlin/Int, kotlin/Int) // io.github.yuroyami.kiteimage/ImageRequestBuilder.sourceSize|sourceSize(kotlin.Int;kotlin.Int){}[0]
+    final fun transform(kotlin/Array<out io.github.yuroyami.kiteimage/ImageTransform>...) // io.github.yuroyami.kiteimage/ImageRequestBuilder.transform|transform(kotlin.Array<out|io.github.yuroyami.kiteimage.ImageTransform>...){}[0]
+    final fun use(io.github.yuroyami.kiteimage/CacheUse = ..., io.github.yuroyami.kiteimage/CacheUse = ..., kotlin/Boolean = ...) // io.github.yuroyami.kiteimage/ImageRequestBuilder.use|use(io.github.yuroyami.kiteimage.CacheUse;io.github.yuroyami.kiteimage.CacheUse;kotlin.Boolean){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/ImageResult { // io.github.yuroyami.kiteimage/ImageResult|null[0]
+    final val error // io.github.yuroyami.kiteimage/ImageResult.error|{}error[0]
+        final fun <get-error>(): io.github.yuroyami.kiteimage/ImageError? // io.github.yuroyami.kiteimage/ImageResult.error.<get-error>|<get-error>(){}[0]
+    final val image // io.github.yuroyami.kiteimage/ImageResult.image|{}image[0]
+        final fun <get-image>(): io.github.yuroyami.kiteimage/LoadedImage? // io.github.yuroyami.kiteimage/ImageResult.image.<get-image>|<get-image>(){}[0]
+    final val isStale // io.github.yuroyami.kiteimage/ImageResult.isStale|{}isStale[0]
+        final fun <get-isStale>(): kotlin/Boolean // io.github.yuroyami.kiteimage/ImageResult.isStale.<get-isStale>|<get-isStale>(){}[0]
+    final val request // io.github.yuroyami.kiteimage/ImageResult.request|{}request[0]
+        final fun <get-request>(): io.github.yuroyami.kiteimage/ImageRequest // io.github.yuroyami.kiteimage/ImageResult.request.<get-request>|<get-request>(){}[0]
+    final val trace // io.github.yuroyami.kiteimage/ImageResult.trace|{}trace[0]
+        final fun <get-trace>(): io.github.yuroyami.kiteimage/Trace // io.github.yuroyami.kiteimage/ImageResult.trace.<get-trace>|<get-trace>(){}[0]
+
+    final fun <#A1: kotlin/Any> get(io.github.yuroyami.kiteimage/ImageAnalyzer<#A1>): #A1? // io.github.yuroyami.kiteimage/ImageResult.get|get(io.github.yuroyami.kiteimage.ImageAnalyzer<0:0>){0§<kotlin.Any>}[0]
+}
+
+final class io.github.yuroyami.kiteimage/ImageSlot { // io.github.yuroyami.kiteimage/ImageSlot|null[0]
+    constructor <init>(io.github.yuroyami.kiteimage/ImageLoader, kotlinx.coroutines/CoroutineScope, kotlin/Function1<io.github.yuroyami.kiteimage/ImageSlot, kotlin/Unit>) // io.github.yuroyami.kiteimage/ImageSlot.<init>|<init>(io.github.yuroyami.kiteimage.ImageLoader;kotlinx.coroutines.CoroutineScope;kotlin.Function1<io.github.yuroyami.kiteimage.ImageSlot,kotlin.Unit>){}[0]
+
+    final var image // io.github.yuroyami.kiteimage/ImageSlot.image|{}image[0]
+        final fun <get-image>(): io.github.yuroyami.kiteimage/LoadedImage? // io.github.yuroyami.kiteimage/ImageSlot.image.<get-image>|<get-image>(){}[0]
+    final var isAttached // io.github.yuroyami.kiteimage/ImageSlot.isAttached|{}isAttached[0]
+        final fun <get-isAttached>(): kotlin/Boolean // io.github.yuroyami.kiteimage/ImageSlot.isAttached.<get-isAttached>|<get-isAttached>(){}[0]
+        final fun <set-isAttached>(kotlin/Boolean) // io.github.yuroyami.kiteimage/ImageSlot.isAttached.<set-isAttached>|<set-isAttached>(kotlin.Boolean){}[0]
+    final var isOld // io.github.yuroyami.kiteimage/ImageSlot.isOld|{}isOld[0]
+        final fun <get-isOld>(): kotlin/Boolean // io.github.yuroyami.kiteimage/ImageSlot.isOld.<get-isOld>|<get-isOld>(){}[0]
+    final var isPreview // io.github.yuroyami.kiteimage/ImageSlot.isPreview|{}isPreview[0]
+        final fun <get-isPreview>(): kotlin/Boolean // io.github.yuroyami.kiteimage/ImageSlot.isPreview.<get-isPreview>|<get-isPreview>(){}[0]
+    final var isVisible // io.github.yuroyami.kiteimage/ImageSlot.isVisible|{}isVisible[0]
+        final fun <get-isVisible>(): kotlin/Boolean // io.github.yuroyami.kiteimage/ImageSlot.isVisible.<get-isVisible>|<get-isVisible>(){}[0]
+        final fun <set-isVisible>(kotlin/Boolean) // io.github.yuroyami.kiteimage/ImageSlot.isVisible.<set-isVisible>|<set-isVisible>(kotlin.Boolean){}[0]
+    final var loader // io.github.yuroyami.kiteimage/ImageSlot.loader|{}loader[0]
+        final fun <get-loader>(): io.github.yuroyami.kiteimage/ImageLoader // io.github.yuroyami.kiteimage/ImageSlot.loader.<get-loader>|<get-loader>(){}[0]
+        final fun <set-loader>(io.github.yuroyami.kiteimage/ImageLoader) // io.github.yuroyami.kiteimage/ImageSlot.loader.<set-loader>|<set-loader>(io.github.yuroyami.kiteimage.ImageLoader){}[0]
+    final var model // io.github.yuroyami.kiteimage/ImageSlot.model|{}model[0]
+        final fun <get-model>(): kotlin/Any? // io.github.yuroyami.kiteimage/ImageSlot.model.<get-model>|<get-model>(){}[0]
+        final fun <set-model>(kotlin/Any?) // io.github.yuroyami.kiteimage/ImageSlot.model.<set-model>|<set-model>(kotlin.Any?){}[0]
+    final var onEvent // io.github.yuroyami.kiteimage/ImageSlot.onEvent|{}onEvent[0]
+        final fun <get-onEvent>(): kotlin/Function1<io.github.yuroyami.kiteimage/ImageEvent, kotlin/Unit>? // io.github.yuroyami.kiteimage/ImageSlot.onEvent.<get-onEvent>|<get-onEvent>(){}[0]
+        final fun <set-onEvent>(kotlin/Function1<io.github.yuroyami.kiteimage/ImageEvent, kotlin/Unit>?) // io.github.yuroyami.kiteimage/ImageSlot.onEvent.<set-onEvent>|<set-onEvent>(kotlin.Function1<io.github.yuroyami.kiteimage.ImageEvent,kotlin.Unit>?){}[0]
+    final var state // io.github.yuroyami.kiteimage/ImageSlot.state|{}state[0]
+        final fun <get-state>(): io.github.yuroyami.kiteimage/SlotState // io.github.yuroyami.kiteimage/ImageSlot.state.<get-state>|<get-state>(){}[0]
+    final var target // io.github.yuroyami.kiteimage/ImageSlot.target|{}target[0]
+        final fun <get-target>(): io.github.yuroyami.kiteimage/PixelTarget? // io.github.yuroyami.kiteimage/ImageSlot.target.<get-target>|<get-target>(){}[0]
+        final fun <set-target>(io.github.yuroyami.kiteimage/PixelTarget?) // io.github.yuroyami.kiteimage/ImageSlot.target.<set-target>|<set-target>(io.github.yuroyami.kiteimage.PixelTarget?){}[0]
+    final var whenModelChanges // io.github.yuroyami.kiteimage/ImageSlot.whenModelChanges|{}whenModelChanges[0]
+        final fun <get-whenModelChanges>(): io.github.yuroyami.kiteimage/WhenModelChanges // io.github.yuroyami.kiteimage/ImageSlot.whenModelChanges.<get-whenModelChanges>|<get-whenModelChanges>(){}[0]
+        final fun <set-whenModelChanges>(io.github.yuroyami.kiteimage/WhenModelChanges) // io.github.yuroyami.kiteimage/ImageSlot.whenModelChanges.<set-whenModelChanges>|<set-whenModelChanges>(io.github.yuroyami.kiteimage.WhenModelChanges){}[0]
+
+    final fun reload() // io.github.yuroyami.kiteimage/ImageSlot.reload|reload(){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/MemoryBytes : io.github.yuroyami.kiteimage/ByteSource { // io.github.yuroyami.kiteimage/MemoryBytes|null[0]
+    constructor <init>(kotlin/ByteArray, kotlin/String? = ...) // io.github.yuroyami.kiteimage/MemoryBytes.<init>|<init>(kotlin.ByteArray;kotlin.String?){}[0]
+
+    final val path // io.github.yuroyami.kiteimage/MemoryBytes.path|{}path[0]
+        final fun <get-path>(): kotlin/String? // io.github.yuroyami.kiteimage/MemoryBytes.path.<get-path>|<get-path>(){}[0]
+    final val size // io.github.yuroyami.kiteimage/MemoryBytes.size|{}size[0]
+        final fun <get-size>(): kotlin/Long // io.github.yuroyami.kiteimage/MemoryBytes.size.<get-size>|<get-size>(){}[0]
+
+    final suspend fun readAll(): kotlin/ByteArray // io.github.yuroyami.kiteimage/MemoryBytes.readAll|readAll(){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/MemoryOptions { // io.github.yuroyami.kiteimage/MemoryOptions|null[0]
+    final var maxAnimationBytes // io.github.yuroyami.kiteimage/MemoryOptions.maxAnimationBytes|{}maxAnimationBytes[0]
+        final fun <get-maxAnimationBytes>(): kotlin/Long // io.github.yuroyami.kiteimage/MemoryOptions.maxAnimationBytes.<get-maxAnimationBytes>|<get-maxAnimationBytes>(){}[0]
+        final fun <set-maxAnimationBytes>(kotlin/Long) // io.github.yuroyami.kiteimage/MemoryOptions.maxAnimationBytes.<set-maxAnimationBytes>|<set-maxAnimationBytes>(kotlin.Long){}[0]
+    final var maxBytes // io.github.yuroyami.kiteimage/MemoryOptions.maxBytes|{}maxBytes[0]
+        final fun <get-maxBytes>(): kotlin/Long? // io.github.yuroyami.kiteimage/MemoryOptions.maxBytes.<get-maxBytes>|<get-maxBytes>(){}[0]
+        final fun <set-maxBytes>(kotlin/Long?) // io.github.yuroyami.kiteimage/MemoryOptions.maxBytes.<set-maxBytes>|<set-maxBytes>(kotlin.Long?){}[0]
+    final var releaseWhenHidden // io.github.yuroyami.kiteimage/MemoryOptions.releaseWhenHidden|{}releaseWhenHidden[0]
+        final fun <get-releaseWhenHidden>(): kotlin/Boolean // io.github.yuroyami.kiteimage/MemoryOptions.releaseWhenHidden.<get-releaseWhenHidden>|<get-releaseWhenHidden>(){}[0]
+        final fun <set-releaseWhenHidden>(kotlin/Boolean) // io.github.yuroyami.kiteimage/MemoryOptions.releaseWhenHidden.<set-releaseWhenHidden>|<set-releaseWhenHidden>(kotlin.Boolean){}[0]
+    final var windows // io.github.yuroyami.kiteimage/MemoryOptions.windows|{}windows[0]
+        final fun <get-windows>(): kotlin/Float // io.github.yuroyami.kiteimage/MemoryOptions.windows.<get-windows>|<get-windows>(){}[0]
+        final fun <set-windows>(kotlin/Float) // io.github.yuroyami.kiteimage/MemoryOptions.windows.<set-windows>|<set-windows>(kotlin.Float){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/NeededSize { // io.github.yuroyami.kiteimage/NeededSize|null[0]
+    final val height // io.github.yuroyami.kiteimage/NeededSize.height|{}height[0]
+        final fun <get-height>(): kotlin/Int? // io.github.yuroyami.kiteimage/NeededSize.height.<get-height>|<get-height>(){}[0]
+    final val width // io.github.yuroyami.kiteimage/NeededSize.width|{}width[0]
+        final fun <get-width>(): kotlin/Int // io.github.yuroyami.kiteimage/NeededSize.width.<get-width>|<get-width>(){}[0]
+    final val widthStep // io.github.yuroyami.kiteimage/NeededSize.widthStep|{}widthStep[0]
+        final fun <get-widthStep>(): kotlin/Int // io.github.yuroyami.kiteimage/NeededSize.widthStep.<get-widthStep>|<get-widthStep>(){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/NetworkOptions { // io.github.yuroyami.kiteimage/NetworkOptions|null[0]
+    final var maxDownloadBytes // io.github.yuroyami.kiteimage/NetworkOptions.maxDownloadBytes|{}maxDownloadBytes[0]
+        final fun <get-maxDownloadBytes>(): kotlin/Long // io.github.yuroyami.kiteimage/NetworkOptions.maxDownloadBytes.<get-maxDownloadBytes>|<get-maxDownloadBytes>(){}[0]
+        final fun <set-maxDownloadBytes>(kotlin/Long) // io.github.yuroyami.kiteimage/NetworkOptions.maxDownloadBytes.<set-maxDownloadBytes>|<set-maxDownloadBytes>(kotlin.Long){}[0]
+    final var maxParallel // io.github.yuroyami.kiteimage/NetworkOptions.maxParallel|{}maxParallel[0]
+        final fun <get-maxParallel>(): kotlin/Int // io.github.yuroyami.kiteimage/NetworkOptions.maxParallel.<get-maxParallel>|<get-maxParallel>(){}[0]
+        final fun <set-maxParallel>(kotlin/Int) // io.github.yuroyami.kiteimage/NetworkOptions.maxParallel.<set-maxParallel>|<set-maxParallel>(kotlin.Int){}[0]
+    final var maxPerHost // io.github.yuroyami.kiteimage/NetworkOptions.maxPerHost|{}maxPerHost[0]
+        final fun <get-maxPerHost>(): kotlin/Int // io.github.yuroyami.kiteimage/NetworkOptions.maxPerHost.<get-maxPerHost>|<get-maxPerHost>(){}[0]
+        final fun <set-maxPerHost>(kotlin/Int) // io.github.yuroyami.kiteimage/NetworkOptions.maxPerHost.<set-maxPerHost>|<set-maxPerHost>(kotlin.Int){}[0]
+    final var publicHostsOnly // io.github.yuroyami.kiteimage/NetworkOptions.publicHostsOnly|{}publicHostsOnly[0]
+        final fun <get-publicHostsOnly>(): kotlin/Boolean // io.github.yuroyami.kiteimage/NetworkOptions.publicHostsOnly.<get-publicHostsOnly>|<get-publicHostsOnly>(){}[0]
+        final fun <set-publicHostsOnly>(kotlin/Boolean) // io.github.yuroyami.kiteimage/NetworkOptions.publicHostsOnly.<set-publicHostsOnly>|<set-publicHostsOnly>(kotlin.Boolean){}[0]
+    final var retries // io.github.yuroyami.kiteimage/NetworkOptions.retries|{}retries[0]
+        final fun <get-retries>(): kotlin/Int // io.github.yuroyami.kiteimage/NetworkOptions.retries.<get-retries>|<get-retries>(){}[0]
+        final fun <set-retries>(kotlin/Int) // io.github.yuroyami.kiteimage/NetworkOptions.retries.<set-retries>|<set-retries>(kotlin.Int){}[0]
+    final var transport // io.github.yuroyami.kiteimage/NetworkOptions.transport|{}transport[0]
+        final fun <get-transport>(): io.github.yuroyami.kiteimage/HttpTransport? // io.github.yuroyami.kiteimage/NetworkOptions.transport.<get-transport>|<get-transport>(){}[0]
+        final fun <set-transport>(io.github.yuroyami.kiteimage/HttpTransport?) // io.github.yuroyami.kiteimage/NetworkOptions.transport.<set-transport>|<set-transport>(io.github.yuroyami.kiteimage.HttpTransport?){}[0]
+    final var userAgent // io.github.yuroyami.kiteimage/NetworkOptions.userAgent|{}userAgent[0]
+        final fun <get-userAgent>(): kotlin/String? // io.github.yuroyami.kiteimage/NetworkOptions.userAgent.<get-userAgent>|<get-userAgent>(){}[0]
+        final fun <set-userAgent>(kotlin/String?) // io.github.yuroyami.kiteimage/NetworkOptions.userAgent.<set-userAgent>|<set-userAgent>(kotlin.String?){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/Palette { // io.github.yuroyami.kiteimage/Palette|null[0]
+    final val accent // io.github.yuroyami.kiteimage/Palette.accent|{}accent[0]
+        final fun <get-accent>(): kotlin/Int // io.github.yuroyami.kiteimage/Palette.accent.<get-accent>|<get-accent>(){}[0]
+    final val dominant // io.github.yuroyami.kiteimage/Palette.dominant|{}dominant[0]
+        final fun <get-dominant>(): kotlin/Int // io.github.yuroyami.kiteimage/Palette.dominant.<get-dominant>|<get-dominant>(){}[0]
+    final val onDominant // io.github.yuroyami.kiteimage/Palette.onDominant|{}onDominant[0]
+        final fun <get-onDominant>(): kotlin/Int // io.github.yuroyami.kiteimage/Palette.onDominant.<get-onDominant>|<get-onDominant>(){}[0]
+
+    final object Companion : io.github.yuroyami.kiteimage/ImageAnalyzer<io.github.yuroyami.kiteimage/Palette> { // io.github.yuroyami.kiteimage/Palette.Companion|null[0]
+        final val key // io.github.yuroyami.kiteimage/Palette.Companion.key|{}key[0]
+            final fun <get-key>(): kotlin/String // io.github.yuroyami.kiteimage/Palette.Companion.key.<get-key>|<get-key>(){}[0]
+
+        final suspend fun analyze(io.github.yuroyami.kitecanvas.pixels/PixelBuffer): io.github.yuroyami.kiteimage/Palette // io.github.yuroyami.kiteimage/Palette.Companion.analyze|analyze(io.github.yuroyami.kitecanvas.pixels.PixelBuffer){}[0]
+    }
+}
+
+final class io.github.yuroyami.kiteimage/PixelImage : io.github.yuroyami.kiteimage/RasterImage { // io.github.yuroyami.kiteimage/PixelImage|null[0]
+    constructor <init>(io.github.yuroyami.kiteimage/ImageInfo, io.github.yuroyami.kitecanvas.pixels/PixelBuffer) // io.github.yuroyami.kiteimage/PixelImage.<init>|<init>(io.github.yuroyami.kiteimage.ImageInfo;io.github.yuroyami.kitecanvas.pixels.PixelBuffer){}[0]
+
+    final val byteSize // io.github.yuroyami.kiteimage/PixelImage.byteSize|{}byteSize[0]
+        final fun <get-byteSize>(): kotlin/Long // io.github.yuroyami.kiteimage/PixelImage.byteSize.<get-byteSize>|<get-byteSize>(){}[0]
+    final val height // io.github.yuroyami.kiteimage/PixelImage.height|{}height[0]
+        final fun <get-height>(): kotlin/Int // io.github.yuroyami.kiteimage/PixelImage.height.<get-height>|<get-height>(){}[0]
+    final val info // io.github.yuroyami.kiteimage/PixelImage.info|{}info[0]
+        final fun <get-info>(): io.github.yuroyami.kiteimage/ImageInfo // io.github.yuroyami.kiteimage/PixelImage.info.<get-info>|<get-info>(){}[0]
+    final val pixels // io.github.yuroyami.kiteimage/PixelImage.pixels|{}pixels[0]
+        final fun <get-pixels>(): io.github.yuroyami.kitecanvas.pixels/PixelBuffer // io.github.yuroyami.kiteimage/PixelImage.pixels.<get-pixels>|<get-pixels>(){}[0]
+    final val width // io.github.yuroyami.kiteimage/PixelImage.width|{}width[0]
+        final fun <get-width>(): kotlin/Int // io.github.yuroyami.kiteimage/PixelImage.width.<get-width>|<get-width>(){}[0]
+
+    final suspend fun toPixels(): io.github.yuroyami.kitecanvas.pixels/PixelBuffer // io.github.yuroyami.kiteimage/PixelImage.toPixels|toPixels(){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/PixelScope { // io.github.yuroyami.kiteimage/PixelScope|null[0]
+    final val height // io.github.yuroyami.kiteimage/PixelScope.height|{}height[0]
+        final fun <get-height>(): kotlin/Int // io.github.yuroyami.kiteimage/PixelScope.height.<get-height>|<get-height>(){}[0]
+    final val pixels // io.github.yuroyami.kiteimage/PixelScope.pixels|{}pixels[0]
+        final fun <get-pixels>(): kotlin/IntArray // io.github.yuroyami.kiteimage/PixelScope.pixels.<get-pixels>|<get-pixels>(){}[0]
+    final val source // io.github.yuroyami.kiteimage/PixelScope.source|{}source[0]
+        final fun <get-source>(): kotlin/IntArray // io.github.yuroyami.kiteimage/PixelScope.source.<get-source>|<get-source>(){}[0]
+    final val width // io.github.yuroyami.kiteimage/PixelScope.width|{}width[0]
+        final fun <get-width>(): kotlin/Int // io.github.yuroyami.kiteimage/PixelScope.width.<get-width>|<get-width>(){}[0]
+
+    final fun checkActive() // io.github.yuroyami.kiteimage/PixelScope.checkActive|checkActive(){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/PixelSize { // io.github.yuroyami.kiteimage/PixelSize|null[0]
+    constructor <init>(kotlin/Int, kotlin/Int) // io.github.yuroyami.kiteimage/PixelSize.<init>|<init>(kotlin.Int;kotlin.Int){}[0]
+
+    final val height // io.github.yuroyami.kiteimage/PixelSize.height|{}height[0]
+        final fun <get-height>(): kotlin/Int // io.github.yuroyami.kiteimage/PixelSize.height.<get-height>|<get-height>(){}[0]
+    final val width // io.github.yuroyami.kiteimage/PixelSize.width|{}width[0]
+        final fun <get-width>(): kotlin/Int // io.github.yuroyami.kiteimage/PixelSize.width.<get-width>|<get-width>(){}[0]
+
+    final fun component1(): kotlin/Int // io.github.yuroyami.kiteimage/PixelSize.component1|component1(){}[0]
+    final fun component2(): kotlin/Int // io.github.yuroyami.kiteimage/PixelSize.component2|component2(){}[0]
+    final fun copy(kotlin/Int = ..., kotlin/Int = ...): io.github.yuroyami.kiteimage/PixelSize // io.github.yuroyami.kiteimage/PixelSize.copy|copy(kotlin.Int;kotlin.Int){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/PixelSize.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage/PixelSize.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/PixelSize.toString|toString(){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/PixelTarget { // io.github.yuroyami.kiteimage/PixelTarget|null[0]
+    constructor <init>(kotlin/Int?, kotlin/Int?, io.github.yuroyami.kiteimage/Scale = ...) // io.github.yuroyami.kiteimage/PixelTarget.<init>|<init>(kotlin.Int?;kotlin.Int?;io.github.yuroyami.kiteimage.Scale){}[0]
+
+    final val height // io.github.yuroyami.kiteimage/PixelTarget.height|{}height[0]
+        final fun <get-height>(): kotlin/Int? // io.github.yuroyami.kiteimage/PixelTarget.height.<get-height>|<get-height>(){}[0]
+    final val scale // io.github.yuroyami.kiteimage/PixelTarget.scale|{}scale[0]
+        final fun <get-scale>(): io.github.yuroyami.kiteimage/Scale // io.github.yuroyami.kiteimage/PixelTarget.scale.<get-scale>|<get-scale>(){}[0]
+    final val width // io.github.yuroyami.kiteimage/PixelTarget.width|{}width[0]
+        final fun <get-width>(): kotlin/Int? // io.github.yuroyami.kiteimage/PixelTarget.width.<get-width>|<get-width>(){}[0]
+
+    final fun component1(): kotlin/Int? // io.github.yuroyami.kiteimage/PixelTarget.component1|component1(){}[0]
+    final fun component2(): kotlin/Int? // io.github.yuroyami.kiteimage/PixelTarget.component2|component2(){}[0]
+    final fun component3(): io.github.yuroyami.kiteimage/Scale // io.github.yuroyami.kiteimage/PixelTarget.component3|component3(){}[0]
+    final fun copy(kotlin/Int? = ..., kotlin/Int? = ..., io.github.yuroyami.kiteimage/Scale = ...): io.github.yuroyami.kiteimage/PixelTarget // io.github.yuroyami.kiteimage/PixelTarget.copy|copy(kotlin.Int?;kotlin.Int?;io.github.yuroyami.kiteimage.Scale){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/PixelTarget.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage/PixelTarget.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/PixelTarget.toString|toString(){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/Plan { // io.github.yuroyami.kiteimage/Plan|null[0]
+    constructor <init>(kotlin/String, kotlin.collections/List<kotlin/String>) // io.github.yuroyami.kiteimage/Plan.<init>|<init>(kotlin.String;kotlin.collections.List<kotlin.String>){}[0]
+
+    final val now // io.github.yuroyami.kiteimage/Plan.now|{}now[0]
+        final fun <get-now>(): kotlin/String // io.github.yuroyami.kiteimage/Plan.now.<get-now>|<get-now>(){}[0]
+    final val path // io.github.yuroyami.kiteimage/Plan.path|{}path[0]
+        final fun <get-path>(): kotlin.collections/List<kotlin/String> // io.github.yuroyami.kiteimage/Plan.path.<get-path>|<get-path>(){}[0]
+
+    final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/Plan.toString|toString(){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/Playback { // io.github.yuroyami.kiteimage/Playback|null[0]
+    constructor <init>(kotlin/Boolean = ..., kotlin/Float = ..., io.github.yuroyami.kiteimage/Repeat = ...) // io.github.yuroyami.kiteimage/Playback.<init>|<init>(kotlin.Boolean;kotlin.Float;io.github.yuroyami.kiteimage.Repeat){}[0]
+
+    final val frame // io.github.yuroyami.kiteimage/Playback.frame|{}frame[0]
+        final fun <get-frame>(): kotlin/Int // io.github.yuroyami.kiteimage/Playback.frame.<get-frame>|<get-frame>(){}[0]
+    final val position // io.github.yuroyami.kiteimage/Playback.position|{}position[0]
+        final fun <get-position>(): kotlin.time/Duration // io.github.yuroyami.kiteimage/Playback.position.<get-position>|<get-position>(){}[0]
+    final val state // io.github.yuroyami.kiteimage/Playback.state|{}state[0]
+        final fun <get-state>(): kotlinx.coroutines.flow/StateFlow<io.github.yuroyami.kiteimage/Playback.State> // io.github.yuroyami.kiteimage/Playback.state.<get-state>|<get-state>(){}[0]
+
+    final var isPlaying // io.github.yuroyami.kiteimage/Playback.isPlaying|{}isPlaying[0]
+        final fun <get-isPlaying>(): kotlin/Boolean // io.github.yuroyami.kiteimage/Playback.isPlaying.<get-isPlaying>|<get-isPlaying>(){}[0]
+        final fun <set-isPlaying>(kotlin/Boolean) // io.github.yuroyami.kiteimage/Playback.isPlaying.<set-isPlaying>|<set-isPlaying>(kotlin.Boolean){}[0]
+    final var onEnd // io.github.yuroyami.kiteimage/Playback.onEnd|{}onEnd[0]
+        final fun <get-onEnd>(): kotlin/Function0<kotlin/Unit>? // io.github.yuroyami.kiteimage/Playback.onEnd.<get-onEnd>|<get-onEnd>(){}[0]
+        final fun <set-onEnd>(kotlin/Function0<kotlin/Unit>?) // io.github.yuroyami.kiteimage/Playback.onEnd.<set-onEnd>|<set-onEnd>(kotlin.Function0<kotlin.Unit>?){}[0]
+    final var repeat // io.github.yuroyami.kiteimage/Playback.repeat|{}repeat[0]
+        final fun <get-repeat>(): io.github.yuroyami.kiteimage/Repeat // io.github.yuroyami.kiteimage/Playback.repeat.<get-repeat>|<get-repeat>(){}[0]
+        final fun <set-repeat>(io.github.yuroyami.kiteimage/Repeat) // io.github.yuroyami.kiteimage/Playback.repeat.<set-repeat>|<set-repeat>(io.github.yuroyami.kiteimage.Repeat){}[0]
+    final var speed // io.github.yuroyami.kiteimage/Playback.speed|{}speed[0]
+        final fun <get-speed>(): kotlin/Float // io.github.yuroyami.kiteimage/Playback.speed.<get-speed>|<get-speed>(){}[0]
+        final fun <set-speed>(kotlin/Float) // io.github.yuroyami.kiteimage/Playback.speed.<set-speed>|<set-speed>(kotlin.Float){}[0]
+
+    final fun attach(io.github.yuroyami.kiteimage/AnimatedImage) // io.github.yuroyami.kiteimage/Playback.attach|attach(io.github.yuroyami.kiteimage.AnimatedImage){}[0]
+    final fun restart() // io.github.yuroyami.kiteimage/Playback.restart|restart(){}[0]
+    final fun seekTo(kotlin.time/Duration) // io.github.yuroyami.kiteimage/Playback.seekTo|seekTo(kotlin.time.Duration){}[0]
+    final fun seekTo(kotlin/Int) // io.github.yuroyami.kiteimage/Playback.seekTo|seekTo(kotlin.Int){}[0]
+    final fun tick(kotlin.time/Duration) // io.github.yuroyami.kiteimage/Playback.tick|tick(kotlin.time.Duration){}[0]
+
+    final class State { // io.github.yuroyami.kiteimage/Playback.State|null[0]
+        constructor <init>(kotlin/Int, kotlin/Boolean) // io.github.yuroyami.kiteimage/Playback.State.<init>|<init>(kotlin.Int;kotlin.Boolean){}[0]
+
+        final val frame // io.github.yuroyami.kiteimage/Playback.State.frame|{}frame[0]
+            final fun <get-frame>(): kotlin/Int // io.github.yuroyami.kiteimage/Playback.State.frame.<get-frame>|<get-frame>(){}[0]
+        final val isPlaying // io.github.yuroyami.kiteimage/Playback.State.isPlaying|{}isPlaying[0]
+            final fun <get-isPlaying>(): kotlin/Boolean // io.github.yuroyami.kiteimage/Playback.State.isPlaying.<get-isPlaying>|<get-isPlaying>(){}[0]
+
+        final fun component1(): kotlin/Int // io.github.yuroyami.kiteimage/Playback.State.component1|component1(){}[0]
+        final fun component2(): kotlin/Boolean // io.github.yuroyami.kiteimage/Playback.State.component2|component2(){}[0]
+        final fun copy(kotlin/Int = ..., kotlin/Boolean = ...): io.github.yuroyami.kiteimage/Playback.State // io.github.yuroyami.kiteimage/Playback.State.copy|copy(kotlin.Int;kotlin.Boolean){}[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // io.github.yuroyami.kiteimage/Playback.State.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // io.github.yuroyami.kiteimage/Playback.State.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/Playback.State.toString|toString(){}[0]
+    }
+}
+
+final class io.github.yuroyami.kiteimage/StoreOptions { // io.github.yuroyami.kiteimage/StoreOptions|null[0]
+    final var appName // io.github.yuroyami.kiteimage/StoreOptions.appName|{}appName[0]
+        final fun <get-appName>(): kotlin/String? // io.github.yuroyami.kiteimage/StoreOptions.appName.<get-appName>|<get-appName>(){}[0]
+        final fun <set-appName>(kotlin/String?) // io.github.yuroyami.kiteimage/StoreOptions.appName.<set-appName>|<set-appName>(kotlin.String?){}[0]
+    final var directory // io.github.yuroyami.kiteimage/StoreOptions.directory|{}directory[0]
+        final fun <get-directory>(): kotlin/String? // io.github.yuroyami.kiteimage/StoreOptions.directory.<get-directory>|<get-directory>(){}[0]
+        final fun <set-directory>(kotlin/String?) // io.github.yuroyami.kiteimage/StoreOptions.directory.<set-directory>|<set-directory>(kotlin.String?){}[0]
+    final var maxBytes // io.github.yuroyami.kiteimage/StoreOptions.maxBytes|{}maxBytes[0]
+        final fun <get-maxBytes>(): kotlin/Long? // io.github.yuroyami.kiteimage/StoreOptions.maxBytes.<get-maxBytes>|<get-maxBytes>(){}[0]
+        final fun <set-maxBytes>(kotlin/Long?) // io.github.yuroyami.kiteimage/StoreOptions.maxBytes.<set-maxBytes>|<set-maxBytes>(kotlin.Long?){}[0]
+
+    final fun off() // io.github.yuroyami.kiteimage/StoreOptions.off|off(){}[0]
+    final fun wrap(io.github.yuroyami.kiteimage/StoreCipher) // io.github.yuroyami.kiteimage/StoreOptions.wrap|wrap(io.github.yuroyami.kiteimage.StoreCipher){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/StoredInfo { // io.github.yuroyami.kiteimage/StoredInfo|null[0]
+    final val account // io.github.yuroyami.kiteimage/StoredInfo.account|{}account[0]
+        final fun <get-account>(): kotlin/String? // io.github.yuroyami.kiteimage/StoredInfo.account.<get-account>|<get-account>(){}[0]
+    final val address // io.github.yuroyami.kiteimage/StoredInfo.address|{}address[0]
+        final fun <get-address>(): kotlin/String // io.github.yuroyami.kiteimage/StoredInfo.address.<get-address>|<get-address>(){}[0]
+    final val byteSize // io.github.yuroyami.kiteimage/StoredInfo.byteSize|{}byteSize[0]
+        final fun <get-byteSize>(): kotlin/Long // io.github.yuroyami.kiteimage/StoredInfo.byteSize.<get-byteSize>|<get-byteSize>(){}[0]
+    final val host // io.github.yuroyami.kiteimage/StoredInfo.host|{}host[0]
+        final fun <get-host>(): kotlin/String? // io.github.yuroyami.kiteimage/StoredInfo.host.<get-host>|<get-host>(){}[0]
+    final val image // io.github.yuroyami.kiteimage/StoredInfo.image|{}image[0]
+        final fun <get-image>(): io.github.yuroyami.kiteimage/ImageInfo? // io.github.yuroyami.kiteimage/StoredInfo.image.<get-image>|<get-image>(){}[0]
+    final val isFresh // io.github.yuroyami.kiteimage/StoredInfo.isFresh|{}isFresh[0]
+        final fun <get-isFresh>(): kotlin/Boolean // io.github.yuroyami.kiteimage/StoredInfo.isFresh.<get-isFresh>|<get-isFresh>(){}[0]
+    final val isPinned // io.github.yuroyami.kiteimage/StoredInfo.isPinned|{}isPinned[0]
+        final fun <get-isPinned>(): kotlin/Boolean // io.github.yuroyami.kiteimage/StoredInfo.isPinned.<get-isPinned>|<get-isPinned>(){}[0]
+    final val storedAtMillis // io.github.yuroyami.kiteimage/StoredInfo.storedAtMillis|{}storedAtMillis[0]
+        final fun <get-storedAtMillis>(): kotlin/Long // io.github.yuroyami.kiteimage/StoredInfo.storedAtMillis.<get-storedAtMillis>|<get-storedAtMillis>(){}[0]
+    final val thumbHash // io.github.yuroyami.kiteimage/StoredInfo.thumbHash|{}thumbHash[0]
+        final fun <get-thumbHash>(): kotlin/ByteArray? // io.github.yuroyami.kiteimage/StoredInfo.thumbHash.<get-thumbHash>|<get-thumbHash>(){}[0]
+}
+
+final class io.github.yuroyami.kiteimage/Trace { // io.github.yuroyami.kiteimage/Trace|null[0]
+    final val decoder // io.github.yuroyami.kiteimage/Trace.decoder|{}decoder[0]
+        final fun <get-decoder>(): kotlin/String? // io.github.yuroyami.kiteimage/Trace.decoder.<get-decoder>|<get-decoder>(){}[0]
+    final val memoryMiss // io.github.yuroyami.kiteimage/Trace.memoryMiss|{}memoryMiss[0]
+        final fun <get-memoryMiss>(): io.github.yuroyami.kiteimage/MemoryMiss? // io.github.yuroyami.kiteimage/Trace.memoryMiss.<get-memoryMiss>|<get-memoryMiss>(){}[0]
+    final val origin // io.github.yuroyami.kiteimage/Trace.origin|{}origin[0]
+        final fun <get-origin>(): io.github.yuroyami.kiteimage/Trace.Origin // io.github.yuroyami.kiteimage/Trace.origin.<get-origin>|<get-origin>(){}[0]
+    final val steps // io.github.yuroyami.kiteimage/Trace.steps|{}steps[0]
+        final fun <get-steps>(): kotlin.collections/List<io.github.yuroyami.kiteimage/Trace.Step> // io.github.yuroyami.kiteimage/Trace.steps.<get-steps>|<get-steps>(){}[0]
+    final val totalMillis // io.github.yuroyami.kiteimage/Trace.totalMillis|{}totalMillis[0]
+        final fun <get-totalMillis>(): kotlin/Double // io.github.yuroyami.kiteimage/Trace.totalMillis.<get-totalMillis>|<get-totalMillis>(){}[0]
+
+    final fun toString(): kotlin/String // io.github.yuroyami.kiteimage/Trace.toString|toString(){}[0]
+
+    final enum class Origin : kotlin/Enum<io.github.yuroyami.kiteimage/Trace.Origin> { // io.github.yuroyami.kiteimage/Trace.Origin|null[0]
+        enum entry Disk // io.github.yuroyami.kiteimage/Trace.Origin.Disk|null[0]
+        enum entry Local // io.github.yuroyami.kiteimage/Trace.Origin.Local|null[0]
+        enum entry Memory // io.github.yuroyami.kiteimage/Trace.Origin.Memory|null[0]
+        enum entry Network // io.github.yuroyami.kiteimage/Trace.Origin.Network|null[0]
+        enum entry None // io.github.yuroyami.kiteimage/Trace.Origin.None|null[0]
+        enum entry Revalidated // io.github.yuroyami.kiteimage/Trace.Origin.Revalidated|null[0]
+
+        final val entries // io.github.yuroyami.kiteimage/Trace.Origin.entries|#static{}entries[0]
+            final fun <get-entries>(): kotlin.enums/EnumEntries<io.github.yuroyami.kiteimage/Trace.Origin> // io.github.yuroyami.kiteimage/Trace.Origin.entries.<get-entries>|<get-entries>#static(){}[0]
+
+        final fun valueOf(kotlin/String): io.github.yuroyami.kiteimage/Trace.Origin // io.github.yuroyami.kiteimage/Trace.Origin.valueOf|valueOf#static(kotlin.String){}[0]
+        final fun values(): kotlin/Array<io.github.yuroyami.kiteimage/Trace.Origin> // io.github.yuroyami.kiteimage/Trace.Origin.values|values#static(){}[0]
+    }
+
+    final class Step { // io.github.yuroyami.kiteimage/Trace.Step|null[0]
+        constructor <init>(kotlin/String, kotlin/Double, kotlin/String? = ...) // io.github.yuroyami.kiteimage/Trace.Step.<init>|<init>(kotlin.String;kotlin.Double;kotlin.String?){}[0]
+
+        final val detail // io.github.yuroyami.kiteimage/Trace.Step.detail|{}detail[0]
+            final fun <get-detail>(): kotlin/String? // io.github.yuroyami.kiteimage/Trace.Step.detail.<get-detail>|<get-detail>(){}[0]
+        final val millis // io.github.yuroyami.kiteimage/Trace.Step.millis|{}millis[0]
+            final fun <get-millis>(): kotlin/Double // io.github.yuroyami.kiteimage/Trace.Step.millis.<get-millis>|<get-millis>(){}[0]
+        final val name // io.github.yuroyami.kiteimage/Trace.Step.name|{}name[0]
+            final fun <get-name>(): kotlin/String // io.github.yuroyami.kiteimage/Trace.Step.name.<get-name>|<get-name>(){}[0]
+    }
+}
+
+sealed class io.github.yuroyami.kiteimage/ImageError : kotlin/Exception { // io.github.yuroyami.kiteimage/ImageError|null[0]
+    final enum class Phase : kotlin/Enum<io.github.yuroyami.kiteimage/ImageError.Phase> { // io.github.yuroyami.kiteimage/ImageError.Phase|null[0]
+        enum entry Connect // io.github.yuroyami.kiteimage/ImageError.Phase.Connect|null[0]
+        enum entry Idle // io.github.yuroyami.kiteimage/ImageError.Phase.Idle|null[0]
+
+        final val entries // io.github.yuroyami.kiteimage/ImageError.Phase.entries|#static{}entries[0]
+            final fun <get-entries>(): kotlin.enums/EnumEntries<io.github.yuroyami.kiteimage/ImageError.Phase> // io.github.yuroyami.kiteimage/ImageError.Phase.entries.<get-entries>|<get-entries>#static(){}[0]
+
+        final fun valueOf(kotlin/String): io.github.yuroyami.kiteimage/ImageError.Phase // io.github.yuroyami.kiteimage/ImageError.Phase.valueOf|valueOf#static(kotlin.String){}[0]
+        final fun values(): kotlin/Array<io.github.yuroyami.kiteimage/ImageError.Phase> // io.github.yuroyami.kiteimage/ImageError.Phase.values|values#static(){}[0]
+    }
+
+    final class Aborted : io.github.yuroyami.kiteimage/ImageError { // io.github.yuroyami.kiteimage/ImageError.Aborted|null[0]
+        constructor <init>(kotlin/Throwable) // io.github.yuroyami.kiteimage/ImageError.Aborted.<init>|<init>(kotlin.Throwable){}[0]
+    }
+
+    final class Connection : io.github.yuroyami.kiteimage/ImageError { // io.github.yuroyami.kiteimage/ImageError.Connection|null[0]
+        constructor <init>(kotlin/Throwable) // io.github.yuroyami.kiteimage/ImageError.Connection.<init>|<init>(kotlin.Throwable){}[0]
+    }
+
+    final class Corrupt : io.github.yuroyami.kiteimage/ImageError { // io.github.yuroyami.kiteimage/ImageError.Corrupt|null[0]
+        constructor <init>(kotlin.collections/List<io.github.yuroyami.kiteimage/DecodeAttempt>) // io.github.yuroyami.kiteimage/ImageError.Corrupt.<init>|<init>(kotlin.collections.List<io.github.yuroyami.kiteimage.DecodeAttempt>){}[0]
+
+        final val attempts // io.github.yuroyami.kiteimage/ImageError.Corrupt.attempts|{}attempts[0]
+            final fun <get-attempts>(): kotlin.collections/List<io.github.yuroyami.kiteimage/DecodeAttempt> // io.github.yuroyami.kiteimage/ImageError.Corrupt.attempts.<get-attempts>|<get-attempts>(){}[0]
+    }
+
+    final class Failed : io.github.yuroyami.kiteimage/ImageError { // io.github.yuroyami.kiteimage/ImageError.Failed|null[0]
+        constructor <init>(kotlin/Throwable) // io.github.yuroyami.kiteimage/ImageError.Failed.<init>|<init>(kotlin.Throwable){}[0]
+    }
+
+    final class Http : io.github.yuroyami.kiteimage/ImageError { // io.github.yuroyami.kiteimage/ImageError.Http|null[0]
+        constructor <init>(kotlin/Int, io.github.yuroyami.kiteimage/HttpHeaders, kotlin/ByteArray) // io.github.yuroyami.kiteimage/ImageError.Http.<init>|<init>(kotlin.Int;io.github.yuroyami.kiteimage.HttpHeaders;kotlin.ByteArray){}[0]
+
+        final val bodyStart // io.github.yuroyami.kiteimage/ImageError.Http.bodyStart|{}bodyStart[0]
+            final fun <get-bodyStart>(): kotlin/ByteArray // io.github.yuroyami.kiteimage/ImageError.Http.bodyStart.<get-bodyStart>|<get-bodyStart>(){}[0]
+        final val headers // io.github.yuroyami.kiteimage/ImageError.Http.headers|{}headers[0]
+            final fun <get-headers>(): io.github.yuroyami.kiteimage/HttpHeaders // io.github.yuroyami.kiteimage/ImageError.Http.headers.<get-headers>|<get-headers>(){}[0]
+        final val status // io.github.yuroyami.kiteimage/ImageError.Http.status|{}status[0]
+            final fun <get-status>(): kotlin/Int // io.github.yuroyami.kiteimage/ImageError.Http.status.<get-status>|<get-status>(){}[0]
+    }
+
+    final class Incomplete : io.github.yuroyami.kiteimage/ImageError { // io.github.yuroyami.kiteimage/ImageError.Incomplete|null[0]
+        constructor <init>(kotlin/Long?, kotlin/Long) // io.github.yuroyami.kiteimage/ImageError.Incomplete.<init>|<init>(kotlin.Long?;kotlin.Long){}[0]
+
+        final val expected // io.github.yuroyami.kiteimage/ImageError.Incomplete.expected|{}expected[0]
+            final fun <get-expected>(): kotlin/Long? // io.github.yuroyami.kiteimage/ImageError.Incomplete.expected.<get-expected>|<get-expected>(){}[0]
+        final val received // io.github.yuroyami.kiteimage/ImageError.Incomplete.received|{}received[0]
+            final fun <get-received>(): kotlin/Long // io.github.yuroyami.kiteimage/ImageError.Incomplete.received.<get-received>|<get-received>(){}[0]
+    }
+
+    final class NetworkDisabled : io.github.yuroyami.kiteimage/ImageError { // io.github.yuroyami.kiteimage/ImageError.NetworkDisabled|null[0]
+        constructor <init>() // io.github.yuroyami.kiteimage/ImageError.NetworkDisabled.<init>|<init>(){}[0]
+    }
+
+    final class NoSource : io.github.yuroyami.kiteimage/ImageError { // io.github.yuroyami.kiteimage/ImageError.NoSource|null[0]
+        constructor <init>(kotlin/String, kotlin/String) // io.github.yuroyami.kiteimage/ImageError.NoSource.<init>|<init>(kotlin.String;kotlin.String){}[0]
+
+        final val type // io.github.yuroyami.kiteimage/ImageError.NoSource.type|{}type[0]
+            final fun <get-type>(): kotlin/String // io.github.yuroyami.kiteimage/ImageError.NoSource.type.<get-type>|<get-type>(){}[0]
+    }
+
+    final class NoTransport : io.github.yuroyami.kiteimage/ImageError { // io.github.yuroyami.kiteimage/ImageError.NoTransport|null[0]
+        constructor <init>() // io.github.yuroyami.kiteimage/ImageError.NoTransport.<init>|<init>(){}[0]
+    }
+
+    final class NotAnImage : io.github.yuroyami.kiteimage/ImageError { // io.github.yuroyami.kiteimage/ImageError.NotAnImage|null[0]
+        constructor <init>(kotlin/String?, kotlin/ByteArray) // io.github.yuroyami.kiteimage/ImageError.NotAnImage.<init>|<init>(kotlin.String?;kotlin.ByteArray){}[0]
+
+        final val bytesStart // io.github.yuroyami.kiteimage/ImageError.NotAnImage.bytesStart|{}bytesStart[0]
+            final fun <get-bytesStart>(): kotlin/ByteArray // io.github.yuroyami.kiteimage/ImageError.NotAnImage.bytesStart.<get-bytesStart>|<get-bytesStart>(){}[0]
+        final val contentType // io.github.yuroyami.kiteimage/ImageError.NotAnImage.contentType|{}contentType[0]
+            final fun <get-contentType>(): kotlin/String? // io.github.yuroyami.kiteimage/ImageError.NotAnImage.contentType.<get-contentType>|<get-contentType>(){}[0]
+    }
+
+    final class Timeout : io.github.yuroyami.kiteimage/ImageError { // io.github.yuroyami.kiteimage/ImageError.Timeout|null[0]
+        constructor <init>(io.github.yuroyami.kiteimage/ImageError.Phase) // io.github.yuroyami.kiteimage/ImageError.Timeout.<init>|<init>(io.github.yuroyami.kiteimage.ImageError.Phase){}[0]
+
+        final val phase // io.github.yuroyami.kiteimage/ImageError.Timeout.phase|{}phase[0]
+            final fun <get-phase>(): io.github.yuroyami.kiteimage/ImageError.Phase // io.github.yuroyami.kiteimage/ImageError.Timeout.phase.<get-phase>|<get-phase>(){}[0]
+    }
+
+    final class TooLarge : io.github.yuroyami.kiteimage/ImageError { // io.github.yuroyami.kiteimage/ImageError.TooLarge|null[0]
+        constructor <init>(kotlin/String, kotlin/Long, kotlin/Long) // io.github.yuroyami.kiteimage/ImageError.TooLarge.<init>|<init>(kotlin.String;kotlin.Long;kotlin.Long){}[0]
+
+        final val actual // io.github.yuroyami.kiteimage/ImageError.TooLarge.actual|{}actual[0]
+            final fun <get-actual>(): kotlin/Long // io.github.yuroyami.kiteimage/ImageError.TooLarge.actual.<get-actual>|<get-actual>(){}[0]
+        final val allowed // io.github.yuroyami.kiteimage/ImageError.TooLarge.allowed|{}allowed[0]
+            final fun <get-allowed>(): kotlin/Long // io.github.yuroyami.kiteimage/ImageError.TooLarge.allowed.<get-allowed>|<get-allowed>(){}[0]
+        final val limit // io.github.yuroyami.kiteimage/ImageError.TooLarge.limit|{}limit[0]
+            final fun <get-limit>(): kotlin/String // io.github.yuroyami.kiteimage/ImageError.TooLarge.limit.<get-limit>|<get-limit>(){}[0]
+    }
+
+    final class UnsupportedFormat : io.github.yuroyami.kiteimage/ImageError { // io.github.yuroyami.kiteimage/ImageError.UnsupportedFormat|null[0]
+        constructor <init>(io.github.yuroyami.kiteimage/ImageFormat, kotlin/String?) // io.github.yuroyami.kiteimage/ImageError.UnsupportedFormat.<init>|<init>(io.github.yuroyami.kiteimage.ImageFormat;kotlin.String?){}[0]
+
+        final val format // io.github.yuroyami.kiteimage/ImageError.UnsupportedFormat.format|{}format[0]
+            final fun <get-format>(): io.github.yuroyami.kiteimage/ImageFormat // io.github.yuroyami.kiteimage/ImageError.UnsupportedFormat.format.<get-format>|<get-format>(){}[0]
+        final val module // io.github.yuroyami.kiteimage/ImageError.UnsupportedFormat.module|{}module[0]
+            final fun <get-module>(): kotlin/String? // io.github.yuroyami.kiteimage/ImageError.UnsupportedFormat.module.<get-module>|<get-module>(){}[0]
+    }
+}
+
+final object io.github.yuroyami.kiteimage.fakes/Fakes { // io.github.yuroyami.kiteimage.fakes/Fakes|null[0]
+    final fun event(io.github.yuroyami.kiteimage/ImageResult): io.github.yuroyami.kiteimage/ImageEvent // io.github.yuroyami.kiteimage.fakes/Fakes.event|event(io.github.yuroyami.kiteimage.ImageResult){}[0]
+    final fun failure(kotlin/Any?, io.github.yuroyami.kiteimage/ImageError): io.github.yuroyami.kiteimage/ImageResult // io.github.yuroyami.kiteimage.fakes/Fakes.failure|failure(kotlin.Any?;io.github.yuroyami.kiteimage.ImageError){}[0]
+    final fun success(kotlin/Any?, io.github.yuroyami.kiteimage/LoadedImage): io.github.yuroyami.kiteimage/ImageResult // io.github.yuroyami.kiteimage.fakes/Fakes.success|success(kotlin.Any?;io.github.yuroyami.kiteimage.LoadedImage){}[0]
+}
+
+final object io.github.yuroyami.kiteimage/BlurHash { // io.github.yuroyami.kiteimage/BlurHash|null[0]
+    final fun decode(kotlin/String, kotlin/Int = ..., kotlin/Int = ...): io.github.yuroyami.kitecanvas.pixels/PixelBuffer? // io.github.yuroyami.kiteimage/BlurHash.decode|decode(kotlin.String;kotlin.Int;kotlin.Int){}[0]
+}
+
+final object io.github.yuroyami.kiteimage/Grayscale : io.github.yuroyami.kiteimage/ImageTransform { // io.github.yuroyami.kiteimage/Grayscale|null[0]
+    final val key // io.github.yuroyami.kiteimage/Grayscale.key|{}key[0]
+        final fun <get-key>(): kotlin/String // io.github.yuroyami.kiteimage/Grayscale.key.<get-key>|<get-key>(){}[0]
+    final val sizeIndependent // io.github.yuroyami.kiteimage/Grayscale.sizeIndependent|{}sizeIndependent[0]
+        final fun <get-sizeIndependent>(): kotlin/Boolean // io.github.yuroyami.kiteimage/Grayscale.sizeIndependent.<get-sizeIndependent>|<get-sizeIndependent>(){}[0]
+
+    final fun (io.github.yuroyami.kiteimage/PixelScope).transform() // io.github.yuroyami.kiteimage/Grayscale.transform|transform@io.github.yuroyami.kiteimage.PixelScope(){}[0]
+}
+
+final object io.github.yuroyami.kiteimage/KiteImageModules { // io.github.yuroyami.kiteimage/KiteImageModules|null[0]
+    final fun register(kotlin/String, io.github.yuroyami.kiteimage/KiteImageModule) // io.github.yuroyami.kiteimage/KiteImageModules.register|register(kotlin.String;io.github.yuroyami.kiteimage.KiteImageModule){}[0]
+}
+
+final object io.github.yuroyami.kiteimage/PixelTools { // io.github.yuroyami.kiteimage/PixelTools|null[0]
+    final fun resample(io.github.yuroyami.kitecanvas.pixels/PixelBuffer, kotlin/Int, kotlin/Int): io.github.yuroyami.kitecanvas.pixels/PixelBuffer // io.github.yuroyami.kiteimage/PixelTools.resample|resample(io.github.yuroyami.kitecanvas.pixels.PixelBuffer;kotlin.Int;kotlin.Int){}[0]
+    final fun upright(io.github.yuroyami.kitecanvas.pixels/PixelBuffer, kotlin/Int): io.github.yuroyami.kitecanvas.pixels/PixelBuffer // io.github.yuroyami.kiteimage/PixelTools.upright|upright(io.github.yuroyami.kitecanvas.pixels.PixelBuffer;kotlin.Int){}[0]
+}
+
+final object io.github.yuroyami.kiteimage/SignedUrls { // io.github.yuroyami.kiteimage/SignedUrls|null[0]
+    final val Azure // io.github.yuroyami.kiteimage/SignedUrls.Azure|{}Azure[0]
+        final fun <get-Azure>(): kotlin/Array<kotlin/String> // io.github.yuroyami.kiteimage/SignedUrls.Azure.<get-Azure>|<get-Azure>(){}[0]
+    final val CloudFront // io.github.yuroyami.kiteimage/SignedUrls.CloudFront|{}CloudFront[0]
+        final fun <get-CloudFront>(): kotlin/Array<kotlin/String> // io.github.yuroyami.kiteimage/SignedUrls.CloudFront.<get-CloudFront>|<get-CloudFront>(){}[0]
+    final val GoogleCloudStorage // io.github.yuroyami.kiteimage/SignedUrls.GoogleCloudStorage|{}GoogleCloudStorage[0]
+        final fun <get-GoogleCloudStorage>(): kotlin/Array<kotlin/String> // io.github.yuroyami.kiteimage/SignedUrls.GoogleCloudStorage.<get-GoogleCloudStorage>|<get-GoogleCloudStorage>(){}[0]
+    final val S3 // io.github.yuroyami.kiteimage/SignedUrls.S3|{}S3[0]
+        final fun <get-S3>(): kotlin/Array<kotlin/String> // io.github.yuroyami.kiteimage/SignedUrls.S3.<get-S3>|<get-S3>(){}[0]
+}
+
+final object io.github.yuroyami.kiteimage/ThumbHash : io.github.yuroyami.kiteimage/ImageAnalyzer<kotlin/ByteArray> { // io.github.yuroyami.kiteimage/ThumbHash|null[0]
+    final val key // io.github.yuroyami.kiteimage/ThumbHash.key|{}key[0]
+        final fun <get-key>(): kotlin/String // io.github.yuroyami.kiteimage/ThumbHash.key.<get-key>|<get-key>(){}[0]
+
+    final fun aspectRatio(kotlin/ByteArray): kotlin/Float? // io.github.yuroyami.kiteimage/ThumbHash.aspectRatio|aspectRatio(kotlin.ByteArray){}[0]
+    final fun decode(kotlin/ByteArray): io.github.yuroyami.kitecanvas.pixels/PixelBuffer? // io.github.yuroyami.kiteimage/ThumbHash.decode|decode(kotlin.ByteArray){}[0]
+    final fun encode(io.github.yuroyami.kitecanvas.pixels/PixelBuffer): kotlin/ByteArray // io.github.yuroyami.kiteimage/ThumbHash.encode|encode(io.github.yuroyami.kitecanvas.pixels.PixelBuffer){}[0]
+    final suspend fun analyze(io.github.yuroyami.kitecanvas.pixels/PixelBuffer): kotlin/ByteArray // io.github.yuroyami.kiteimage/ThumbHash.analyze|analyze(io.github.yuroyami.kitecanvas.pixels.PixelBuffer){}[0]
+}
+
+final val io.github.yuroyami.kiteimage/KB // io.github.yuroyami.kiteimage/KB|@kotlin.Int{}KB[0]
+    final fun (kotlin/Int).<get-KB>(): kotlin/Long // io.github.yuroyami.kiteimage/KB.<get-KB>|<get-KB>@kotlin.Int(){}[0]
+final val io.github.yuroyami.kiteimage/MB // io.github.yuroyami.kiteimage/MB|@kotlin.Int{}MB[0]
+    final fun (kotlin/Int).<get-MB>(): kotlin/Long // io.github.yuroyami.kiteimage/MB.<get-MB>|<get-MB>@kotlin.Int(){}[0]
+
+final fun io.github.yuroyami.kiteimage/ImageLoader(kotlin/Function1<io.github.yuroyami.kiteimage/ImageLoaderBuilder, kotlin/Unit> = ...): io.github.yuroyami.kiteimage/ImageLoader // io.github.yuroyami.kiteimage/ImageLoader|ImageLoader(kotlin.Function1<io.github.yuroyami.kiteimage.ImageLoaderBuilder,kotlin.Unit>){}[0]
+final fun io.github.yuroyami.kiteimage/ImageRequest(kotlin/Any?, kotlin/Function1<io.github.yuroyami.kiteimage/ImageRequestBuilder, kotlin/Unit> = ...): io.github.yuroyami.kiteimage/ImageRequest // io.github.yuroyami.kiteimage/ImageRequest|ImageRequest(kotlin.Any?;kotlin.Function1<io.github.yuroyami.kiteimage.ImageRequestBuilder,kotlin.Unit>){}[0]
+final inline fun <#A: reified kotlin/Any> (io.github.yuroyami.kiteimage/ImageLoaderBuilder).io.github.yuroyami.kiteimage/source(noinline kotlin/Function1<#A, kotlin/Any?>) // io.github.yuroyami.kiteimage/source|source@io.github.yuroyami.kiteimage.ImageLoaderBuilder(kotlin.Function1<0:0,kotlin.Any?>){0§<kotlin.Any>}[0]

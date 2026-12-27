@@ -5,7 +5,7 @@ atomicfu = "0.33.0"
 # Kotlin Toolchain 0.15.0 cannot build an Android target with Compose 1.14.0-alpha01, which needs AGP 9.4.
 compose = "1.13.0"
 compose-material3 = "1.13.0"
-imagekodec = "0.6.1"
+imagekodec = "0.7.0"
 kitecanvas = "0.4.0"
 kotlinx-coroutines = "1.12.0-rc01"
 kotlinx-io = "0.9.3"

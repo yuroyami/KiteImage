@@ -1,0 +1,84 @@
+name: Publish
+
+# Tests, builds and signs all KiteImage modules, and uploads them to Maven Central in one zip. The modules use the
+# Kotlin Archive (KAR) format. It runs when a GitHub release is published. Started by hand, it does everything except
+# the upload. Central publishes the zip after its own checks.
+#
+# Repository secrets: MAVEN_CENTRAL_USERNAME and MAVEN_CENTRAL_PASSWORD (a Central Portal token),
+# SIGNING_KEY (an ASCII-armoured GPG private key) and SIGNING_KEY_PASSWORD.
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  KOTLIN_CLI_NO_WELCOME_BANNER: 1
+  MODULES: >-
+    kiteimage kiteimage-core kiteimage-codecs kiteimage-compose kiteimage-compose-resources
+    kiteimage-heic kiteimage-ktor kiteimage-test
+
+# Two uploads of one version must never run at the same time.
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: Publish to Maven Central
+    # Only a Mac builds every target.
+    runs-on: macos-26
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Install the Android SDK platform
+        run: '"$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37.2" "build-tools;37.0.0"'
+
+      - name: Read the version
+        run: |
+          version=$(awk '/^  publishing:/ { found = 1 } found && /^    version:/ { print $2; exit }' library.module-template.yaml)
+          test -n "$version"
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+
+      - name: Check that the tag names the version
+        if: ${{ github.event_name == 'release' }}
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          if [ "$TAG" != "v$VERSION" ]; then
+            echo "::error::the release tag $TAG does not name version $VERSION of library.module-template.yaml"
+            exit 1
+          fi
+
+      - name: Test
+        run: ./kotlin test -p jvm
+
+      - name: Compile every native and web target
+        run: scripts/compile-klibs.sh
+
+      - name: Check the public API against the dumps
+        run: |
+          ./kotlin check abi
+          ./kotlin check klibAbi
+
+      - name: Build, sign and check the zip for Maven Central
+        env:
+          KOTLIN_TOOLCHAIN_SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
+          KOTLIN_TOOLCHAIN_SIGNING_KEY_PASSPHRASE: ${{ secrets.SIGNING_KEY_PASSWORD }}
+        run: |
+          scripts/central-zip.sh "$RUNNER_TEMP/central.zip" $MODULES
+          python3 scripts/check-central-zip.py "$RUNNER_TEMP/central.zip" "$VERSION" $MODULES
+
+      # AUTOMATIC: Central publishes the zip right after its checks.
+      - name: Upload to Maven Central
+        if: ${{ github.event_name == 'release' }}
+        env:
+          MAVEN_CENTRAL_USERNAME: ${{ secrets.MAVEN_CENTRAL_USERNAME }}
+          MAVEN_CENTRAL_PASSWORD: ${{ secrets.MAVEN_CENTRAL_PASSWORD }}
+        run: scripts/central-upload.sh "$RUNNER_TEMP/central.zip" "KiteImage $VERSION" AUTOMATIC

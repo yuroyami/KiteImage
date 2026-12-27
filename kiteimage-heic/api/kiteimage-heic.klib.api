@@ -1,0 +1,15 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, js, macosArm64, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <io.github.yuroyami:kiteimage-heic>
+final class io.github.yuroyami.kiteimage.heic/HeicModule : io.github.yuroyami.kiteimage/KiteImageModule { // io.github.yuroyami.kiteimage.heic/HeicModule|null[0]
+    constructor <init>() // io.github.yuroyami.kiteimage.heic/HeicModule.<init>|<init>(){}[0]
+
+    final fun (io.github.yuroyami.kiteimage/ImageLoaderBuilder).install() // io.github.yuroyami.kiteimage.heic/HeicModule.install|install@io.github.yuroyami.kiteimage.ImageLoaderBuilder(){}[0]
+}
+
+final fun (io.github.yuroyami.kiteimage/ImageLoaderBuilder).io.github.yuroyami.kiteimage.heic/heic() // io.github.yuroyami.kiteimage.heic/heic|heic@io.github.yuroyami.kiteimage.ImageLoaderBuilder(){}[0]

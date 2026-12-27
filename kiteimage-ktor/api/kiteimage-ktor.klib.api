@@ -1,0 +1,13 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, js, macosArm64, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <io.github.yuroyami:kiteimage-ktor>
+final class io.github.yuroyami.kiteimage.ktor/KtorTransport : io.github.yuroyami.kiteimage/HttpTransport { // io.github.yuroyami.kiteimage.ktor/KtorTransport|null[0]
+    constructor <init>(io.ktor.client/HttpClient) // io.github.yuroyami.kiteimage.ktor/KtorTransport.<init>|<init>(io.ktor.client.HttpClient){}[0]
+
+    final suspend fun <#A1: kotlin/Any?> execute(io.github.yuroyami.kiteimage/HttpRequest, kotlin.coroutines/SuspendFunction1<io.github.yuroyami.kiteimage/HttpResponse, #A1>): #A1 // io.github.yuroyami.kiteimage.ktor/KtorTransport.execute|execute(io.github.yuroyami.kiteimage.HttpRequest;kotlin.coroutines.SuspendFunction1<io.github.yuroyami.kiteimage.HttpResponse,0:0>){0§<kotlin.Any?>}[0]
+}
